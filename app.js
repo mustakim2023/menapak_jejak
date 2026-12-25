@@ -79,7 +79,11 @@ function jejak(L) {
 // Halaman bergaya khusus (awal, pembukaan, pustaka) diambil dari halaman.js. "ke" = id bagian yang dituju.
 let khususKini = null;
 function halamanKhusus(nama, ke) {
-  if (khususKini !== nama) isi.innerHTML = S.halaman[nama];
+  if (khususKini !== nama) {
+    isi.innerHTML = S.halaman[nama];
+    // Garis jalur HP direntangkan mengikuti tinggi panel supaya halaman awal pas satu layar
+    isi.querySelectorAll('svg.aw-jl2').forEach(s => s.setAttribute('preserveAspectRatio', 'none'));
+  }
   khususKini = nama;
   document.body.dataset.halaman = 'khusus';
   const el = ke && $(ke);
