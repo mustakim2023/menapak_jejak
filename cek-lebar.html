@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Cek lebar</title>
-<style>body{margin:0;font:14px monospace;background:#ddd}iframe{border:0;display:block;background:#fff}pre{white-space:pre-wrap;margin:8px}</style></head><body>
-<pre id="lap">memeriksa…</pre><div id="tmp" aria-hidden="true"></div>
+<style>body{margin:0;font:14px monospace;background:#ddd}iframe{border:0;display:block;background:#fff}#tmp.sem iframe{visibility:hidden}pre{white-space:pre-wrap;margin:8px}</style></head><body>
+<pre id="lap">memeriksa…</pre><div id="tmp" class="sem"></div>
 <script>
 const q=new URLSearchParams(location.search),lap=document.getElementById('lap'),tmp=document.getElementById('tmp');
 const tunggu=ms=>new Promise(r=>setTimeout(r,ms));
@@ -10,7 +10,7 @@ async function periksa(f,w){const d=f.contentDocument,e=d.documentElement;await 
  d.querySelectorAll('#isi *').forEach(x=>{const b=x.getBoundingClientRect();if(b.width&&(b.right>w+1||b.left<-1)){let p=x.parentElement,potong=false;while(p&&p!==d.body){const s=getComputedStyle(p);if(s.overflowX!=='visible'||s.overflow==='hidden'){potong=true;break}p=p.parentElement}if(!potong)keluar.push((x.id?'#'+x.id:x.tagName.toLowerCase()+'.'+[...x.classList].join('.'))+' '+Math.round(b.left)+'..'+Math.round(b.right));}});
  return [lebih,keluar.slice(0,5)];}
 (async()=>{
- if(q.get('w')){const w=+q.get('w');lap.remove();const f=await buat(w,q.get('h')||800,q.get('p')||'beranda');await tunggu(1500);if(q.get('h')==='penuh'){f.height=f.contentDocument.documentElement.scrollHeight;}document.title='siap';return;}
+ if(q.get("w")){const w=+q.get("w");lap.remove();tmp.className="";const f=await buat(w,q.get('h')||800,q.get('p')||'beranda');await tunggu(1500);if(q.get('h')==='penuh'){f.height=f.contentDocument.documentElement.scrollHeight;}document.title='siap';return;}
  const W=[360,390,768,1024,1366,1920],P=(q.get('hal')||'beranda,pembukaan,pustaka,jilid-1,jilid-5,bab-1,bab-55,simulasi,simulasi-badar,lainnya,tokoh,perbedaan').split(',');const hasil=[];
  for(const w of W)for(const p of P){tmp.innerHTML='';const f=await buat(w,800,p);const [l,k]=await periksa(f,w);hasil.push(`${w} #${p}: geser ${l}px${k.length?' KELUAR '+k.join('; '):''}`);lap.textContent=hasil.join('\n');}
  tmp.innerHTML='';lap.textContent=hasil.join('\n')+'\nSELESAI';document.title='selesai';})();
