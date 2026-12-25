@@ -1,13 +1,17 @@
-Ngaji Sirah Nabawiyyah, versi 4.1 (25 Desember 2026)
+قُطُوفٌ مِنْ كُتُبِ السِّيرَةِ النَّبَوِيَّةِ
+Memetik Hikmah dari Kitab-Kitab Sirah, versi 5 (25 Desember 2026)
+Disusun oleh مُسْتَقِيمٌ الْبَرْبَاسِيُّ
 
 Cara membuka di laptop:
-1. Pastikan folder ini utuh: index.html, app.js, dan folder data di sampingnya.
+1. Pastikan folder ini utuh: index.html, app.js, halaman.js, halaman.css, folder data, dan folder gambar.
 2. Klik dua kali index.html (buka dengan Chrome atau Edge).
 
 Isi versi ini:
-- Menu 8 jilid dan 89 bab (Bab 3 disembunyikan dulu).
+- Halaman awal baru dengan peta Jazirah Arab dan jalur Pembukaan, Jilid 1 sampai 8, dan Daftar Pustaka.
+- Halaman Pembukaan dan Daftar Pustaka.
+- 8 jilid dan 89 bab bernomor 1 sampai 89.
 - Halaman bab menampilkan bahan dari kitab apa adanya, belum narasi.
 - Menu Rute, Garis Waktu, Tokoh, Tempat, Kutipan Arab, dan Perbedaan Riwayat, dengan kotak cari.
-- Simulasi Perang Badar (35 kejadian, denah skematis, atas = utara, dengan penunjuk utara). Perang lain menunggu persetujuan.
+- Simulasi Perang Badar (35 kejadian, denah skematis, atas = utara). Perang lain menunggu persetujuan.
 
-Font Arab Amiri dimuat dari internet. Tanpa internet, huruf Arab tetap tampil dengan font bawaan komputer.
+Font dimuat dari internet. Tanpa internet, huruf tetap tampil dengan font bawaan komputer.

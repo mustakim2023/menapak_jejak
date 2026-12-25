@@ -1,4 +1,4 @@
-/* Ngaji Sirah Nabawiyyah v4: menu bab dan simulasi Badar.
+/* Quthuf min Kutubis Sirah an-Nabawiyyah (dahulu Ngaji Sirah Nabawiyyah) v5: menu bab dan simulasi Badar.
    Semua isi diambil dari berkas data/*.js (salinan apa adanya dari Kompilasi_Sirah_Lengkap.zip). */
 {
 const $ = i => document.getElementById(i);
@@ -9,13 +9,30 @@ const AR = new RegExp(`[${HA}]+(?:[\\s\\u00AB\\u00BB().,:!?\\-\\u060C\\u061B\\u0
 // Potongan Arab pendek (nama) tidak dipatah di tengah baris; potongan panjang tetap boleh turun baris.
 const T = s => E(s).replace(AR, m => `<span class="ar${m.length <= 60 ? ' utuh' : ''}" lang="ar" dir="rtl">${m}</span>`)
                    .replace(/\[harakat: penyusun[^\]]*\]/g, m => `<span class="hp">${m}</span>`);
+// Judul bab dan judul bagian: huruf awal setiap kata kapital, kecuali kata tugas (di, ke, dari, dan, yang, untuk) dan sandang al-/an-/as-.
+const KATA_TUGAS = new Set(['di', 'ke', 'dari', 'dan', 'yang', 'untuk', 'per', 'bin', 'binti', 'wa', 'wal', 'fi', 'fil', 'li']);
+const JK = s => { let n = 0; return String(s ?? '').replace(/[A-Za-z][A-Za-z'’‘ʼ-]*/g, w => {
+  if (n++ && (KATA_TUGAS.has(w.toLowerCase()) || /^(al|an|as|ash|asy|at|ath|adz|ar|az|ad|adh)-/i.test(w))) return w;
+  const p = w.split('-');
+  p[0] = p[0][0].toUpperCase() + p[0].slice(1);
+  if (p.length === 2 && p[0].toLowerCase() === p[1].toLowerCase()) p[1] = p[0];
+  return p.join('-');
+}); };
 const S = window.SIRAH = window.SIRAH || {};
+// Nomor bab yang tampil berurutan 1-89. Bab 3 lama digantikan halaman Pembukaan, jadi Bab 4-90 di berkas data menjadi Bab 3-89.
+// Diterapkan sekali saat berkas data dimuat: nomor bab dan semua rujukan "Bab N" di dalam teks. Berkas data tidak diubah.
+const NB = n => n === 3 ? 0 : n > 3 ? n - 1 : n;
+const nomorBaru = x => typeof x === 'string'
+  ? x.replace(/\b([Bb]ab )(\d+)(?:(–|-| dan )(\d+))?/g, (m, a, b, c, d) => a + (NB(+b) || b) + (c ? c + (NB(+d) || d) : ''))
+  : Array.isArray(x) ? x.map(nomorBaru)
+  : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, k === 'bab' && typeof v === 'number' ? NB(v) : nomorBaru(v)]))
+  : x;
 const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
   s.src = 'data/' + nama + '.js';
-  s.onload = () => { dimuat[nama] = 1; ok(); };
+  s.onload = () => { S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); };
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
 });
@@ -47,8 +64,9 @@ const ARAH = {
 function siapkanMenu() {
   const m = S.menu;
   const baca = m.find(x => x.id === 'baca');
-  jilidList = baca.anak.map(j => ({ ...j, anak: j.anak.filter(b => b.bab !== 3) })); // Bab 3 disembunyikan
-  jilidList.forEach(j => j.anak.forEach(b => { babIndex[b.bab] = { ...b, jilid: j }; }));
+  // Nomor jilid berurutan 1-8 (5A, 5B, 6, 7 menjadi 5, 6, 7, 8). Nama berkas data tidak berubah.
+  jilidList = baca.anak.map((j, i) => ({ ...j, id: 'jilid-' + (i + 1), nama: 'Jilid ' + (i + 1), anak: j.anak.filter(b => b.bab !== 0) })); // 0 = Bab 3 lama, kini halaman Pembukaan
+  jilidList.forEach(j => j.anak.forEach(b => { b.nama = JK(b.nama); babIndex[b.bab] = { ...b, jilid: j }; }));
   simMenu = (m.find(x => x.id === 'simulasi') || {}).anak || [];
 }
 const urutBab = () => jilidList.flatMap(j => j.anak.map(b => b.bab));
@@ -58,34 +76,14 @@ function jejak(L) {
   return `<nav class="jejak" aria-label="Jejak">${L.map(([h, n]) => h ? `<a href="#${h}">${E(n)}</a>` : `<span>${E(n)}</span>`).join('<i>›</i>')}</nav>`;
 }
 
-function beranda() {
-  const jb = jilidList.reduce((n, j) => n + j.anak.length, 0);
-  isi.innerHTML = `
-  <section class="pita">
-    <div class="lebar pita-isi">
-      <div>
-        <h1>Ngaji Sirah Nabawiyyah</h1>
-        <p class="sub">Bahan sirah dari kitab, tersusun dalam ${jilidList.length} jilid dan ${jb} bab, lengkap dengan rujukan kitab, jilid, halaman, dan ID Shamela.</p>
-        <p class="status">Narasi bab belum ditulis. Halaman bab saat ini menampilkan bahan dari kitab apa adanya.</p>
-      </div>
-      <a class="kartu-sim" href="#simulasi-badar">
-        <svg viewBox="0 0 120 70" aria-hidden="true"><use href="#komando" x="10" y="8" width="44" height="46"/><use href="#pasukan-muslim-siaga" x="58" y="10" width="56" height="46"/></svg>
-        <b>Simulasi Perang Badar</b><span>${E((simMenu[0] || {}).jumlah_kejadian || '')} kejadian, denah skematis</span>
-      </a>
-    </div>
-  </section>
-  <section class="lebar">
-    <h2 class="judul-bagian">Baca per jilid</h2>
-    <div class="jilid-grid">${jilidList.map(j => {
-      const a = j.anak[0].bab, z = j.anak[j.anak.length - 1].bab;
-      return `<a class="jilid" href="#${E(j.id)}"><b>${E(j.nama)}</b><span>Bab ${a}–${z}</span><small>${j.anak.length} bab${j.anak.some(b => b.ada_simulasi) ? ', ada simulasi' : ''}</small></a>`;
-    }).join('')}</div>
-    <h2 class="judul-bagian">Menu lain</h2>
-    <div class="menu-lain">
-      <a href="#simulasi"><b>Simulasi Peperangan</b><span>Badar terpasang. ${simMenu.length - 1} perang lain menunggu persetujuan.</span></a>
-      ${MENU_LAIN.map(([h, n, k]) => `<a href="#${h}"><b>${E(n)}</b><span>${E(k)}</span></a>`).join('')}
-    </div>
-  </section>`;
+// Halaman bergaya khusus (awal, pembukaan, pustaka) diambil dari halaman.js. "ke" = id bagian yang dituju.
+let khususKini = null;
+function halamanKhusus(nama, ke) {
+  if (khususKini !== nama) isi.innerHTML = S.halaman[nama];
+  khususKini = nama;
+  document.body.dataset.halaman = 'khusus';
+  const el = ke && $(ke);
+  if (el) el.scrollIntoView({ block: 'start' }); else scrollTo(0, 0);
 }
 
 function halamanJilid(id) {
@@ -119,7 +117,7 @@ function tahap(t) {
 }
 async function halamanBab(n) {
   const info = babIndex[n];
-  if (!info) return tidakAda(n === 3 ? 'Bab 3 (metodologi) disembunyikan dulu dan akan ditulis terakhir.' : null);
+  if (!info) return tidakAda('Bab ' + n + ' tidak ada. Nomor bab mulai dari 1 sampai 89.');
   const j = info.jilid, berkas = j.berkas.replace(/\.json$/, '');
   if (!dimuat[berkas]) isi.innerHTML = `<div class="lebar"><p class="muat">Memuat ${E(j.nama)}…</p></div>`;
   try { await muat(berkas); } catch (e) { return gagalMuat(e); }
@@ -132,14 +130,14 @@ async function halamanBab(n) {
     : `<span class="tombol mati" title="Menunggu persetujuan">Simulasi ${E(namaSim(id))}: menunggu persetujuan</span>`).join('');
   const bg = bab.bagian;
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [j.id, j.nama], [null, 'Bab ' + n]])}
-    <header class="kepala-bab"><p class="lbl">${E(bab.jilid)} · Bab ${E(bab.bab)}</p><h1 class="h1">${T(bab.judul)}</h1>
+    <header class="kepala-bab"><p class="lbl">${E(j.nama)} · Bab ${E(bab.bab)}</p><h1 class="h1">${T(JK(bab.judul))}</h1>
     <p class="status">Bahan dari kitab, belum narasi. Rujukan tercantum di setiap butir.</p>${sims ? `<div class="aksi">${sims}</div>` : ''}</header>
     <div class="bab-tata">
-      <nav class="toc" aria-label="Isi bab"><details open><summary>Isi bab</summary><ol>${bg.map((g, k) => `<li class="l${g.level}"><button data-g="${k}">${g.kode ? `<b>${E(g.kode)}</b> ` : ''}${T(g.judul)}</button></li>`).join('')}</ol></details></nav>
+      <nav class="toc" aria-label="Isi bab"><details open><summary>Isi Bab</summary><ol>${bg.map((g, k) => `<li class="l${g.level}"><button data-g="${k}">${g.kode ? `<b>${E(g.kode)}</b> ` : ''}${T(JK(g.judul))}</button></li>`).join('')}</ol></details></nav>
       <article class="bab">${bg.map((g, k) => {
         const H = g.level >= 3 ? 'h3' : 'h2';
-        const tag = g.jenis === 'tinjauan_pembanding' ? '<span class="tg">Tinjauan pembanding</span>' : g.jenis === 'pelengkap' ? '<span class="tg">Pelengkap</span>' : '';
-        return `<section id="g-${k}" class="bag l${g.level} j-${E(g.jenis)}"><${H}>${g.kode ? `<span class="kd">${E(g.kode)}</span>` : ''}${T(g.judul)} ${tag}</${H}>${(g.blok || []).map(blok).join('')}${g.tahap && g.tahap.length ? `<ol class="tahap-l">${g.tahap.map(tahap).join('')}</ol>` : ''}</section>`;
+        const tag = g.jenis === 'tinjauan_pembanding' ? '<span class="tg">Tinjauan Pembanding</span>' : g.jenis === 'pelengkap' ? '<span class="tg">Pelengkap</span>' : '';
+        return `<section id="g-${k}" class="bag l${g.level} j-${E(g.jenis)}"><${H}>${g.kode ? `<span class="kd">${E(g.kode)}</span>` : ''}${T(JK(g.judul))} ${tag}</${H}>${(g.blok || []).map(blok).join('')}${g.tahap && g.tahap.length ? `<ol class="tahap-l">${g.tahap.map(tahap).join('')}</ol>` : ''}</section>`;
       }).join('')}</article>
     </div>
     <nav class="sebelah">${seb ? `<a href="#bab-${seb}">‹ Bab ${seb}. ${T(babIndex[seb].nama)}</a>` : '<span></span>'}${ber ? `<a href="#bab-${ber}">Bab ${ber}. ${T(babIndex[ber].nama)} ›</a>` : ''}</nav>
@@ -278,8 +276,8 @@ async function halamanBadar() {
 
 /* ---------- Lainnya ---------- */
 function halamanLainnya() {
-  isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Menu lain']])}
-    <h1 class="h1">Menu lain</h1>
+  isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Menu Lain']])}
+    <h1 class="h1">Menu Lain</h1>
     <ul class="daftar-bab">${MENU_LAIN.map(([h, n, k]) => `<li><a href="#${h}"><span class="nm"><b>${E(n)}</b><br><small>${E(k)}</small></span></a></li>`).join('')}</ul></div>`;
 }
 
@@ -319,7 +317,7 @@ async function halamanData(h) {
   try { await muat(berkas); } catch (e) { return gagalMuat(e); }
   if (location.hash !== '#' + h) return;
   const d = S[berkas] || [];
-  isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], ['lainnya', 'Menu lain'], [null, nama]])}
+  isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], ['lainnya', 'Menu Lain'], [null, nama]])}
     <h1 class="h1">${E(nama)}</h1><p class="lbl">${E(ket)}. ${d.length} entri dari bahan, ditampilkan apa adanya.</p>
     <div class="cari"><label for="cari">Cari</label><input id="cari" type="search" autocomplete="off" placeholder="Ketik nama, tempat, atau kata"><span id="jml"></span></div>
     <div class="data-l">${RENDER[berkas](d)}</div></div>`;
@@ -348,8 +346,14 @@ function rute() {
   const lain = MENU_LAIN.some(x => x[0] === h);
   document.querySelectorAll('.nav a').forEach(a => a.setAttribute('aria-current', String(h === a.getAttribute('href').slice(1) || (a.dataset.grup && h.startsWith(a.dataset.grup)) || (lain && a.getAttribute('href') === '#lainnya'))));
   let m;
-  if (h === 'beranda' || h === '') beranda();
-  else if (/^jilid-/.test(h)) halamanJilid(h);
+  if (h === 'beranda' || h === '') return halamanKhusus('awal');
+  if (h === 'jilid') return halamanKhusus('awal', 'aw-jilid');
+  if (h === 'masukan') return halamanKhusus('awal', 'aw-masukan');
+  if ((m = h.match(/^pembukaan(?:\/(\w+))?$/))) return halamanKhusus('pembukaan', m[1] && 'pb-' + m[1]);
+  if (h === 'pustaka') return halamanKhusus('pustaka');
+  khususKini = null;
+  delete document.body.dataset.halaman;
+  if (/^jilid-/.test(h)) halamanJilid(h);
   else if ((m = h.match(/^bab-(\d+)$/))) halamanBab(+m[1]);
   else if (h === 'simulasi') halamanSimulasi();
   else if (h === 'simulasi-badar') halamanBadar();
