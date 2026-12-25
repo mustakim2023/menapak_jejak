@@ -1,0 +1,53 @@
+/* Halaman awal pas satu layar: semua bagian tampil tanpa perlu scroll.
+   Berkas ini hanya menimpa ukuran dan susunan dari halaman.css; khat, teks, dan gambar tidak diubah. */
+#aw-atas{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(300px,1fr) auto;min-height:100vh;min-height:100dvh}
+#aw-atas .aw-kpl{grid-row:1;--aw-jd:min(900px,100vw - 34px,max(240px,(100dvh - 520px)*1.6));padding:10px 10px clamp(26px,4vw,44px)!important}
+#aw-atas .aw-jd{padding-top:6px}
+#aw-atas .aw-pen{width:max(calc(var(--aw-jd)*var(--pw)),84px)}
+/* Peta menjadi latar di belakang judul dan jalur */
+#aw-atas .aw-hero{grid-row:2;position:static;overflow:visible;height:auto;margin:-6px 0 0;padding:0 8px 2px}
+#aw-atas .aw-kabut,#aw-atas .aw-pudar,#aw-atas .aw-buku{display:none}
+#aw-atas .aw-hero .aw-jl{font-size:clamp(16px,min(5.3vw,6.2dvh),82px)}
+#aw-atas .aw-nl{margin-top:2px;padding:4px 26px 5px;font-size:clamp(13px,3.6vw,20px)}
+/* Panel jalur mengisi sisa layar dan mengecil bila perlu */
+#aw-atas .aw-utama{grid-row:3;position:relative;min-height:0;display:grid;place-items:center;padding:4px 8px 6px;background:none;container-type:size}
+#aw-atas .aw-jalur{background:radial-gradient(#fdf4dcf0,#f3dfb3e8)}
+/* Kotak saran dan masukan diringkas */
+#aw-atas .aw-kaki{grid-row:4;overflow:hidden;padding:clamp(22px,3.2vw,32px) 14px 8px;gap:0 22px;font-size:clamp(13px,3.4vw,17px)}
+#aw-atas .aw-kaki h2{font-size:clamp(15px,3.8vw,22px)}
+#aw-atas .aw-kaki .aw-ikn{width:18px;height:18px}
+
+/* HP tegak: dua perhentian per baris, ukuran mengikuti tinggi panel */
+@media(max-width:619.98px){
+#aw-atas .aw-tb{min-height:44px;padding:3px clamp(6px,2.4vw,10px);gap:2px;font-size:clamp(11.5px,3.4vw,14px)}
+#aw-atas .aw-tb .aw-ikn{width:16px;height:16px}
+#aw-atas .aw-jalur{width:min(100%,460px);height:100%;padding:0;container-type:size;border-width:3px;border-radius:16px}
+#aw-atas .aw-jl2{position:absolute;left:0;top:0;width:100%;height:100%}
+#aw-atas .aw-henti{--s:min(.196cqh,.2629cqw);--u:var(--s);--cap:24;--nm:13;--tm:13.5;--kt:12.5;--ks:.19;left:calc(26.41% + var(--k)*47.18% - 23%);top:calc(var(--b)*19.62% + 3.44% - 12*var(--s));width:46%;display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:calc(4*var(--s))}
+#aw-atas .aw-cap{grid-column:1/-1;justify-self:center}
+#aw-atas .aw-nm,#aw-atas .aw-brs{margin-top:calc(2*var(--s))}
+#aw-atas .aw-ik{display:none}
+#aw-atas .aw-tm,#aw-atas .aw-kt{grid-column:1/-1}
+#aw-atas .aw-tm{line-height:1.12;margin-top:calc(2*var(--s))}
+#aw-atas .aw-kt{margin-top:0;line-height:1.2}
+}
+/* Layar lebih lebar: lima perhentian per baris, panel diperkecil agar muat */
+@media(min-width:620px){
+#aw-atas .aw-jalur{--U:min(calc((100cqw - 12px)/1320),calc((100cqh - 26px)/678));width:calc(1320*var(--U));max-width:none;margin:0}
+#aw-atas .aw-jl1,#aw-atas .aw-jl2{display:none}
+#aw-atas .aw-jl0{display:block}
+#aw-atas .aw-henti{--u:calc(100cqw/1320);--rh:326;--w0:246;--cap:66;--nm:27;--tm:27.5;--kt:24;--ks:.88;--iw:96;--y:52;left:calc((142 + var(--k5)*252.5 - var(--w0)/2)*var(--u));top:calc(12px + (var(--b5)*var(--rh) + var(--y) - var(--cap)/2)*var(--u))}
+}
+/* Laptop dan layar mendatar: judul di atas, peta di kiri, jalur di kanan */
+@media(min-width:900px) and (min-aspect-ratio:5/4){
+#aw-atas{grid-template-columns:minmax(0,38fr) minmax(0,62fr);grid-template-rows:auto minmax(300px,1fr) auto}
+#aw-atas .aw-kpl{grid-column:1/-1;--aw-jd:min(1080px,80vw,max(300px,(100dvh - 500px)*2.2))}
+#aw-atas .aw-pen{width:max(calc(var(--aw-jd)*var(--pw)),80px)}
+#aw-atas .aw-hero{grid-column:1;grid-row:2;position:relative;overflow:hidden;margin:-8px 0 0;padding:10px 12px 0;container-type:inline-size}
+#aw-atas .aw-hero .aw-jl{font-size:min(calc(100cqw/17.5),48px)}
+#aw-atas .aw-nl{font-size:min(calc(100cqw/24),21px)}
+#aw-atas .aw-kabut{display:block;height:34%}
+#aw-atas .aw-buku{display:block;width:46%;right:3%;bottom:10px}
+#aw-atas .aw-utama{grid-column:2;grid-row:2}
+#aw-atas .aw-kaki{grid-column:1/-1;grid-row:3;padding:28px 150px 9px}
+}
