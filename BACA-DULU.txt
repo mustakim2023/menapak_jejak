@@ -1,4 +1,4 @@
-Ngaji Sirah Nabawiyyah, versi 4 (25 Desember 2026)
+Ngaji Sirah Nabawiyyah, versi 4.1 (25 Desember 2026)
 
 Cara membuka di laptop:
 1. Pastikan folder ini utuh: index.html, app.js, dan folder data di sampingnya.
@@ -7,6 +7,7 @@ Cara membuka di laptop:
 Isi versi ini:
 - Menu 8 jilid dan 89 bab (Bab 3 disembunyikan dulu).
 - Halaman bab menampilkan bahan dari kitab apa adanya, belum narasi.
-- Simulasi Perang Badar (35 kejadian, denah skematis). Perang lain menunggu persetujuan.
+- Menu Rute, Garis Waktu, Tokoh, Tempat, Kutipan Arab, dan Perbedaan Riwayat, dengan kotak cari.
+- Simulasi Perang Badar (35 kejadian, denah skematis, atas = utara, dengan penunjuk utara). Perang lain menunggu persetujuan.
 
 Font Arab Amiri dimuat dari internet. Tanpa internet, huruf Arab tetap tampil dengan font bawaan komputer.

@@ -6,7 +6,8 @@ const E = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;'
 const HA = '\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF';
 const AR = new RegExp(`[${HA}]+(?:[\\s\\u00AB\\u00BB().,:!?\\-\\u060C\\u061B\\u061F\\u06D4]+[${HA}]+)*`, 'g');
 // Teks: di-escape, potongan huruf Arab dibungkus (hurufnya tidak diubah), tanda harakat penyusun ditonjolkan.
-const T = s => E(s).replace(AR, m => `<span class="ar" lang="ar" dir="rtl">${m}</span>`)
+// Potongan Arab pendek (nama) tidak dipatah di tengah baris; potongan panjang tetap boleh turun baris.
+const T = s => E(s).replace(AR, m => `<span class="ar${m.length <= 60 ? ' utuh' : ''}" lang="ar" dir="rtl">${m}</span>`)
                    .replace(/\[harakat: penyusun[^\]]*\]/g, m => `<span class="hp">${m}</span>`);
 const S = window.SIRAH = window.SIRAH || {};
 const dimuat = {};
@@ -20,6 +21,27 @@ const muat = nama => new Promise((ok, gagal) => {
 });
 const isi = $('isi');
 let jilidList = [], babIndex = {}, simMenu = [];
+
+// Menu lain: [hash, judul, keterangan, berkas data]
+const MENU_LAIN = [
+  ['rute', 'Rute Perjalanan', 'Urutan tempat singgah menurut kitab', 'rute'],
+  ['linimasa', 'Garis Waktu', 'Peristiwa per jilid dengan tanggal bila disebut', 'peristiwa'],
+  ['tokoh', 'Tokoh', 'Nama, nasab, kabilah, dan peran', 'tokoh'],
+  ['tempat', 'Tempat', 'Keterangan letak menurut kitab', 'tempat'],
+  ['kutipan', 'Kutipan Arab dan Terjemahan', 'Kutipan per bab dengan rujukan', 'kutipan_arab'],
+  ['perbedaan', 'Perbedaan Riwayat', 'Semua versi riwayat per bab', 'perbedaan_riwayat']
+];
+
+// Penunjuk utara: letak dipilih di ruang kosong tiap peta (diuji tidak menumpuk unit, fitur, dan panah).
+const KOMPAS = { mk: [170, 12], jl: [170, 90], md: [170, 100], ps: [170, 12] };
+const kompas = ([x, y]) => `<g aria-label="Utara di atas" transform="translate(${x} ${y})"><circle r="5" fill="#fdf3d6" stroke="#7d5f30" stroke-width=".4"/><path d="M0 -4.2L1.7 0.6L0 -0.4L-1.7 0.6Z" fill="#7d2a14"/><path d="M0 4.2L1.7 -0.6L0 0.4L-1.7 -0.6Z" fill="#a58a58"/><text y="-6" text-anchor="middle" font-size="2.8" font-weight="700" fill="#4a3617">U</text></g>`;
+// Dasar arah tiap peta, hanya dari keterangan di bahan; yang tidak ada keterangannya disebut skematis.
+const ARAH = {
+  md: "Atas = utara. Muslimin di sisi utara dan Quraisy di sisi selatan menurut al-Waqidi, 1/56. Sumur di sisi Madinah dan bukit pasir al-'Aqanqal di sisi Quraisy menurut Ibnu Hisyam, 1/617, 619–620. Letak 'arisy dan qalib tidak disebut arahnya dalam bahan, jadi masih skematis.",
+  mk: "Atas = utara. Pantai di barat mengikuti denah Medan Badar (Ibnu Hisyam, 1/618). Bahan tidak menyebut arah mata angin Makkah, Badar, Madinah, Syam, dan Abu Qubais, jadi letaknya masih skematis.",
+  jl: "Atas = utara. Bahan hanya memuat urutan tempat (Ibnu Hisyam, 1/613–616) tanpa arah mata angin, jadi letaknya masih skematis.",
+  ps: "Atas = utara. Bahan tidak menyebut arah mata angin tempat-tempat di peta ini, jadi letaknya masih skematis."
+};
 
 /* ---------- Menu ---------- */
 function siapkanMenu() {
@@ -61,7 +83,7 @@ function beranda() {
     <h2 class="judul-bagian">Menu lain</h2>
     <div class="menu-lain">
       <a href="#simulasi"><b>Simulasi Peperangan</b><span>Badar terpasang. ${simMenu.length - 1} perang lain menunggu persetujuan.</span></a>
-      <a href="#lainnya"><b>Rute, garis waktu, tokoh, tempat, kutipan, perbedaan riwayat</b><span>Datanya ada di bahan, belum dipasang.</span></a>
+      ${MENU_LAIN.map(([h, n, k]) => `<a href="#${h}"><b>${E(n)}</b><span>${E(k)}</span></a>`).join('')}
     </div>
   </section>`;
 }
@@ -195,7 +217,8 @@ async function halamanBadar() {
       + m.area.map(lab).join('')
       + T0.panah.map(a => `<g>${['#fdf3d6', 'c'].map(c => `<path d="M${a.titik.map(q => q.join(' ')).join('L')}" fill="none" stroke="${c == 'c' ? C[a.pihak] : c}" stroke-width="${c == 'c' ? .8 : 1.7}" stroke-linejoin="round" ${c == 'c' ? `stroke-dasharray="2.2 1.1" marker-end="url(#m${a.pihak})"` : 'opacity=".7"'}/>`).join('')}<circle cx="${a.nomor[0]}" cy="${a.nomor[1]}" r="1.9" fill="${C[a.pihak]}" stroke="#fdf3d6" stroke-width=".4"/><text x="${a.nomor[0]}" y="${a.nomor[1] + .95}" font-size="2.6" font-weight="700" text-anchor="middle" fill="#fff">${E(a.no)}</text></g>`).join('')
       + '<g id="s-us"></g><rect x=".7" y=".7" width="178.6" height="118.6" rx="1.5" fill="none" stroke="#7d5f30" stroke-width=".7"/><rect x="1.7" y="1.7" width="176.6" height="116.6" rx="1" fill="none" stroke="#7d5f30" stroke-width=".22"/>'
-      + '<text x="176" y="116" text-anchor="end" font-size="2.6" font-style="italic" fill="#6d5a37">denah skematis</text>';
+      + '<text x="176" y="116" text-anchor="end" font-size="2.6" font-style="italic" fill="#6d5a37">denah skematis</text>'
+      + kompas(KOMPAS[A().peta] || [170, 12]);
   }
   function unit() {
     const g = $('s-us'), T0 = A(), q0 = t && p.adegan[t - 1], l = q0 && q0.peta == T0.peta ? q0.unit : {};
@@ -232,7 +255,7 @@ async function halamanBadar() {
       + (T0.ringkasan ? `<dl class="rk">${T0.ringkasan.map(x => `<dt>${E(x.label)}</dt><dd>${T(x.isi)}</dd>`).join('')}</dl>` : '')
       + `<h3>Kisahnya</h3><ol class="ks">${T0.kisah.map(x => `<li${x.sumber == 'kitab' ? '' : ' class="t"'}>${x.sumber == 'kitab' ? '' : '<small>Tambahan Keterangan</small>'}${RJ(T(x.teks))}</li>`).join('')}</ol>`
       + (T0.penjelasan && T0.penjelasan.length ? `<details><summary>Catatan ringkas dan perbedaan riwayat</summary>${T0.penjelasan.map(x => x.sumber == 'kitab' ? `<p>${RJ(T(x.teks))}</p>` : `<div class="kj"><span>Tambahan Keterangan</span>${T(x.teks)}</div>`).join('')}</details>` : '')
-      + `<div class="cttn"><b>Denah skematis, bukan peta berskala.</b> Arah: ${E(m.arah)}. ${E(m.catatan)} Pohon, batu, dan gundukan pasir hanya hiasan.${kajianSeri}</div>`;
+      + `<div class="cttn"><b>Denah skematis, bukan peta berskala.</b> ${E(ARAH[A().peta] || 'Atas = utara.')} ${E(m.catatan)} Pohon, batu, dan gundukan pasir hanya hiasan.${kajianSeri}</div>`;
     let k = '', o = '';
     p.adegan.forEach((a, i) => { if (a.peta != k) { o += `${k ? '</ol>' : ''}<h3>${E(p.peta[a.peta].judul)}</h3><ol start="${E(a.no)}">`; k = a.peta; } o += `<li><button data-t="${i}" aria-current="${i == t}">${E(a.judul)}</button></li>`; });
     $('s-dk').innerHTML = o + '</ol>';
@@ -255,11 +278,59 @@ async function halamanBadar() {
 
 /* ---------- Lainnya ---------- */
 function halamanLainnya() {
-  const m = S.menu.filter(x => x.id !== 'baca' && x.id !== 'simulasi');
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Menu lain']])}
     <h1 class="h1">Menu lain</h1>
-    <p class="status">Data untuk menu ini sudah ada di bahan, tetapi belum dipasang pada tahap ini. Kutipan Arab dan perbedaan riwayat setiap bab sudah tampil di halaman babnya (bagian 4 dan 7).</p>
-    <ul class="daftar-bab">${m.map(x => `<li><div class="mati"><span class="nm">${E(x.nama)}</span><span class="tg abu">Belum dipasang</span></div></li>`).join('')}</ul></div>`;
+    <ul class="daftar-bab">${MENU_LAIN.map(([h, n, k]) => `<li><a href="#${h}"><span class="nm"><b>${E(n)}</b><br><small>${E(k)}</small></span></a></li>`).join('')}</ul></div>`;
+}
+
+const babLink = n => babIndex[n] ? `<a href="#bab-${E(n)}">Bab ${E(n)}. ${T(babIndex[n].nama)}</a>` : `Bab ${E(n)}`;
+const tandaHarakat = hs => hs && hs !== 'kitab' ? ` <span class="hp">[harakat: ${E(hs)}]</span>` : '';
+const baris = (label, v) => v == null || v === '' ? '' : `<p><span class="lbl-k">${E(label)}:</span> ${T(v)}</p>`;
+const kartu = (isi, cls = '') => `<article class="kartu ${cls}">${isi}</article>`;
+const kelompok = (arr, kunci) => { const m = new Map(); arr.forEach(x => { const k = kunci(x); if (!m.has(k)) m.set(k, []); m.get(k).push(x); }); return [...m]; };
+
+const RENDER = {
+  rute: d => d.map(r => kartu(`<h3>${T(r.judul)}</h3><p class="lbl">${babLink(r.bab)}${r.lengkap === false ? ' · <b>Bahan mencatat rute ini belum lengkap</b>' : ''}</p>
+    <ol class="singgah">${(r.singgah || []).map(s => `<li>${T(s.nama)}${s.catatan ? ` <small>(${T(s.catatan)})</small>` : ''}</li>`).join('')}</ol>
+    ${(r.rujukan || []).length ? `<p class="ruj">Rujukan: ${T(r.rujukan.join('; '))}</p>` : ''}`)).join(''),
+  peristiwa: d => kelompok(d, x => x.jilid || 'Tanpa jilid').map(([j, xs]) => `<section class="grup"><h2>${E(j)}</h2>${xs.map(x => kartu(`<h3>${T(x.judul)}</h3>
+    <p class="lbl">${x.tanggal_hijriah || x.tanggal_masehi ? T([x.tanggal_hijriah, x.tanggal_masehi].filter(Boolean).join(' / ')) : 'Tanggal tidak disebut dalam bahan'}${x.tempat ? ' · ' + T(x.tempat) : ''}</p>
+    ${baris('Perbedaan riwayat', x.catatan_perbedaan)}${x.rujukan ? `<p class="ruj">Rujukan: ${T(x.rujukan)}</p>` : ''}`)).join('')}</section>`).join(''),
+  tokoh: d => d.map(t => kartu(`<h3>${T(t.nama)}</h3>${t.nama_arab_berharakat ? `<p class="arab-k" lang="ar" dir="rtl">${E(t.nama_arab_berharakat)}</p>` : ''}
+    ${(t.entri || []).map(e => `<div class="entri">${e.nama_arab_berharakat && e.nama_arab_berharakat !== t.nama_arab_berharakat ? `<p class="arab-k" lang="ar" dir="rtl">${E(e.nama_arab_berharakat)}</p>` : ''}${tandaHarakat(e.harakat_sumber)}
+      ${baris('Nasab', e.nasab)}${baris('Kabilah', e.kabilah)}${baris('Tahun wafat', e.tahun_wafat)}${baris('Peran', e.peran_singkat)}
+      <p class="ruj">${E(e.jilid || '')}${e.rujukan ? ' · Rujukan: ' + T(e.rujukan) : ''}</p></div>`).join('')}`)).join(''),
+  tempat: d => d.map(t => kartu(`<h3>${T(t.nama)}</h3>${t.nama_arab_berharakat ? `<p class="arab-k" lang="ar" dir="rtl">${E(t.nama_arab_berharakat)}</p>` : ''}
+    ${(t.entri || []).map(e => `<div class="entri">${e.nama_arab_berharakat && e.nama_arab_berharakat !== t.nama_arab_berharakat ? `<p class="arab-k" lang="ar" dir="rtl">${E(e.nama_arab_berharakat)}</p>` : ''}${tandaHarakat(e.harakat_sumber)}
+      ${baris('Letak menurut kitab', e.keterangan_lokasi_menurut_kitab)}
+      <p class="ruj">${E(e.jilid || '')}${e.rujukan ? ' · Rujukan: ' + T(e.rujukan) : ''}</p></div>`).join('')}`)).join(''),
+  kutipan_arab: d => kelompok(d, x => x.bab).map(([b, xs]) => `<section class="grup"><h2>${babLink(b)}</h2>${xs.map(x => kartu(`<p class="lbl"><b>${E(x.kode)}</b> ${T(x.keterangan)}${tandaHarakat(x.harakat_sumber)}</p>
+    <p class="arab" lang="ar" dir="rtl">${E(x.arab)}</p><p>${T(x.terjemahan)}</p><p class="ruj">Rujukan: ${T(x.rujukan)}</p>`)).join('')}</section>`).join(''),
+  perbedaan_riwayat: d => kelompok(d, x => x.bab).map(([b, xs]) => {
+    const kol = []; xs.forEach(r => Object.keys(r).forEach(k => { if (k !== 'bab' && !kol.includes(k)) kol.push(k); }));
+    const blok = []; xs.forEach(r => { if (!blok.length || (r[kol[0]] ?? '') !== '') blok.push([r]); else blok[blok.length - 1].push(r); });
+    return `<section class="grup"><h2>${babLink(b)}</h2><div class="scroll"><table><thead><tr>${kol.map(k => `<th>${E(k)}</th>`).join('')}</tr></thead>${blok.map(bl => `<tbody class="kartu">${bl.map(r => `<tr>${kol.map(k => `<td>${T(r[k] ?? '')}</td>`).join('')}</tr>`).join('')}</tbody>`).join('')}</table></div></section>`;
+  }).join('')
+};
+const RINGKAS = s => String(s).toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g, '');
+async function halamanData(h) {
+  const [, nama, ket, berkas] = MENU_LAIN.find(x => x[0] === h);
+  isi.innerHTML = `<div class="lebar"><p class="muat">Memuat ${E(nama)}…</p></div>`;
+  try { await muat(berkas); } catch (e) { return gagalMuat(e); }
+  if (location.hash !== '#' + h) return;
+  const d = S[berkas] || [];
+  isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], ['lainnya', 'Menu lain'], [null, nama]])}
+    <h1 class="h1">${E(nama)}</h1><p class="lbl">${E(ket)}. ${d.length} entri dari bahan, ditampilkan apa adanya.</p>
+    <div class="cari"><label for="cari">Cari</label><input id="cari" type="search" autocomplete="off" placeholder="Ketik nama, tempat, atau kata"><span id="jml"></span></div>
+    <div class="data-l">${RENDER[berkas](d)}</div></div>`;
+  const kartuL = [...isi.querySelectorAll('.kartu')].map(el => [el, RINGKAS(el.textContent)]);
+  $('jml').textContent = kartuL.length + ' tampil';
+  $('cari').addEventListener('input', e => {
+    const q = RINGKAS(e.target.value.trim()); let n = 0;
+    kartuL.forEach(([el, t]) => { const ok = !q || t.includes(q); el.hidden = !ok; if (ok) n++; });
+    isi.querySelectorAll('.grup').forEach(g => { g.hidden = !g.querySelector('.kartu:not([hidden])'); });
+    $('jml').textContent = n + ' tampil';
+  });
 }
 
 function tidakAda(pesan) {
@@ -274,7 +345,8 @@ function rute() {
   simStop();
   document.onkeydown = null;
   const h = (location.hash || '#beranda').slice(1);
-  document.querySelectorAll('.nav a').forEach(a => a.setAttribute('aria-current', String(h === a.getAttribute('href').slice(1) || (a.dataset.grup && h.startsWith(a.dataset.grup)))));
+  const lain = MENU_LAIN.some(x => x[0] === h);
+  document.querySelectorAll('.nav a').forEach(a => a.setAttribute('aria-current', String(h === a.getAttribute('href').slice(1) || (a.dataset.grup && h.startsWith(a.dataset.grup)) || (lain && a.getAttribute('href') === '#lainnya'))));
   let m;
   if (h === 'beranda' || h === '') beranda();
   else if (/^jilid-/.test(h)) halamanJilid(h);
@@ -282,6 +354,7 @@ function rute() {
   else if (h === 'simulasi') halamanSimulasi();
   else if (h === 'simulasi-badar') halamanBadar();
   else if (h === 'lainnya') halamanLainnya();
+  else if (lain) halamanData(h);
   else tidakAda();
   if (!/^bab-/.test(h) && h !== 'simulasi-badar') scrollTo(0, 0);
 }
