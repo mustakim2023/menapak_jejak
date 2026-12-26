@@ -1,0 +1,8 @@
+/* v5.2: bagian Kitab Rujukan Tambahan di halaman bab */
+.j-tambahan{border-top:3px double var(--garis);margin-top:28px;padding-top:8px}
+.j-tambahan h3{margin:18px 0 6px}
+.tmb-l li{margin:6px 0}
+.tmb-d{margin:10px 0;border:1px solid var(--garis);border-radius:6px;padding:6px 12px;background:var(--kartu)}
+.tmb-d summary{cursor:pointer;font-weight:600;min-height:32px;line-height:32px}
+.toc li.tmb button{font-style:italic}
+.j-tambahan h2 .tg{white-space:nowrap;display:inline-block}
