@@ -1,6 +1,111 @@
 window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
  {
   "bab": 22,
+  "kitab": "buthy",
+  "halaman": "55–62",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Permulaan Wahyu",
+    "hlm": "55"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "sekitar 57"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Bukhari meriwayatkan dari 'Aisyah: wahyu dimulai dengan mimpi yang benar, terang seperti fajar subuh; kemudian beliau digemarkan ber-khalwah di Gua Hira' beberapa malam, pulang kepada keluarganya (Khadijah) untuk mengambil bekal, dan begitu seterusnya sampai kebenaran datang mengejutkannya di Gua Hira'.",
+    "hlm": "55"
+   },
+   {
+    "teks": "Malaikat datang dan berkata \"Bacalah\"; beliau menjawab tidak dapat membaca. Malaikat mendekapnya hingga beliau merasa sangat lemah lalu melepaskannya; ini terjadi tiga kali, dan pada kali ketiga malaikat membacakan awal surat yang dimulai \"Bacalah dengan nama Rabbmu yang menciptakan\" (al-'Alaq).",
+    "hlm": "55"
+   },
+   {
+    "teks": "Beliau pulang menemui Khadijah dengan tubuh gemetar dan minta diselimuti sampai rasa takutnya hilang, lalu menceritakan kejadian itu dan berkata khawatir terhadap dirinya (dari gangguan jin, menurut keterangan penerjemah/penulis).",
+    "hlm": "55"
+   },
+   {
+    "teks": "Khadijah menenangkan: Allah tidak akan mengecewakannya, karena beliau menyambung silaturahim, menolong orang susah, memuliakan tamu, dan membela orang yang berada di atas kebenaran.",
+    "hlm": "sekitar 56"
+   },
+   {
+    "teks": "Khadijah membawa beliau menemui sepupunya, Waraqah bin Naufal, yang di masa jahiliyah memeluk Nasrani, bisa menulis huruf Ibrani dan pernah menulis bagian Injil dalam bahasa Ibrani, sudah tua dan buta. Setelah mendengar cerita beliau, Waraqah berkata bahwa itu malaikat yang dahulu diutus kepada Musa, berharap masih muda dan hidup saat beliau diusir kaumnya, dan menegaskan setiap pembawa ajaran seperti ini pasti dimusuhi; ia berjanji membantu bila masih hidup. Tak lama kemudian Waraqah wafat dan wahyu terhenti beberapa waktu.",
+    "hlm": "sekitar 56"
+   },
+   {
+    "teks": "Ulama berselisih tentang lamanya wahyu terhenti: ada yang mengatakan tiga tahun, ada yang kurang dari itu; pendapat yang lebih kuat menurut penulis adalah riwayat al-Baihaqi: enam bulan.",
+    "hlm": "sekitar 56"
+   },
+   {
+    "teks": "Tentang kedatangan Jibril kedua, Bukhari meriwayatkan dari Jabir bin 'Abdullah: ketika berjalan, beliau mendengar suara dari langit dan melihat malaikat yang dulu datang di Hira' duduk di atas kursi antara langit dan bumi; beliau pulang minta diselimuti, lalu turun al-Muddatstsir (awal surat). Sejak itu wahyu turun berturut-turut.",
+    "hlm": "sekitar 56–57"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Hadits permulaan wahyu adalah asas seluruh hakikat agama; meyakininya syarat mutlak untuk meyakini semua berita gaib dan syariat yang dibawa Nabi ﷺ, karena wahyu satu-satunya pembeda antara orang yang membuat syariat dengan akalnya dan orang yang menyampaikan syariat dari Rabbnya tanpa mengubah.",
+    "hlm": "sekitar 57"
+   },
+   {
+    "teks": "Karena itu musuh Islam berusaha menafsirkan wahyu secara palsu: sebagai ilham atau intuisi, hasil renungan panjang yang perlahan membentuk akidah untuk melawan paganisme, pelajaran dari pendeta Bahira, bahkan penyakit saraf atau ayan. Rincian cara turunnya wahyu dalam hadits shahih justru menjawab semua tuduhan itu.",
+    "hlm": "sekitar 57"
+   },
+   {
+    "teks": "Munculnya Jibril secara nyata di hadapan beliau dan perintah \"Bacalah\" menunjukkan wahyu bukan urusan batin pribadi, melainkan penerimaan kebenaran dari luar diri (haqiqah kharijiyah); dekapan tiga kali menegaskannya.",
+    "hlm": "58"
+   },
+   {
+    "teks": "Rasa takut dan cemas beliau sampai memutus khalwah adalah bukti bahwa beliau tidak pernah mengharapkan atau membayangkan risalah itu sebelumnya; orang yang perlahan merenungkan akidah tidak akan terkejut ketakutan, dan rasa takut yang menggigilkan tubuh tidak bisa dibuat-buat.",
+    "hlm": "58–59"
+   },
+   {
+    "teks": "Kekhawatiran beliau bahwa yang dilihatnya jin, dan Allah tidak langsung menenangkannya dengan kabar bahwa itu Jibril, menampakkan pemisahan total antara kepribadian beliau sebelum dan sesudah bi'tsah, serta bahwa akidah dan syariat Islam tidak pernah \"diolah\" di kepala beliau. Diilhamkannya Khadijah membawa beliau kepada Waraqah adalah penegasan lain bahwa yang datang adalah wahyu seperti kepada nabi-nabi sebelumnya.",
+    "hlm": "59"
+   },
+   {
+    "teks": "Terhentinya wahyu sekitar enam bulan atau lebih adalah bantahan paling tepat bagi orientalis yang menganggap wahyu produk renungan: beliau sampai cemas, khawatir dimurkai Allah, dan (menurut riwayat Bukhari) terdetik ingin menjatuhkan diri dari gunung, sampai malaikat muncul lagi di antara langit dan bumi menyatakan beliau utusan Allah, lalu turun al-Muddatstsir: 1–2.",
+    "hlm": "59–60"
+   },
+   {
+    "teks": "Bila ditanya mengapa para sahabat tidak melihat malaikat: keberadaan sesuatu tidak disyaratkan terlihat, karena penglihatan manusia terbatas; Allah mampu memberi seseorang kemampuan melihat yang tak dilihat orang lain. Penulis mengutip Malik bin Nabi tentang buta warna dan cahaya inframerah serta ultraungu yang tak terlihat mata.",
+    "hlm": "sekitar 60"
+   },
+   {
+    "teks": "Kesinambungan wahyu sesudahnya juga membuktikan kebenarannya: (1) beliau membedakan al-Qur'an dari hadits, memerintahkan Al-Qur'an segera dicatat sedangkan hadits cukup dihafal, dan melarang mencampur keduanya; (2) beliau sering ditanya lalu menunggu sampai ayat turun, dan kadang ayat turun menegur atau mengoreksi tindakan beliau; (3) beliau ummi sehingga tak mungkin mengetahui lewat meditasi kisah-kisah seperti Yusuf, ibu Musa, dan Fir'aun (al-'Ankabut: 48); (4) kejujuran beliau 40 tahun di tengah kaumnya meyakinkan kejujurannya terhadap dirinya sendiri, dan Yunus: 94 seolah jawaban atas penelitian awal beliau tentang wahyu, sehingga beliau bersabda tidak ragu dan tidak akan bertanya.",
+    "hlm": "60–62"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "sekitar 57",
+    "rujukan": "28) Fathul Bari, (jilid/halaman tak terbaca)"
+   },
+   {
+    "hlm": "58",
+    "rujukan": "29) Hadhirul 'Alam al-Islami, 1/38–39"
+   },
+   {
+    "hlm": "61",
+    "rujukan": "30) Azh-Zhahirah al-Qur'aniyah, hal. 127"
+   },
+   {
+    "hlm": "sekitar 62",
+    "rujukan": "31) Diriwayatkan Ibnu Katsir dari Qatadah"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 55: penjelasan \"dari gangguan makhluk jin\" ditulis dalam kurung di teks terjemahan; tidak jelas apakah tambahan penerjemah.",
+   "hlm. sekitar 57: angka jilid/halaman Fathul Bari pada catatan kaki 28 rusak (\"UZl\").",
+   "hlm. 61–62: nomor butir ketiga dari empat bukti tercetak terpisah (\"3.\"); urutan butir mengikuti teks."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kisah dikutip hampir utuh dari hadits Bukhari ('Aisyah dan Jabir), lalu perbedaan pendapat tentang lamanya fatrah disebut dengan tarjih penulis (enam bulan, riwayat al-Baihaqi). \"Beberapa 'Ibrah\" disusun sebagai rangkaian pertanyaan retoris (mengapa takut, mengapa khawatir jin, mengapa wahyu terhenti) yang dijawab satu per satu untuk membantah teori orientalis, ditutup daftar bernomor bukti kebenaran wahyu."
+ },
+ {
+  "bab": 22,
   "kitab": "rahiq",
   "halaman": "61–68",
   "judul_dalam_kitab": [
@@ -223,6 +328,134 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
  },
  {
   "bab": 23,
+  "kitab": "buthy",
+  "halaman": "sekitar 63–65; 66–sekitar 71",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Bagian Ketiga: Sejak Kenabian hingga Hijrah",
+    "hlm": "sekitar 63"
+   },
+   {
+    "judul": "Beberapa Tahapan Da'wah Islamiyah dalam Kehidupan Rasulullah saw",
+    "hlm": "sekitar 63"
+   },
+   {
+    "judul": "Da'wah secara Rahasia (Sirriyatud Da'wah)",
+    "hlm": "66"
+   },
+   {
+    "judul": "Beberapa 'Ibrah: 1. Sebab Sirriyah pada Permulaan Da'wah Rasulullah ﷺ",
+    "hlm": "sekitar 67"
+   },
+   {
+    "judul": "Beberapa 'Ibrah: 2. Orang-orang yang Pertama Masuk Islam dan Hikmahnya",
+    "hlm": "sekitar 68"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Dakwah Islam di masa hidup Nabi ﷺ, sejak bi'tsah sampai wafat, menempuh empat tahapan. Tahap pertama: dakwah secara rahasia selama tiga tahun.",
+    "hlm": "sekitar 63–64"
+   },
+   {
+    "teks": "Tahap kedua: dakwah terang-terangan dengan lisan saja tanpa perang, sampai hijrah. Tahap ketiga: dakwah terang-terangan disertai memerangi orang yang menyerang dan memulai perang atau kejahatan, sampai tahun perdamaian Hudaibiyah.",
+    "hlm": "sekitar 64"
+   },
+   {
+    "teks": "Tahap keempat: dakwah terang-terangan disertai memerangi setiap orang yang menghalangi jalan dakwah atau menghalangi orang masuk Islam, setelah masa dakwah dan pemberitahuan, dari kaum musyrik, orang anti-agama, atau penyembah berhala; pada tahap inilah syariat Islam dan hukum jihad mencapai ketetapannya.",
+    "hlm": "sekitar 64–65"
+   },
+   {
+    "teks": "Nabi ﷺ mulai menjalankan perintah Allah dengan mengajak manusia menyembah Allah semata dan meninggalkan berhala, tetapi secara rahasia untuk menghindari tindakan buruk Quraisy yang fanatik pada kemusyrikan. Beliau tidak menampakkan dakwah di majelis umum Quraisy dan hanya mengajak kerabat atau orang yang sudah dikenal baik.",
+    "hlm": "66"
+   },
+   {
+    "teks": "Orang-orang yang pertama masuk Islam: Khadijah binti Khuwailid, 'Ali bin Abi Thalib, Zaid bin Haritsah (mantan budak sekaligus anak angkat Rasulullah ﷺ), Abu Bakar bin Abi Quhafah, 'Utsman bin 'Affan, Zubair bin al-'Awwam, 'Abdurrahman bin 'Auf, Sa'd bin Abi Waqqash, dan lainnya.",
+    "hlm": "66"
+   },
+   {
+    "teks": "Mereka menemui Nabi ﷺ secara rahasia. Bila salah seorang hendak beribadah, ia pergi ke lorong-lorong Makkah sambil bersembunyi dari pandangan Quraisy.",
+    "hlm": "66"
+   },
+   {
+    "teks": "Setelah pemeluk Islam lebih dari tiga puluh lelaki dan wanita, Rasulullah ﷺ memilih rumah al-Arqam bin Abil Arqam sebagai tempat pertama untuk pembinaan dan pengajaran.",
+    "hlm": "66"
+   },
+   {
+    "teks": "Dakwah tahap ini menghasilkan sekitar empat puluh lelaki dan wanita pemeluk Islam. Kebanyakan mereka orang fakir, budak, dan orang Quraisy yang tidak berkedudukan.",
+    "hlm": "66"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Kerahasiaan dakwah di tahun-tahun pertama bukan karena Nabi ﷺ takut atas dirinya. Sejak diperintah berdakwah (awal surat al-Muddatstsir) beliau sadar dirinya utusan Allah dan yakin Allah melindunginya. Seandainya diperintah terang-terangan sejak hari pertama, beliau tidak akan menundanya sedetik pun walau berisiko mati.",
+    "hlm": "sekitar 67"
+   },
+   {
+    "teks": "Allah mengilhamkan kepada beliau (ilham bagi Nabi ﷺ termasuk semacam wahyu) agar memulai secara rahasia dan hanya kepada orang yang diyakini akan menerima. Ini pelajaran bagi para da'i untuk merencanakan dengan cermat dan menyiapkan sarana, dengan syarat tidak mengurangi tawakal dan tidak menganggap sarana sebagai penentu utama.",
+    "hlm": "sekitar 67"
+   },
+   {
+    "teks": "Cara dakwah pada tahap ini termasuk siyasah syar'iyyah beliau sebagai imam, bukan bagian tugas tabligh sebagai Nabi. Karena itu pemimpin dakwah di setiap masa boleh luwes (rahasia atau terang, lunak atau keras) sesuai keadaan, dalam batas empat tahapan yang ditunjukkan sirah, selama menimbang kemaslahatan kaum Muslimin dan dakwah.",
+    "hlm": "sekitar 67"
+   },
+   {
+    "teks": "Jumhur fuqaha sepakat: bila kaum Muslimin sedikit atau lemah sehingga diduga keras akan dibunuh musuh tanpa hasil, didahulukan kemaslahatan menjaga jiwa. Al-'Izz bin 'Abdussalam menyatakan haram berperang dalam keadaan itu karena hanya membawa kerugian dan menyenangkan orang kafir.",
+    "hlm": "sekitar 68"
+   },
+   {
+    "teks": "Penulis menambahkan: mendahulukan jiwa di sini hanya tampak lahiriah, hakikatnya juga demi agama, karena keselamatan mereka memungkinkan jihad di medan lain. Kesimpulannya: wajib berdamai atau merahasiakan dakwah bila menampakkannya membahayakan; tidak boleh merahasiakan bila terang-terangan mungkin dan berfaidah; tidak boleh berdamai dengan pihak zalim atau berhenti memerangi mereka bila kekuatan dan sarana sudah cukup.",
+    "hlm": "sekitar 68"
+   },
+   {
+    "teks": "Hikmah pengikut awal kebanyakan orang lemah: ini hasil alami dakwah para nabi. Kaum Nuh mengejek pengikutnya sebagai orang hina (Hud: 27); pengikut Musa yang ditindas diwariskan negeri (al-A'raf: 137); di kaum Tsamud hanya orang lemah yang beriman kepada Shalih (al-A'raf: 75–76).",
+    "hlm": "sekitar 68"
+   },
+   {
+    "teks": "Hakikat agama semua nabi adalah menolak kekuasaan manusia atas manusia dan kembali kepada kekuasaan Allah semata. Karena itu penolakan datang dari yang mengaku berdaulat, sedang kaum tertindas menyambutnya. Contohnya dialog Rub'i bin 'Amir dengan Rustum, panglima Persia, pada perang al-Qadisiyah: kaum Muslimin datang untuk mengeluarkan manusia dari penyembahan manusia kepada penyembahan Allah.",
+    "hlm": "69"
+   },
+   {
+    "teks": "Ucapan Rub'i bahwa kaum Muslimin tidak saling memperbudak membuat orang-orang tertindas di barisan Rustum membenarkannya, sedang para pemimpin merasa tersambar, salah seorang berkata ia melontarkan ucapan yang dirindukan budak-budak mereka.",
+    "hlm": "70"
+   },
+   {
+    "teks": "Bukan berarti keislaman kaum lemah sekadar keinginan bebas dari tiran. Tokoh dan kaum lemah sama-sama tahu kejujuran Nabi ﷺ; para elite terhalang gengsi kepemimpinan (contoh paling nyata Abu Thalib), sedang kaum lemah tidak terhalang apa pun. Iman kepada uluhiyah Allah menumbuhkan 'izzah dan menghapus rasa gentar kepada selain-Nya.",
+    "hlm": "70"
+   },
+   {
+    "teks": "Bantahan atas tuduhan musuh Islam bahwa dakwah ini lahir dari ilham lingkungan Arab: seandainya begitu, hasil tiga tahun tidak hanya sekitar empat puluh orang yang kebanyakan fakir dan budak, sebagian bahkan dari bangsa asing seperti Shuhaib ar-Rumi dan Bilal al-Habsyi. Justru lingkungan Arab yang kemudian memaksa beliau hijrah dan pengikutnya ke Habasyah.",
+    "hlm": "70–sekitar 71"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "66",
+    "rujukan": "Lihat lebih lanjut: Sirah Ibnu Hisyam, 1/249–? (angka akhir rusak di OCR)"
+   },
+   {
+    "hlm": "69",
+    "rujukan": "Qawa'idul Ahkam fi Mashalihil Anam, 1/95 (angka kurang jelas)"
+   },
+   {
+    "hlm": "70",
+    "rujukan": "Lihat kisah selengkapnya dalam Itmamul Wafa' fi Siratil Khulafa', hal. ? (nomor halaman tak terbaca)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. sekitar 64–65: rincian tahap keempat terpotong pada batas rentang dan sebagian rusak; dilengkapi dari awal hlm. 65 (rentang berikutnya).",
+   "hlm. 64–65: lanjutan daftar empat tahapan dakwah yang dimulai di hlm. 63 (bagian agen A), tidak diambil di sini.",
+   "hlm. 66: catatan kaki 32 terbaca '11249-?.;6l', halaman akhir rujukan Ibnu Hisyam tidak pasti.",
+   "hlm. 69: angka rujukan Qawa'idul Ahkam terbaca 'll9S'.",
+   "hlm. 70: judul kitab rujukan kisah Rub'i terbaca 'IntmnalWafa Fi Simil Khtwd' dan halamannya 'lfi'.",
+   "hlm. sekitar 67: kalimat penghubung tentang empat tahapan dakwah sebagian berulang dan rusak; makna umum terbaca."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Bagian Ketiga dibuka dengan peta tahapan dakwah bernomor sebagai kerangka seluruh sirah Makkah–Madinah, sebelum masuk ke kisah dakwah sirriyah (di rentang berikutnya). Hanya bagian pembuka ini yang ada di rentang A. Pola khas al-Buthy: kisah sangat ringkas (satu halaman) disusul 'Beberapa 'Ibrah' bernomor yang jauh lebih panjang. Sumber kisah cukup dirujuk ke Sirah Ibnu Hisyam di catatan kaki; analisis memakai dalil ayat, pendapat fuqaha (jumhur, al-'Izz bin 'Abdussalam), lalu 'Saya berkata' sebagai pendapat penulis, dan diakhiri bantahan terhadap tuduhan orientalis/musuh Islam."
+ },
+ {
+  "bab": 23,
   "kitab": "rahiq",
   "halaman": "69–77, 96–97",
   "judul_dalam_kitab": [
@@ -422,6 +655,162 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Bab ini dibuka dengan tafsir tematik ayat (mengutip Fi Zhilal) dan pembagian materi dakwah dalam butir bernomor, lalu kerangka periodisasi dakwah (dua periode, tiga tahapan Makkah) yang menjadi penanda subjudul bab-bab berikutnya. Kisah orang-orang pertama disajikan sebagai daftar nama dengan nasab/kabilah, dengan catatan kehati-hatian bahwa sebagian nama perlu diteliti. Pendapat ulama tentang shalat awal dikutip berurutan (Muqatil, Ibnu Hajar, Al-Harits bin Usamah, Ibnu Hisyam) tanpa memilih. Darul Arqam dibahas belakangan (hlm. 96–97) dalam konteks tekanan Quraisy, dengan analisis alasan strategisnya."
+ },
+ {
+  "bab": 24,
+  "kitab": "buthy",
+  "halaman": "sekitar 71–sekitar 77; 83–91",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Da'wah secara Terang-terangan (Jahriyatud Da'wah)",
+    "hlm": "sekitar 71"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "sekitar 74"
+   },
+   {
+    "judul": "Siasat Perundingan",
+    "hlm": "83"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "86"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Ibnu Hisyam: orang demi orang, lelaki dan wanita, masuk Islam hingga beritanya tersiar dan menjadi perbincangan di Makkah. Setelah tiga tahun dakwah tersembunyi, Allah memerintahkan Rasul-Nya menyampaikan secara terang (al-Hijr: 94).",
+    "hlm": "sekitar 71"
+   },
+   {
+    "teks": "Ayat lain yang dikutip pada perintah ini: asy-Syu'ara': 214–215 (memberi peringatan kepada kerabat terdekat dan merendahkan diri kepada orang beriman) dan al-Hijr: 89.",
+    "hlm": "72"
+   },
+   {
+    "teks": "Rasulullah ﷺ naik ke bukit Shafa dan memanggil 'Wahai Bani Fihr, wahai Bani 'Adi' hingga mereka berkumpul; yang tidak dapat hadir mengirim orang. Beliau bertanya apakah mereka akan percaya bila dikabarkan ada pasukan berkuda di balik gunung; mereka menjawab belum pernah mendapati beliau berdusta.",
+    "hlm": "72–73"
+   },
+   {
+    "teks": "Beliau lalu menyatakan diri pemberi peringatan dari azab yang pedih. Abu Lahab memprotes karena dikumpulkan hanya untuk itu, lalu turun ayat tentang binasanya kedua tangan Abu Lahab.",
+    "hlm": "73"
+   },
+   {
+    "teks": "Melaksanakan perintah memperingatkan kerabat, beliau mengumpulkan keluarganya dan menyeru satu per satu: Bani Ka'b bin Lu'ai, Bani Murrah bin Ka'b, Bani 'Abdi Syams, Bani 'Abdul Muththalib, dan Fathimah, agar menyelamatkan diri dari neraka. Beliau menegaskan tidak dapat membela mereka di hadapan Allah, hanya akan menyambung tali kekerabatan (muttafaq 'alaih, lafazh Muslim).",
+    "hlm": "73"
+   },
+   {
+    "teks": "Quraisy menentang dengan alasan tidak dapat meninggalkan agama warisan nenek moyang yang telah menjadi tradisi. Nabi ﷺ mengajak mereka membebaskan akal dari belenggu taqlid dan menjelaskan bahwa berhala tidak memberi manfaat atau bahaya (al-Baqarah: 170).",
+    "hlm": "73"
+   },
+   {
+    "teks": "Ketika beliau mencela tuhan-tuhan mereka dan mengecam taqlid buta, mereka sepakat memusuhi beliau, kecuali pamannya, Abu Thalib, yang membelanya.",
+    "hlm": "sekitar 74"
+   },
+   {
+    "teks": "Riwayat Ibnu Hisyam dari Ibnu Ishaq: 'Utbah bin Rabi'ah (Abul Walid), tokoh cendekia kaumnya, meminta izin majelis Quraisy untuk menemui Muhammad ﷺ dan menawarkan beberapa pilihan; Quraisy menyetujuinya.",
+    "hlm": "83"
+   },
+   {
+    "teks": "'Utbah menyebut beliau telah memecah persatuan kaumnya, lalu menawarkan: harta sampai menjadi orang terkaya, kehormatan dan kepemimpinan, kerajaan, atau tabib bila beliau dirasuki jin, dengan biaya berapa pun.",
+    "hlm": "83"
+   },
+   {
+    "teks": "Setelah 'Utbah selesai, Nabi ﷺ membacakan awal surat Fushshilat. Ketika sampai pada ancaman petir seperti yang menimpa 'Ad dan Tsamud (Fushshilat: 13), 'Utbah menutup mulut beliau dengan tangannya karena takut.",
+    "hlm": "84"
+   },
+   {
+    "teks": "'Utbah kembali dan berkata ia mendengar perkataan yang belum pernah ia dengar: bukan syair, bukan sihir, bukan mantra dukun. Ia menyarankan Quraisy membiarkan Muhammad, karena bila beliau berkuasa atas Arab, kemuliaannya kemuliaan mereka juga. Quraisy menjawab 'Utbah telah tersihir.",
+    "hlm": "84–sekitar 85"
+   },
+   {
+    "teks": "Ath-Thabari dan Ibnu Katsir: beberapa musyrik, termasuk al-Walid bin al-Mughirah dan al-'Ash bin Wail, menawarkan harta dan gadis tercantik agar beliau berhenti mencela tuhan mereka. Ditolak, mereka menawarkan ibadah bergantian sehari-sehari; itu pun ditolak, lalu turun surat al-Kafirun: 1–6.",
+    "hlm": "sekitar 85"
+   },
+   {
+    "teks": "Para pembesar Quraisy beramai-ramai datang mengulang tawaran kekuasaan, harta, dan pengobatan. Beliau menjawab tidak berdakwah karena menginginkan harta, kehormatan, atau kekuasaan; beliau diutus sebagai Rasul pembawa kabar gembira dan peringatan. Bila diterima, mereka bahagia di dunia dan akhirat; bila ditolak, beliau bersabar sampai Allah memutuskan.",
+    "hlm": "sekitar 85"
+   },
+   {
+    "teks": "Mereka lalu menuntut: agar Rabb beliau menjauhkan gunung-gunung, mengalirkan sungai seperti di Syam dan Irak, membangkitkan leluhur mereka terutama Qushay bin Kilab untuk ditanya, serta memberi beliau kebun, istana, dan tambang emas dan perak. Beliau menolak meminta hal itu kepada Allah.",
+    "hlm": "sekitar 85–86"
+   },
+   {
+    "teks": "Setelah perdebatan panjang mereka menuduh beliau belajar dari orang Yamamah bernama ar-Rahman, bersumpah tidak akan membiarkan beliau berdakwah sampai salah satu pihak binasa, lalu pergi.",
+    "hlm": "86"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Pertama: dakwah terang-terangan mengejutkan Quraisy dengan sesuatu yang asing sama sekali, tampak dari reaksi Abu Lahab dan kesepakatan para tokoh memusuhi beliau. Ini cukup menjawab orang yang menggambarkan Islam sebagai buah nasionalisme Arab; tuduhan itu dilontarkan demi tujuan, bukan karena benar.",
+    "hlm": "sekitar 74"
+   },
+   {
+    "teks": "Kedua: perintah khusus memperingatkan kerabat setelah perintah tabligh umum mengisyaratkan tingkatan tanggung jawab: terhadap diri sendiri; terhadap keluarga dan kerabat, kewajiban setiap Muslim yang sifatnya sama dengan dakwah Rasul kepada kaumnya, bahkan wajib 'memaksa' keluarga melaksanakannya; lalu tanggung jawab orang alim atas kampungnya dan penguasa atas negaranya, sebagai pengganti tanggung jawab Rasulullah ﷺ (ulama pewaris para nabi; penguasa disebut khalifah). Karena itu imam dan penguasa harus berilmu.",
+    "hlm": "sekitar 74–75"
+   },
+   {
+    "teks": "Nabi ﷺ sendiri memikul ketiganya: sebagai mukallaf atas dirinya, sebagai kepala keluarga atas keluarga dan kerabat, dan sebagai Nabi dan Rasul atas seluruh manusia.",
+    "hlm": "75"
+   },
+   {
+    "teks": "Ketiga: celaan beliau atas kaum yang menjadi 'tawanan' tradisi leluhur menunjukkan bahwa agama ini, akidah maupun hukumnya, bertumpu pada akal dan logika. Iman harus dibangun atas keyakinan dan pemikiran bebas, bukan kebiasaan; kitab mengutip bait Jauharatut Tauhid bahwa orang yang bertaqlid dalam tauhid imannya tidak lepas dari keraguan.",
+    "hlm": "75–76"
+   },
+   {
+    "teks": "Islam tidak mengandung unsur tradisi: akidahnya berdasar akal, hukumnya berdasar kemaslahatan dunia dan akhirat. Menyebut ibadah, hukum, dan akhlak Islam sebagai 'tradisi Islam' adalah istilah keliru yang disengaja, agar hukum seperti nikah, talak, dan jilbab dipandang tradisi yang boleh ditinggalkan.",
+    "hlm": "76–sekitar 77"
+   },
+   {
+    "teks": "Prinsip berdiri di atas akal dan bertujuan; prinsip Islam tidak pernah menyalahi kebenaran karena pembuatnya Pencipta akal. Prinsip mengatur perkembangan zaman, sedang tradisi ibarat benalu yang harus dibuang dari pemikiran sehat.",
+    "hlm": "sekitar 77"
+   },
+   {
+    "teks": "Pelajaran perundingan, pertama: dakwah beliau bersih dari kepentingan pribadi. Allah menakdirkan Quraisy menawarkan kekuasaan dan harta lebih dulu sebagai bantahan dini atas tuduhan para orientalis seperti Kramer dan van Vloten bahwa beliau berdakwah demi kekuasaan dan kekayaan; beliau menolak dan tetap tabah disiksa.",
+    "hlm": "86–87"
+   },
+   {
+    "teks": "Kehidupan sehari-hari beliau membuktikannya: 'Aisyah (Bukhari) menuturkan rak makanannya hampir kosong sampai beliau wafat; Anas (Bukhari) menuturkan beliau tidak pernah makan di atas meja makan dan roti halus; beliau tidur di atas tikar anyaman. Ketika para istri menuntut perbaikan nafkah, turun al-Ahzab: 28–29; beliau memberi pilihan, dan mereka memilih tetap bersama beliau.",
+    "hlm": "87–sekitar 89"
+   },
+   {
+    "teks": "Kedua: makna hikmah dalam dakwah. Syariat menentukan sarana sebagaimana menentukan tujuan; tujuan benar tidak membolehkan sarana apa saja. Menerima tawaran menjadi raja demi dakwah tidak dibenarkan karena bertentangan dengan prinsip dakwah; kemuliaan dan kejujuran harus ada pada tujuan dan sarana, sehingga para da'i justru dituntut lebih banyak berkorban.",
+    "hlm": "sekitar 89–90"
+   },
+   {
+    "teks": "Hikmah tidak disyariatkan untuk mempermudah tugas da'i atau menghindari kesulitan, tetapi untuk memilih jalan paling efektif agar diterima akal; hikmah adalah meletakkan sesuatu pada tempatnya. Di sinilah beda hikmah dengan tipu daya dan dengan sikap menyerah.",
+    "hlm": "90"
+   },
+   {
+    "teks": "Contohnya teguran surat 'Abasa ketika beliau berpaling dari 'Abdullah bin Ummi Maktum demi menarik hati tokoh Quraisy, walau niatnya mulia. Tidak seorang pun boleh mengubah atau meremehkan hukum Islam dengan dalih kebijaksanaan dakwah.",
+    "hlm": "90"
+   },
+   {
+    "teks": "Ketiga: sikap beliau didukung Allah (al-Isra': 90–93). Permintaan mukjizat mereka tidak dikabulkan bukan karena beliau tidak diberi mukjizat selain al-Qur'an, tetapi karena tuntutan itu lahir dari kekafiran, keangkuhan, dan penghinaan; seandainya tulus, Allah akan mengabulkannya (al-Hijr: 14–15).",
+    "hlm": "90–91"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "73",
+    "rujukan": "Muttafaq 'alaih (catatan 35, hadits seruan di Shafa)"
+   },
+   {
+    "hlm": "73",
+    "rujukan": "Muttafaq 'alaih, lafazh bagi Muslim (catatan 36, seruan kepada kerabat; OCR rusak sebagian)"
+   },
+   {
+    "hlm": "90",
+    "rujukan": "Diriwayatkan oleh Bukhari. Lihat pula Tafsir Ibnu Katsir ketika menafsirkan dua ayat tersebut (al-Ahzab: 28–29)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. sekitar 74: awal poin 'Kedua' terpotong (kalimat 'sebenarnya bisa saja Allah tidak memerintahkan Rasul...' tersambung langsung dengan jawabannya); maksud pertanyaan tidak utuh.",
+   "hlm. 73: catatan kaki 36 terbaca 'loi twt di4AqAbih,l*azhini bagi Muslim'."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Bab aplikasi ini memuat dua bagian kitab: 'Da'wah secara Terang-terangan' dan 'Siasat Perundingan' (tawaran 'Utbah dan pembesar Quraisy), karena keduanya tentang tanggapan Quraisy terhadap dakwah terbuka; di kitab, 'Penyiksaan' (Bab 25 aplikasi) terletak di antara keduanya. Kisah memakai riwayat Ibnu Hisyam/Ibnu Ishaq, ath-Thabari, dan Ibnu Katsir yang disebut di badan teks, hadits dirujuk ke Bukhari-Muslim di catatan kaki. 'Ibrah disusun 'Pertama, Kedua, Ketiga' dengan dalil ayat, lalu bantahan orientalis yang disebut namanya."
  },
  {
   "bab": 24,
@@ -670,6 +1059,99 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
    "hlm. 105: sifat tampan Ammarah bin Al-Walid (bukan sahabat, tetapi tidak perlu) tidak dirinci."
   ],
   "catatan_pola": "Subjudul mengikuti urutan peristiwa (kerabat, Shafa, Al-Hijr 94, utusan kepada Abu Thalib, musim haji), diselingi analisis penulis tentang makna surat dan alasan penolakan Quraisy. Kisah disajikan dengan dialog panjang dari Ibnu Ishaq dan riwayat hadits (Al-Bukhari, Muslim) yang disebut berdampingan sebagai pelengkap, bukan pesaing. Bila sumber tidak menyebut waktu, penulis memperkirakannya sendiri dengan membandingkan peristiwa lain (mis. pertengahan tahun keenam). Bagian 'Ide untuk Menghabisi Nabi' dan 'Duta Quraisy' disusun sebagai rangkaian contoh yang menuntun ke bab boikot."
+ },
+ {
+  "bab": 25,
+  "kitab": "buthy",
+  "halaman": "78–82",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Penyiksaan",
+    "hlm": "78"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "79"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Gangguan Quraisy kepada Rasulullah ﷺ dan para sahabat makin keras. Kitab membawakan riwayat 'Abdullah bin 'Amr bin al-'Ash (Bukhari); isi kisahnya hilang di OCR, yang tersisa hanya ucapan pembelaan agar mereka tidak membunuh orang yang mengakui Allah sebagai Rabb.",
+    "hlm": "78"
+   },
+   {
+    "teks": "Riwayat Bukhari: ketika Nabi ﷺ sujud di dekat beberapa orang Quraisy, 'Uqbah bin Abi Mu'ith datang membawa kotoran hewan dan melemparkannya ke punggung beliau. Beliau tidak mengangkat kepala sampai Fathimah datang membersihkannya dan melaknat pelakunya.",
+    "hlm": "78"
+   },
+   {
+    "teks": "Beliau juga menerima hinaan, ejekan, dan cemoohan setiap kali lewat di hadapan mereka.",
+    "hlm": "78"
+   },
+   {
+    "teks": "Ath-Thabari dan Ibnu Ishaq: sebagian mereka menaburkan tanah di kepala beliau ketika berjalan di lorong Makkah; seorang putri beliau membersihkannya sambil menangis, dan beliau menghiburnya bahwa Allah melindungi ayahnya.",
+    "hlm": "78"
+   },
+   {
+    "teks": "Para sahabat masing-masing merasakan berbagai siksaan; sebagian meninggal dan sebagian menjadi buta karenanya, tetapi semangat iman mereka tidak melemah. Penyiksaan itu terlalu banyak untuk disebut satu per satu.",
+    "hlm": "78–79"
+   },
+   {
+    "teks": "Riwayat Bukhari dari Khabbab bin al-Arat: ia datang ketika beliau berteduh di Ka'bah, meminta beliau memohonkan pertolongan. Beliau menyebut orang-orang terdahulu yang ditanam hidup-hidup, dibelah kepalanya, dan disisir dengan sisir besi, namun tetap teguh; Allah pasti menyempurnakan urusan ini hingga orang berjalan dari Shan'a ke Hadhramaut tanpa takut selain kepada Allah dan serigala atas kambingnya; 'tetapi kalian tergesa-gesa'.",
+    "hlm": "79"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Mengapa orang yang berada di jalan benar disiksa? Karena sifat pertama manusia di dunia adalah mukallaf: dakwah dan jihad adalah taklif terpenting, ubudiyah menuntut taklif, dan taklif menuntut kesiapan menanggung beban dan melawan hawa nafsu.",
+    "hlm": "79"
+   },
+   {
+    "teks": "Kewajiban hamba ada dua: berpegang pada Islam dan membangun masyarakat Islam, serta menempuh kesulitan dengan mengorbankan jiwa dan harta untuk itu. Perjuangan yang terlalu mudah tidak membuktikan ubudiyah dan tidak membedakan mukmin sejati dari munafik.",
+    "hlm": "79–80"
+   },
+   {
+    "teks": "Penderitaan para penyeru kepada Allah adalah sunnatullah sejak awal sejarah dan tuntutan tiga hal: sifat ubudiyah (adz-Dzariyat: 56), sifat taklif atas setiap mukallaf, dan pembuktian orang yang jujur dan yang dusta (al-'Ankabut: 1–3; Ali 'Imran: 142).",
+    "hlm": "80–81"
+   },
+   {
+    "teks": "Sunnatullah ini tidak berubah bahkan bagi para nabi dan orang pilihan; karena itu Rasulullah ﷺ dan sahabat juga dianiaya. Penyiksaan bukan rintangan, melainkan jalan biasa bagi yang ingin membuktikan iman; makin berat ujian makin dekat tujuan, sehingga Muslim harus makin optimis (al-Baqarah: 214).",
+    "hlm": "81"
+   },
+   {
+    "teks": "Jawaban beliau kepada Khabbab bermakna: siksaan adalah jalan yang memang harus ditempuh dan pertanda dekatnya kemenangan, bukan sebab putus asa.",
+    "hlm": "82"
+   },
+   {
+    "teks": "Beliau memberi kabar gembira penaklukan Persia dan Romawi, tetapi keduanya baru takluk setelah beliau wafat. Kemenangan terkait sunnatullah: kaum Muslimin harus lebih dulu 'membayar harga' kemenangan dan membuktikan bai'at mereka kepada Allah (at-Taubah: 111), meskipun Rasulullah ﷺ ada di tengah mereka.",
+    "hlm": "82"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "78",
+    "rujukan": "Diriwayatkan oleh Bukhari (catatan 37)"
+   },
+   {
+    "hlm": "78",
+    "rujukan": "Diriwayatkan oleh Bukhari (catatan 38)"
+   },
+   {
+    "hlm": "78",
+    "rujukan": "Tarikh ath-Thabari, 2/3?? dan Sirah Ibnu Hisyam, 1/?? (catatan 39; angka tak terbaca)"
+   },
+   {
+    "hlm": "79",
+    "rujukan": "Lihat penganiayaan yang dialami Rasulullah ﷺ dan sahabat di dalam Sirah Ibnu Hisyam, Tahdzibus Sirah, Nurul Yaqin oleh al-Khudhari, dan kitab-kitab sirah lainnya (catatan 40)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 78: isi kisah riwayat 'Abdullah bin 'Amr bin al-'Ash hilang di OCR; hanya penggalan ucapan akhirnya terbaca.",
+   "hlm. 78: perawi kisah kotoran hewan terbaca 'Abdullah bin Umar'; ditulis sebagai 'riwayat Bukhari' tanpa memastikan nama perawi.",
+   "hlm. 78: angka jilid/halaman pada catatan kaki 39 rusak ('2l3*|', 'llli8')."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kisah singkat (gangguan atas Nabi ﷺ lalu atas sahabat) dengan hadits-hadits Bukhari, disusul 'ibrah panjang berbentuk tanya-jawab teologis: mengapa orang benar disiksa, dijawab dengan konsep ubudiyah, taklif, dan sunnatullah, berdalil rangkaian ayat. Kitab tidak merinci kisah Bilal atau keluarga Yasir; pembaca dirujuk ke Ibnu Hisyam, Tahdzibus Sirah, dan Nurul Yaqin."
  },
  {
   "bab": 25,
@@ -966,6 +1448,147 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
    "hlm. 132: uraian tentang perawakan dan penampilan fisik Rasulullah ﷺ dalam faktor kedua dilewati."
   ],
   "catatan_pola": "Bagian ini disusun tematik dengan daftar bernomor: cara-cara menghadang dakwah (1–4), lalu contoh gangguan per tokoh musyrik (Abu Lahab, istrinya, tetangga, Uqbah, Umayyah, Ubay, Al-Akhnas, Abu Jahal) yang masing-masing dikaitkan dengan ayat yang turun. Daftar korban siksaan disajikan per nama dengan nama pemiliknya. Penulis menyebut beberapa riwayat berdampingan (Ibnu Jarir, Ath-Thabarani, Abd bin Humaid, Ibnu Ishaq) dan menjelaskan perbedaannya karena peristiwa berulang. Bab ditutup analisis enam faktor keteguhan yang diisi ayat dan kisah, bersumber terutama dari Al-Bukhari, Muslim, Ibnu Hisyam, dan Al-Bidayah."
+ },
+ {
+  "bab": 26,
+  "kitab": "buthy",
+  "halaman": "99–sekitar 107",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Hijrah Pertama dalam Islam",
+    "hlm": "99"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "101"
+   },
+   {
+    "judul": "Utusan Pertama Menemui Rasulullah ﷺ",
+    "hlm": "105"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "106"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Melihat keganasan kaum musyrik makin keras sedang beliau tidak mampu melindungi kaum Muslimin, Nabi ﷺ menganjurkan mereka hijrah ke Habasyah karena di sana ada raja yang sangat adil, tak seorang pun dianiaya di bawah kekuasaannya, sampai Allah memberi jalan keluar.",
+    "hlm": "99"
+   },
+   {
+    "teks": "Mereka berangkat menghindari fitnah dan lari kepada Allah membawa agama; inilah hijrah pertama dalam Islam. Di antara muhajirin terkemuka: 'Utsman bin 'Affan bersama istrinya Ruqayyah binti Rasulullah ﷺ, Abu Hudzaifah bersama istrinya, Zubair bin al-'Awwam, Mush'ab bin 'Umair, dan 'Abdurrahman bin 'Auf. Akhirnya lebih dari delapan puluh sahabat berkumpul di Habasyah.",
+    "hlm": "99"
+   },
+   {
+    "teks": "Quraisy mengutus 'Abdullah bin Abi Rabi'ah dan 'Amr bin al-'Ash (sebelum ia masuk Islam) membawa berbagai hadiah untuk raja, para pembantu, dan pendetanya, agar kaum Muslimin ditolak dan dikembalikan ke Makkah. Keduanya lebih dulu melobi para pembantu dan uskup.",
+    "hlm": "99"
+   },
+   {
+    "teks": "Najasyi menolak menyerahkan kaum Muslimin sebelum menanyai mereka. Ia bertanya agama apa yang membuat mereka meninggalkan agama kaumnya dan tidak masuk agamanya.",
+    "hlm": "99–sekitar 100"
+   },
+   {
+    "teks": "Ja'far bin Abi Thalib menjadi juru bicara: dahulu mereka kaum jahiliyah yang menyembah berhala, makan bangkai, berbuat keji, memutus kerabat, menyakiti tetangga, dan yang kuat menindas yang lemah; lalu Allah mengutus Rasul yang mereka kenal nasab, kejujuran, dan kesuciannya, yang mengajak bertauhid, berkata benar, menunaikan amanat, menyambung kerabat, berbuat baik kepada tetangga, menjauhi yang haram, serta shalat dan puasa. Karena itu mereka dimusuhi dan disiksa, lalu memilih negeri sang raja.",
+    "hlm": "sekitar 100"
+   },
+   {
+    "teks": "Diminta menunjukkan wahyu yang dibawa Nabi ﷺ, Ja'far membacakan surat Maryam. Najasyi berlinang air mata dan berkata bahwa yang dibaca itu dan yang dibawa 'Isa keluar dari satu pancaran cahaya, lalu menolak menyerahkan mereka kepada kedua utusan.",
+    "hlm": "sekitar 100"
+   },
+   {
+    "teks": "Esoknya kedua utusan menuduh kaum Muslimin menjelekkan 'Isa putra Maryam. Ditanya lagi, Ja'far menjelaskan ajaran Nabi mereka (Muhammad ﷺ): 'Isa hamba Allah, utusan-Nya, ruh-Nya, dan kalimat-Nya yang disampaikan kepada Maryam yang perawan. Najasyi mengambil sebatang lidi dan berkata keyakinannya tidak berbeda kecuali sebesar lidi itu.",
+    "hlm": "sekitar 100–101"
+   },
+   {
+    "teks": "Najasyi mengembalikan hadiah Quraisy; kaum Muslimin tinggal tenteram di Habasyah, sedang kedua utusan pulang dengan tangan hampa.",
+    "hlm": "101"
+   },
+   {
+    "teks": "Setelah beberapa waktu sampai berita bahwa penduduk Makkah masuk Islam; mereka pun kembali. Mendekati Makkah mereka tahu berita itu tidak benar, sehingga tak seorang pun masuk kecuali dengan perlindungan tokoh Quraisy atau sembunyi-sembunyi. Mereka berjumlah tiga puluh orang; di antaranya 'Utsman bin Mazh'un dengan perlindungan al-Walid bin al-Mughirah dan Abu Salamah dengan perlindungan Abu Thalib.",
+    "hlm": "101"
+   },
+   {
+    "teks": "Catatan kaki kitab: Najasyi termasuk yang beriman kepada Rasulullah ﷺ; ketika ia wafat, beliau mengabarkan kematiannya kepada para sahabat lalu datang ke masjid dan menshalatkannya.",
+    "hlm": "103"
+   },
+   {
+    "teks": "Ketika Rasulullah ﷺ dan sahabat sedang disiksa, datang utusan dari luar Makkah untuk mempelajari Islam: lebih dari tiga puluh orang Nasrani Habasyah yang datang bersama Ja'far bin Abi Thalib. Setelah bertemu beliau dan mendengar ayat al-Qur'an, mereka semua beriman.",
+    "hlm": "105"
+   },
+   {
+    "teks": "Abu Jahal mendatangi mereka dan mencela mereka sebagai utusan paling bodoh yang meninggalkan agamanya sebelum sempat duduk tenang. Mereka menjawab dengan salam dan memilih jalan mereka sendiri. Tentang mereka turun al-Qashash: 52–55 (kitab menulis 52–53).",
+    "hlm": "105–106"
+   },
+   {
+    "teks": "Dalam riwayat lain jumlah utusan Nasrani itu disebut lebih dari empat puluh orang.",
+    "hlm": "106"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Pertama: berpegang pada agama dan menegakkannya adalah sumber setiap kekuatan dan pagar bagi semua hak (harta, tanah, kebebasan, kehormatan). Negeri, harta, dan kehidupan dijadikan sarana mempertahankan akidah dan siap dikorbankan bila perlu; bila agama tegak, yang dikorbankan akan kembali lebih kuat.",
+    "hlm": "101"
+   },
+   {
+    "teks": "Sunnatullah sepanjang sejarah: kekuatan moral melindungi peradaban dan kekuatan material. Bangsa yang maju secara materi tetapi rusak akhlak dan sistem sosialnya sedang menuju kehancuran, sedang bangsa yang berkorban demi akidah yang benar akan memperoleh kembali negeri dan hartanya.",
+    "hlm": "sekitar 102"
+   },
+   {
+    "teks": "Karena itu hijrah disyariatkan. Hijrah sendiri adalah bentuk penderitaan demi agama, bukan menghindar mencari kesenangan. Makkah saat itu belum Darul Islam, sehingga kondisinya sama dengan Habasyah; negeri mana pun yang lebih memungkinkan menjalankan agama dan berdakwah lebih patut ditinggali.",
+    "hlm": "sekitar 102–103"
+   },
+   {
+    "teks": "Hukum hijrah dari Darul Islam ada tiga: wajib bila Muslim tidak dapat menjalankan syiar Islam (shalat, puasa, azan, haji); boleh bila ia menghadapi cobaan yang menyulitkan; haram bila hijrahnya membuat terabaikan kewajiban yang tidak dapat dilaksanakan orang lain.",
+    "hlm": "103"
+   },
+   {
+    "teks": "Kedua: ada titik temu prinsip Nabi Muhammad ﷺ dan Nabi 'Isa. Najasyi, Nasrani yang tulus, membenarkan penjelasan al-Qur'an tentang 'Isa di hadapan para uskup; seandainya ajaran 'anak Allah' dan trinitas benar, ia tentu membela Quraisy. Ini bukti semua nabi membawa akidah yang sama, dan perselisihan ahli kitab muncul karena dengki.",
+    "hlm": "103"
+   },
+   {
+    "teks": "Ketiga: bila perlu, kaum Muslimin boleh meminta perlindungan non-Muslim, baik ahli kitab seperti Najasyi (yang kemudian masuk Islam) maupun musyrik, seperti para pelindung kaum Muslimin ketika kembali ke Makkah.",
+    "hlm": "103"
+   },
+   {
+    "teks": "Syaratnya perlindungan itu tidak membahayakan dakwah, tidak mengubah hukum agama, dan tidak menghalangi nahi munkar. Dalilnya: ketika Abu Thalib meminta beliau berhenti berdakwah dan mencela berhala, Rasulullah ﷺ menyatakan keluar dari perlindungan pamannya dan menolak diam.",
+    "hlm": "104"
+   },
+   {
+    "teks": "Datangnya utusan Nasrani di tengah siksaan, boikot, dan tekanan adalah bukti bahwa penderitaan para aktivis dakwah bukan kegagalan; musuh tidak mampu menghalangi tersebarnya Islam. Abu Jahal seakan menyadarinya, terlihat dari ucapannya yang kasar.",
+    "hlm": "106"
+   },
+   {
+    "teks": "Iman para utusan itu kelanjutan iman mereka kepada 'Isa dan Injil yang memerintahkan mengikuti Rasul sesudahnya, bukan pindah ke agama lain (al-Qashash: 53). Karena itu ahli kitab cukup diajak menegakkan Taurat dan Injil (al-Ma'idah: 68).",
+    "hlm": "106–sekitar 107"
+   },
+   {
+    "teks": "Ad-Dinul Haq hanya satu sejak Adam sampai Nabi Muhammad ﷺ; ungkapan 'agama-agama langit' tidak benar. Yang beragam adalah syariat langit, dan setiap syariat menghapus sebelumnya; din atau akidah tidak boleh disamakan dengan syariat (hukum amaliah ibadah dan muamalah).",
+    "hlm": "sekitar 107"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "99",
+    "rujukan": "Inilah yang benar sebagaimana disebutkan oleh Ibnu Hisyam di dalam Sirah-nya, 1/?33 dan Fathul Bari, 7/?30 (catatan 42; angka terbaca 'l/133' dan '7ll30')"
+   },
+   {
+    "hlm": "103",
+    "rujukan": "Tafsir al-Qurthubi, 5/?35 dan Ahkamul Qur'an oleh Ibnul 'Arabi, ?/887 (catatan 43; angka kurang jelas)"
+   },
+   {
+    "hlm": "105–106",
+    "rujukan": "Diriwayatkan oleh Ibnu Ishaq, Muqatil, dan ath-Thabrani dari Sa'id bin Jubair. Lihat Ibnu Katsir, al-Qurthubi, dan an-Naisaburi dalam menafsirkan kedua ayat ini (catatan 45)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 99: catatan kaki 42 tidak jelas merujuk ke angka apa (kemungkinan jumlah muhajirin) dan angka halamannya rusak.",
+   "hlm. 103: contoh perlindungan musyrik terbaca 'Abu Thalib paman Rasulullah saw ketika masuk Makkah sepulangnya dari Tha'if'; kalimat ini janggal (di bab Tha'if kitab sendiri menyebut al-Muth'im bin 'Adi), mungkin rusak OCR, sehingga tidak dimasukkan apa adanya.",
+   "hlm. 105–106: nomor akhir ayat al-Qashash terbaca '52 - 53', padahal kutipan terjemahannya sampai ayat tentang menolak orang jahil."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Dua bagian kitab digabung di bab ini: hijrah ke Habasyah (kisah dari Ibnu Hisyam dengan dialog Ja'far–Najasyi agak rinci) dan utusan Nasrani Habasyah yang datang ke Makkah. Masing-masing diikuti 'ibrah bernomor: fiqh hijrah (tiga hukum, dari al-Qurthubi dan Ibnul 'Arabi), kesatuan akidah para nabi, hukum meminta perlindungan non-Muslim beserta syaratnya. Perbedaan jumlah utusan (30 atau 40 lebih) disebut tanpa memilih."
  },
  {
   "bab": 26,
@@ -1358,6 +1981,112 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
  },
  {
   "bab": 28,
+  "kitab": "buthy",
+  "halaman": "92–98",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Pemboikotan Ekonomi",
+    "hlm": "92"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "94"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Menurut beberapa sanad dari Musa bin 'Uqbah, Ibnu Ishaq, dan lainnya: Quraisy bersepakat membunuh Rasulullah ﷺ dan menyampaikannya kepada Bani Hasyim dan Bani 'Abdul Muththalib, tetapi mereka menolak menyerahkan beliau.",
+    "hlm": "92"
+   },
+   {
+    "teks": "Gagal membunuh, Quraisy sepakat mengucilkan beliau, kaum Muslimin, serta Bani Hasyim dan Bani Muththalib yang melindunginya: tidak saling menikahi, tidak berjual beli, tidak menerima perdamaian, dan tidak berbelas kasihan, sampai beliau diserahkan untuk dibunuh. Naskah perjanjian digantung di dalam Ka'bah.",
+    "hlm": "92"
+   },
+   {
+    "teks": "Perjanjian dipegang tiga tahun, sejak Muharram tahun ketujuh kenabian sampai tahun kesepuluh; ada pendapat lain bahwa boikot hanya dua tahun.",
+    "hlm": "92"
+   },
+   {
+    "teks": "Urutan peristiwa diperselisihkan: riwayat Musa bin 'Uqbah menunjukkan boikot terjadi sebelum perintah hijrah ke Habasyah, bahkan perintah hijrah dikeluarkan ketika boikot berlangsung; riwayat Ibnu Ishaq menyebut perjanjian ditulis setelah sahabat hijrah ke Habasyah dan setelah 'Umar masuk Islam.",
+    "hlm": "92"
+   },
+   {
+    "teks": "Bani Hasyim, Bani Muththalib, dan kaum Muslimin, termasuk Rasulullah ﷺ, dikepung di syi'b Bani Muththalib (di Makkah ada beberapa syi'b). Muslim dan kafir dari kedua kabilah berkumpul di sana, kecuali Abu Lahab ('Abdul 'Uzza bin 'Abdul Muththalib) yang bergabung dengan Quraisy. Kaum Muslimin bertahan karena agama, yang kafir karena fanatisme kabilah.",
+    "hlm": "92–93"
+   },
+   {
+    "teks": "Riwayat shahih menyebut mereka kekurangan makanan sampai makan dedaunan. As-Suhaili: setiap kafilah datang, sahabat di luar kepungan pergi ke pasar membeli makanan, tetapi Abu Lahab berteriak agar pedagang menaikkan harga berlipat dan menjamin mereka tidak rugi, sehingga kaum Muslimin pulang dengan tangan kosong.",
+    "hlm": "93"
+   },
+   {
+    "teks": "Awal tahun ketiga boikot, Bani Qushay mengecam boikot dan sepakat membatalkannya. Allah telah mengirim rayap memakan lembaran perjanjian kecuali beberapa kalimat yang menyebut nama Allah.",
+    "hlm": "93"
+   },
+   {
+    "teks": "Rasulullah ﷺ mengabarkannya kepada Abu Thalib, yang bertanya apakah Tuhannya yang memberitahu, dan beliau menjawab ya. Abu Thalib bersama sejumlah kaumnya mendatangi Quraisy seolah menerima syarat mereka, lalu naskah diambil dalam keadaan masih terlipat.",
+    "hlm": "93"
+   },
+   {
+    "teks": "Abu Thalib menyampaikan kabar dari keponakannya yang tidak pernah berdusta: bila benar, hentikan kezaliman ini; bila tidak, ia akan menyerahkan keponakannya. Mereka setuju, membuka naskah, dan mendapatinya benar, tetapi menyebutnya sihir dan bertambah sesat serta memusuhi.",
+    "hlm": "93–94"
+   },
+   {
+    "teks": "Lima tokoh Quraisy kemudian membatalkan perjanjian: (nama pertama rusak) bin 'Umar bin al-Harits, Zuhair bin Umayyah, Muth'im bin 'Adi, Abul Bakhtari bin Hisyam, dan Zam'ah bin al-Aswad.",
+    "hlm": "94"
+   },
+   {
+    "teks": "Yang pertama bergerak terang-terangan adalah Zuhair bin Umayyah: ia mendatangi orang-orang di sekitar Ka'bah dan mengecam mereka makan minum sementara Bani Hasyim dan Bani Muththalib dibiarkan binasa, bersumpah tidak diam sebelum naskah zalim itu dirobek. Empat lainnya menyusul; Muth'im bin 'Adi merobek naskah; mereka lalu meminta Bani Hasyim, Bani Muththalib, dan kaum Muslimin kembali ke tempat masing-masing.",
+    "hlm": "94"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Boikot menggambarkan puncak penderitaan selama tiga tahun. Kaum musyrik Bani Hasyim dan Bani Muththalib ikut menanggungnya karena hamiyyah kekerabatan dan enggan terhina bila keponakan mereka dibunuh pihak luar, tanpa pertimbangan akidah; mereka memadukan dua keinginan: berpegang pada syirik dan fanatisme membela kerabat.",
+    "hlm": "94"
+   },
+   {
+    "teks": "Kaum Muslimin, terutama Rasulullah ﷺ, bersabar karena mengikuti perintah Allah, mengutamakan akhirat, dan memandang dunia rendah dibanding ridha Allah.",
+    "hlm": "94–95"
+   },
+   {
+    "teks": "Tuduhan bahwa 'ashabiyah Bani Hasyim yang mengawal dakwah tidak berdasar: fanatisme jahiliyah tidak memandang prinsip benar atau batil; yang dibela adalah diri beliau dari 'orang luar', bukan risalahnya; mereka pun tidak mampu meringankan penderitaan kaum Muslimin. Meski demikian, pembelaan seperti itu boleh dimanfaatkan sebagai salah satu sarana jihad.",
+    "hlm": "95"
+   },
+   {
+    "teks": "Tuduhan bahwa dakwah ini revolusi ekonomi kaum lapar atau revolusi kiri terbantah: mereka menolak tawaran kekuasaan dan harta, bertahan makan dedaunan, tetap setia mendampingi beliau, dan meninggalkan seluruh harta ketika hijrah ke Madinah.",
+    "hlm": "95–96"
+   },
+   {
+    "teks": "Dua dalih penuduh dijawab. Mayoritas pengikut awal fakir dan budak karena syariat keadilan wajar ditentang para penindas dan mudah diterima orang yang tidak terlibat kezaliman. Para sahabat menaklukkan Romawi dan Persia setelah menjalankan Islam dengan baik, dan itu bukan bukti mereka masuk Islam demi takhta.",
+    "hlm": "96–sekitar 97"
+   },
+   {
+    "teks": "Seandainya tujuan 'Umar dan Sa'd bin Abi Waqqash di al-Qadisiyah merebut harta Kisra, mereka akan gagal. Rub'i bin 'Amir menancapkan tombaknya di permadani istana Rustum dan menawarkan: bila masuk Islam, kalian beserta tanah dan harta kalian kami tinggalkan. Dunia diberikan kepada mereka justru karena mereka tidak memikirkannya (al-Qashash: 5).",
+    "hlm": "sekitar 97–98"
+   }
+  ],
+  "rujukan_kitab": [],
+  "beda_dengan_data_lama": [
+   {
+    "tentang": "Nama tempat pengepungan",
+    "kitab_baru": "syi'b (permukiman) Bani Muththalib; kitab mencatat di Makkah ada beberapa syi'b (hlm. 92)",
+    "data_lama": "Bani Hasyim dan Bani al-Muththalib \"masuk bersamanya ke syi'b-nya\", yaitu syi'b Abu Thalib — Ibnu Hisyam, 1/351 (Shamela ID: 23833)"
+   },
+   {
+    "tentang": "Urutan boikot dan hijrah ke Habasyah",
+    "kitab_baru": "Ada dua riwayat: Musa bin 'Uqbah — boikot sebelum perintah hijrah ke Habasyah, perintah hijrah keluar saat boikot; Ibnu Ishaq — sesudah hijrah ke Habasyah dan Islamnya 'Umar (hlm. 92)",
+    "data_lama": "Sebab boikot: para sahabat aman di Habasyah, 'Umar masuk Islam, Islam menyebar — Ibnu Hisyam, 1/350 (23833); versi Musa bin 'Uqbah tidak tercatat"
+   }
+  ],
+  "tak_terbaca": [
+   "hlm. 94: nama tokoh pertama pembatal perjanjian rusak di OCR ('fli9yary bin Umar bin al-Harits'); tidak dipastikan.",
+   "hlm. 92–98: tidak ada catatan kaki bernomor yang terbaca pada bagian ini."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kisah boikot disusun dari Musa bin 'Uqbah dan Ibnu Ishaq (disebut di badan teks), dengan perbedaan riwayat tentang lama boikot (tiga atau dua tahun) dan urutannya terhadap hijrah Habasyah ditampilkan berdampingan. Bagian 'ibrah hampir seluruhnya bantahan terhadap tafsir materialis/kesukuan atas sirah ('ashabiyah, revolusi ekonomi, revolusi kiri), dengan pola pertanyaan retoris berulang."
+ },
+ {
+  "bab": 28,
   "kitab": "rahiq",
   "halaman": "117–123",
   "judul_dalam_kitab": [
@@ -1513,6 +2242,73 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Bab disusun kronologis dengan subjudul tegas dan penetapan waktu yang pasti (awal Muharram tahun ke-7 sampai Muharram tahun ke-10), yang dasar perhitungannya dijelaskan di catatan kaki melalui tanggal wafat Abu Thalib. Perbedaan tentang penulis piagam dikutip dari Ibnul Qayyim beserta tarjihnya. Kisah pembatalan berupa dialog bertahap antartokoh. Di akhir penulis menyatakan metodenya: menghimpun dari beberapa sumber yang sedikit berbeda lalu memilih yang lebih kuat setelah dibandingkan."
+ },
+ {
+  "bab": 29,
+  "kitab": "buthy",
+  "halaman": "108–111",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Tahun Berduka Cita ('Aamul Huzni)",
+    "hlm": "108"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "108"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Pada tahun kesepuluh kenabian wafat istri Nabi ﷺ, Khadijah binti Khuwailid, dan pamannya, Abu Thalib. Ibnu Sa'd dalam Thabaqat: selisih waktu kematian keduanya hanya satu bulan lima hari.",
+    "hlm": "108"
+   },
+   {
+    "teks": "Menurut Ibnu Hisyam, Khadijah adalah 'menteri kebenaran' bagi Islam yang selalu menghibur dan membesarkan hati beliau saat menghadapi masalah berat; Abu Thalib mendukung beliau di hadapan kaumnya.",
+    "hlm": "108"
+   },
+   {
+    "teks": "Ibnu Hisyam: setelah Abu Thalib wafat, Quraisy makin leluasa menyiksa, sampai orang awam berani melempar kotoran ke kepala beliau. Seorang putri beliau membersihkannya sambil menangis, dan beliau menenangkannya bahwa Allah akan menolong ayahnya.",
+    "hlm": "108"
+   },
+   {
+    "teks": "Nabi ﷺ menamakan tahun ini 'Tahun Duka Cita' karena beratnya penderitaan di jalan dakwah pada tahun itu.",
+    "hlm": "108"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Hikmah dipercepatnya wafat Abu Thalib sebelum kaum Muslimin kuat: seandainya ia hidup mendampingi beliau sampai tegaknya negara di Madinah, akan timbul kesan dialah tokoh di balik layar dakwah, dan bahwa beliau bernasib baik terlindungi sementara sahabat disiksa.",
+    "hlm": "108–sekitar 109"
+   },
+   {
+    "teks": "Kehilangan dua pelindung lahiriah ini menampakkan dua hakikat. Pertama, perlindungan dan kemenangan hanya dari Allah, dengan atau tanpa pembelaan manusia. Kedua, 'ishmah yang dijanjikan (al-Ma'idah: 67) bukan bebas dari gangguan, tetapi perlindungan dari pembunuhan dan dari rintangan yang dapat menghentikan dakwah; karena itu setelah al-Hijr: 94–95 Allah berfirman tentang sempitnya dada beliau (al-Hijr: 97–99).",
+    "hlm": "sekitar 109–110"
+   },
+   {
+    "teks": "Termasuk sunnatullah bahwa beliau menghadapi cobaan berat, agar para da'i di setiap zaman menganggap ringan cobaan mereka. Seandainya beliau berhasil tanpa derita, umat sesudahnya ingin berdakwah dengan 'santai' dan merasa berat menghadapi ujian.",
+    "hlm": "110"
+   },
+   {
+    "teks": "Anggapan bahwa tahun itu dinamakan 'tahun duka cita' semata karena kehilangan paman dan istri, lalu dijadikan dalih upacara berkabung berhari-hari dengan bendera, adalah keliru. Kesedihan beliau karena hampir seluruh pintu dakwah tertutup setelah wafat keduanya; ke mana pun beliau pergi, jalan tertutup dan orang mencemooh.",
+    "hlm": "110–111"
+   },
+   {
+    "teks": "Kesedihan karena manusia berpaling dari kebenaran begitu berat sehingga Allah menurunkan ayat penghibur yang mengingatkan bahwa tugas beliau hanya menyampaikan (al-An'am: 33–35).",
+    "hlm": "111"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "108",
+    "rujukan": "Diriwayatkan oleh Ibnu Ishaq. Lihat pula Tarikh ath-Thabari, 2/344 (catatan 46)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. sekitar 109: beberapa baris berulang dan terpotong ('sampai tegaknya negara Islam di Madinah ... terhindar dari gangguan kaum musyrik'); makna umum terbaca."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kisah hanya satu halaman (data wafat dan dampaknya), selebihnya 'ibrah tentang hikmah takdir dan makna 'ishmah, berdalil rangkaian ayat. Penulis juga meluruskan praktik yang dikaitkan dengan penamaan 'Tahun Duka Cita'. Kitab menyebut penamaan itu dari Nabi ﷺ tanpa catatan kaki."
  },
  {
   "bab": 29,
@@ -1682,6 +2478,166 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
  },
  {
   "bab": 30,
+  "kitab": "buthy",
+  "halaman": "sekitar 112–sekitar 122",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Hijrah Rasulullah ﷺ ke Tha'if",
+    "hlm": "sekitar 112"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "sekitar 114"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Setelah berbagai siksaan Quraisy, Rasulullah ﷺ berangkat ke Tha'if mencari perlindungan dan dukungan Bani Tsaqif, serta berharap mereka menerima ajaran yang beliau bawa.",
+    "hlm": "sekitar 112"
+   },
+   {
+    "teks": "Di Tha'if beliau menemui para pemuka Bani Tsaqif yang berkuasa, berbicara tentang Islam dan mengajak beriman. Ajakan ditolak mentah-mentah dan dijawab kasar; permintaan beliau agar kedatangannya dirahasiakan dari Quraisy pun ditolak.",
+    "hlm": "sekitar 112"
+   },
+   {
+    "teks": "Mereka mengerahkan orang jahat dan budak untuk mencerca dan melempari beliau dengan batu hingga kedua kaki beliau cedera. Zaid bin Haritsah berusaha keras melindungi beliau sampai kepalanya sendiri terluka (Thabaqat Ibnu Sa'd).",
+    "hlm": "sekitar 112"
+   },
+   {
+    "teks": "Para pengejar baru berhenti setelah beliau sampai di kebun milik (anak-anak) Rabi'ah. Dua anak Rabi'ah yang berada di dalam kebun memperhatikan beliau. Di bawah naungan pohon anggur beliau menengadahkan kepala dan berdoa.",
+    "hlm": "sekitar 112"
+   },
+   {
+    "teks": "Isi doa (parafrase terjemahan kitab): beliau mengadukan lemahnya kekuatan, sedikitnya daya, dan tak berdayanya di hadapan manusia; menyebut Allah pelindung orang lemah; bertanya kepada siapa dirinya akan diserahkan; menyatakan tidak peduli selama Allah tidak murka; berlindung dengan cahaya wajah-Nya dari murka-Nya; dan mengakui tiada daya dan kekuatan selain dengan-Nya.",
+    "hlm": "sekitar 112–113"
+   },
+   {
+    "teks": "Dua anak Rabi'ah merasa iba dan menyuruh pelayan Nasrani mereka, 'Addas, membawakan anggur. Beliau mengucap 'Bismillah' sebelum makan; 'Addas heran karena ucapan itu tak pernah diucapkan penduduk daerah itu.",
+    "hlm": "113"
+   },
+   {
+    "teks": "'Addas mengaku Nasrani dari Ninawa (desa di Maushil). Beliau bertanya apakah dari negeri orang saleh Yunus bin Matta, lalu menerangkan bahwa Yunus saudaranya, sama-sama nabi. 'Addas berlutut dan mencium kepala, kedua tangan, dan kedua kaki beliau.",
+    "hlm": "113"
+   },
+   {
+    "teks": "Ibnu Ishaq: dalam perjalanan pulang ke Makkah, di Nakhlah beliau bangun tengah malam untuk shalat. Sekelompok jin lewat dan mendengar bacaan beliau, lalu kembali kepada kaumnya mengajak beriman (al-Ahqaf: 29–31; al-Jin: 1).",
+    "hlm": "sekitar 114"
+   },
+   {
+    "teks": "Zaid bin Haritsah bertanya bagaimana beliau akan pulang ke Makkah padahal penduduknya telah mengusir beliau. Beliau menjawab bahwa Allah akan memberi jalan keluar, menolong agama-Nya, dan membela Nabi-Nya.",
+    "hlm": "sekitar 114"
+   },
+   {
+    "teks": "Beliau mengutus seorang lelaki Khuza'ah kepada Muth'im bin 'Adi meminta perlindungan untuk masuk Makkah. Muth'im menerimanya, dan beliau kembali memasuki Makkah.",
+    "hlm": "sekitar 114"
+   },
+   {
+    "teks": "Hadits Bukhari dan Muslim dari 'Aisyah: ditanya apakah pernah mengalami yang lebih berat dari Uhud, beliau menyebut hari 'Aqabah, ketika dakwahnya kepada Ibnu 'Abdi Yalil bin 'Abdi Kulal ditolak. Beliau berjalan dengan perasaan kalut dan baru tersadar di Qarnuts Tsa'alib; Jibril datang bersama malaikat penjaga gunung yang menawarkan membalikkan al-Akhsyabain ke atas mereka, tetapi beliau berharap Allah mengeluarkan dari keturunan mereka orang yang menyembah Allah semata.",
+    "hlm": "115–116"
+   },
+   {
+    "teks": "Riwayat Bukhari dari Ibnu 'Abbas: Nabi ﷺ berangkat bersama sejumlah sahabat menuju pasar 'Ukazh. Setan-setan terhalang dari kabar langit dan dilempari bintang, lalu menyebar ke timur dan barat mencari sebabnya. Rombongan yang menuju Tihamah mendapati beliau di Nakhlah sedang mengimami shalat Shubuh; mereka mendengar al-Qur'an, menyimpulkan inilah penghalang mereka, kembali kepada kaumnya, dan turun al-Jin: 1.",
+    "hlm": "119"
+   },
+   {
+    "teks": "Riwayat Muslim dan Tirmidzi serupa, dengan tambahan di awal bahwa beliau tidak membacakan kepada jin dan tidak melihat mereka. Al-'Asqalani: Bukhari seakan sengaja membuang lafazh ini karena riwayat Ibnu Mas'ud didahulukan atas penafian Ibnu 'Abbas; Muslim sendiri meriwayatkan hadits Ibnu Mas'ud bahwa penyeru dari jin datang, beliau pergi bersamanya dan membacakan al-Qur'an. Keduanya dikompromikan: peristiwa terjadi beberapa kali.",
+    "hlm": "119"
+   },
+   {
+    "teks": "Riwayat Bukhari, Muslim, dan Tirmidzi berbeda dari riwayat Ibnu Ishaq dalam dua hal: Ibnu Ishaq menyebut beliau shalat sendirian, dan tidak menyebut shalat Shubuh.",
+    "hlm": "sekitar 120"
+   },
+   {
+    "teks": "Kitab menjawab dua kemusykilan riwayat Bukhari. Pertama, beliau ke Tha'if hanya bersama Zaid: mungkin beliau bertemu para sahabat di Nakhlah (tempat dekat Makkah) lalu shalat bersama mereka. Kedua, shalat lima waktu baru disyariatkan sesudah Isra' Mi'raj yang menurut jumhur terjadi setelah Tha'if: peristiwa jin terjadi lebih dari sekali, riwayat Ibnu 'Abbas dan Ibnu Mas'ud sama-sama shahih, dan ini pendapat jumhur ulama peneliti; bila Isra' sebelum Tha'if, tidak ada kemusykilan.",
+    "hlm": "sekitar 120"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Pertama: penderitaan di Tha'if adalah bagian dari tabligh. Beliau diutus bukan hanya menyampaikan akidah, ibadah, akhlak, dan muamalah, tetapi juga mengajarkan cara bersabar dan menguatkan kesabaran (Ali 'Imran: 200). Seperti sabda 'shalatlah sebagaimana kalian melihat aku shalat' dan 'ambillah manasik dariku', seakan beliau berkata: bersabarlah sebagaimana kalian melihat aku bersabar.",
+    "hlm": "sekitar 114–115"
+   },
+   {
+    "teks": "Doa di kebun bukan tanda putus asa. Beliau menghadapi penganiayaan dengan ridha dan sabar, dan tidak membalas walau mampu, sebagaimana tampak dari jawaban beliau kepada malaikat penjaga gunung.",
+    "hlm": "115–116"
+   },
+   {
+    "teks": "Pengaduan kepada Allah adalah ibadah dan taqarrub; tidak ada pertentangan antara sabar dan mengadu kepada Allah. Lewat kesabaran beliau mengajarkan tugas setiap Muslim, lewat pengaduan beliau mengajarkan kewajiban ubudiyah. Beliau tetap manusia yang merasakan sakit dan senang, tetapi rela menanggung derita demi ridha Allah; di situ letak pahala dan makna taklif.",
+    "hlm": "116–sekitar 117"
+   },
+   {
+    "teks": "Kedua: setiap penderitaan beliau disertai 'penawar' Ilahi agar putus asa tidak merasuk. Di Tha'if penawarnya adalah 'Addas yang bersimpuh mencium beliau setelah tahu beliau seorang nabi. Kitab mengutip tulisan Musthafa Shadiq ar-Rafi'i tentang simbol takdir dalam peristiwa ini: kecupan datang setelah umpatan, dan setangkai anggur melambangkan ikatan Islam yang penuh kasih.",
+    "hlm": "sekitar 117–118"
+   },
+   {
+    "teks": "Dua anak Rabi'ah termasuk musuh keras Islam yang pernah mendatangi Abu Thalib menuntut agar Muhammad ﷺ dihentikan; namun naluri permusuhan itu seketika berubah menjadi naluri kemanusiaan. Agama Nasrani yang benar datang mendukung Islam, karena dua agama yang benar ibarat saudara kandung dalam akal dan pemahaman.",
+    "hlm": "sekitar 117"
+   },
+   {
+    "teks": "Ketiga: Zaid bin Haritsah yang melindungi beliau dengan tubuhnya adalah teladan sikap setiap Muslim terhadap pemimpin dakwah. Kini bentuknya kesiapan menanggung derita di jalan dakwah; di setiap zaman harus ada pemimpin dakwah pengganti kepemimpinan Nabi ﷺ yang didukung kaum Muslimin dengan harta dan jiwa.",
+    "hlm": "118"
+   },
+   {
+    "teks": "Keempat: kisah jin di Nakhlah adalah dalil keberadaan jin dan bahwa mereka mukallaf; ada yang beriman dan ada yang ingkar. Dalilnya qath'i karena disebut nash al-Qur'an yang jelas (awal surat al-Jin; al-Ahqaf: 29–31).",
+    "hlm": "118"
+   },
+   {
+    "teks": "Setiap Muslim wajib mengimani adanya jin sebagai makhluk hidup yang dibebani ibadah meski tak terjangkau indera. Kaum Muslimin sepakat bahwa orang yang mengingkari keberadaan jin murtad, karena mengingkari kabar mutawatir dari al-Qur'an dan Sunnah. Kaidah ilmiah: tidak terlihatnya sesuatu tidak berarti ketiadaannya.",
+    "hlm": "sekitar 120–121"
+   },
+   {
+    "teks": "Kelima: jawaban tenang beliau kepada Zaid menunjukkan bahwa yang dialami di Tha'if tidak memengaruhi keyakinan beliau. Ini bukan sekadar ketabahan manusia luar biasa, tetapi keyakinan nubuwwah. Pelajarannya: penderitaan tidak boleh menghentikan perjuangan selama berjalan di atas petunjuk iman; putus asa dan kemalasan dialami penganut ideologi yang bersandar pada kekuatan manusia yang terbatas.",
+    "hlm": "sekitar 121–122"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "sekitar 112",
+    "rujukan": "Thabaqat Ibnu Sa'd, 1/196 (catatan 47)"
+   },
+   {
+    "hlm": "113",
+    "rujukan": "Lihat penjelasan secara rinci di dalam Sirah Ibnu Hisyam, 1/381 (catatan 48)"
+   },
+   {
+    "hlm": "sekitar 114",
+    "rujukan": "Thabaqat Ibnu Sa'd, 1/196 dan Sirah Ibnu Hisyam, 1/381 (catatan 49)"
+   },
+   {
+    "hlm": "118",
+    "rujukan": "Wahyul Qalam, 2/30 (catatan 50)"
+   },
+   {
+    "hlm": "119",
+    "rujukan": "Al-Bukhari, 6/73 (catatan 51)"
+   },
+   {
+    "hlm": "119",
+    "rujukan": "Fathul Bari, 8/473 (catatan 52)"
+   },
+   {
+    "hlm": "sekitar 121",
+    "rujukan": "Lihat 'Uyunul Atsar, Ibnu Sayyidin Nas, 1/118 dan Fathul Bari, 8/473 (catatan 53)"
+   }
+  ],
+  "beda_dengan_data_lama": [
+   {
+    "tentang": "Shalat ketika jin mendengarkan al-Qur'an di Nakhlah",
+    "kitab_baru": "Dua riwayat: Ibnu Ishaq — shalat malam sendirian; Bukhari (Ibnu 'Abbas) — mengimami shalat Shubuh bersama sejumlah sahabat dalam perjalanan ke pasar 'Ukazh; dikompromikan bahwa peristiwanya lebih dari sekali (hlm. 119–sekitar 120)",
+    "data_lama": "\"Beliau shalat malam di Nakhlah, lalu tujuh jin dari Nashibin mendengarkan bacaan beliau\" — Ibnu Hisyam, 1/422 (23833); riwayat Bukhari tidak tercatat"
+   }
+  ],
+  "tak_terbaca": [
+   "hlm. sekitar 112: pemilik kebun terbaca \"'Uqbah bin Rabi'ah\" lalu disebut 'dua anak Rabi'ah'; nama pemilik tidak dipastikan.",
+   "hlm. 115: nama orang yang didakwahi terbaca 'Ibnu Abdi Yalil bin Abdi Kilal'.",
+   "hlm. 112–113: teks Arab doa rusak; isi doa diambil dari terjemahan Indonesia di kitab.",
+   "hlm. sekitar 114: jumlah jin tidak disebut di bagian ini."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kisah Tha'if mengikuti Ibnu Ishaq/Ibnu Hisyam dan Thabaqat (dirujuk di catatan kaki), lalu 'ibrah bernomor Pertama sampai Kelima. Pada 'ibrah keempat penulis membandingkan riwayat jin versi Ibnu Ishaq dengan versi Bukhari, Muslim, dan Tirmidzi, menukil al-'Asqalani (Fathul Bari), menguraikan kemusykilan lalu menjawabnya dengan kompromi (peristiwa berulang). Ia juga memakai kutipan sastrawi (ar-Rafi'i) untuk sisi hikmah."
+ },
+ {
+  "bab": 30,
   "kitab": "rahiq",
   "halaman": "141–147",
   "judul_dalam_kitab": [
@@ -1847,6 +2803,117 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
  },
  {
   "bab": 31,
+  "kitab": "buthy",
+  "halaman": "sekitar 122–130",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Mu'jizat Isra' Mi'raj",
+    "hlm": "sekitar 122"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "sekitar 124"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Isra' adalah perjalanan Nabi ﷺ dari Masjidil Haram di Makkah ke Masjidil Aqsha di al-Quds; Mi'raj adalah naiknya beliau menembus lapisan langit tertinggi sampai batas yang tidak terjangkau ilmu makhluk mana pun. Semuanya ditempuh dalam sehari semalam.",
+    "hlm": "sekitar 122"
+   },
+   {
+    "teks": "Waktunya diperselisihkan: tahun kesepuluh kenabian atau sesudahnya. Menurut riwayat Ibnu Sa'd dalam Thabaqat, peristiwa ini terjadi delapan belas bulan sebelum hijrah.",
+    "hlm": "sekitar 122"
+   },
+   {
+    "teks": "Jumhur kaum Muslimin sepakat perjalanan ini dengan jasad dan ruh, sehingga termasuk mukjizat beliau yang mengagumkan.",
+    "hlm": "sekitar 122"
+   },
+   {
+    "teks": "Bukhari dan Muslim meriwayatkan kisahnya lengkap: beliau menunggang Buraq, hewan sedikit lebih besar dari keledai dan lebih kecil dari unta, yang langkahnya sejauh mata memandang. Beliau masuk Masjidil Aqsha dan shalat dua rakaat.",
+    "hlm": "sekitar 122–123"
+   },
+   {
+    "teks": "Jibril membawakan segelas khamar dan segelas susu; beliau memilih susu, dan Jibril berkata beliau telah memilih fitrah. Beliau naik ke langit pertama, kedua, ketiga, dan seterusnya sampai Sidratul Muntaha; di sana Allah mewahyukan antara lain kewajiban shalat lima waktu, yang semula lima puluh kali sehari semalam.",
+    "hlm": "sekitar 123"
+   },
+   {
+    "teks": "Kitab berpesan: untuk kisah Isra' Mi'raj bacalah Shahih Muslim, Shahih Bukhari, atau sumber Sunnah lain, jangan berpegang pada kitab 'Mi'raj Ibnu 'Abbas' yang berisi kedustaan dari awal sampai akhir.",
+    "hlm": "sekitar 123"
+   },
+   {
+    "teks": "Esok harinya beliau mengabarkannya kepada penduduk Makkah; kaum musyrik mendustakan dan menertawakan, sebagian menantang beliau menggambarkan Baitul Maqdis. Beliau tak pernah berniat menghafal bentuk dan tiangnya; Allah memperlihatkan Baitul Maqdis kepada beliau ketika berdiri di Hijr (Isma'il), sehingga beliau menjelaskannya secara rinci (Bukhari dan Muslim).",
+    "hlm": "sekitar 123"
+   },
+   {
+    "teks": "Sebagian musyrik menyampaikan berita itu kepada Abu Bakar berharap ia menolak. Abu Bakar menjawab bahwa bila Muhammad yang mengatakannya, beliau benar, dan ia membenarkan yang lebih dari itu.",
+    "hlm": "sekitar 123–124"
+   },
+   {
+    "teks": "Pada pagi hari setelah malam Isra', Jibril datang mengajarkan cara shalat dan waktu-waktunya. Sebelum shalat lima waktu disyariatkan, beliau shalat dua rakaat di pagi hari dan dua rakaat di sore hari seperti Ibrahim.",
+    "hlm": "sekitar 124"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Pertama: penjelasan tentang Rasul dan mukjizat. Banyak penulis menggambarkan hidup beliau tanpa hal luar biasa dengan berdalil al-An'am: 109; teori ini berasal dari orientalis dan penulis asing (Gustave Le Bon, Auguste Comte, Goldziher) dan disambut sebagian pemikir Muslim (Syekh Muhammad 'Abduh, Muhammad Farid Wajdi, Husain Haikal). Mereka menonjolkan sebutan jenius, panglima, atau pahlawan agar gambaran beliau sebagai Nabi dan Rasul hilang. Uraian lengkap tentang mukjizat dipindahkan ke Bab 88.",
+    "hlm": "sekitar 124–125"
+   },
+   {
+    "teks": "Kedua: kedudukan Isra' Mi'raj di antara peristiwa saat itu. Setelah penderitaan Tha'if dan doa yang memuat kekhawatiran akan murka Allah, datang 'undangan' Isra' Mi'raj sebagai penghormatan dan penyegar semangat, sekaligus bukti bahwa derita itu bukan karena Allah murka atau meninggalkan beliau, melainkan sunnatullah bagi para kekasih-Nya.",
+    "hlm": "sekitar 128–129"
+   },
+   {
+    "teks": "Ketiga: Isra' ke Baitul Maqdis lalu Mi'raj dalam waktu hampir bersamaan menunjukkan mulianya Baitul Maqdis dan eratnya ajaran 'Isa dan Muhammad ﷺ dalam satu agama. Ini isyarat bahwa kaum Muslimin di setiap tempat dan waktu wajib menjaganya dari musuh, termasuk kaum Yahudi yang kini merampasnya; penulis menduga peristiwa ini pula yang menggerakkan Shalahuddin al-Ayyubi melawan pasukan Salib.",
+    "hlm": "sekitar 129"
+   },
+   {
+    "teks": "Keempat: pilihan beliau atas susu adalah simbol bahwa Islam agama fitrah, yang akidah dan hukumnya sesuai tabiat manusia; seandainya fitrah berwujud jasad, Islam adalah bajunya yang pas. Inilah rahasia cepatnya Islam tersebar.",
+    "hlm": "sekitar 129"
+   },
+   {
+    "teks": "Kelima: jumhur ulama salaf dan khalaf sepakat Isra' dan Mi'raj dengan jasad dan ruh. An-Nawawi (Syarh Muslim): ini pendapat kebanyakan kaum Muslimin, salaf, fuqaha, ahli hadits, dan ahli tauhid, dan nash tidak boleh ditakwil tanpa dalil. Ibnu Hajar (Fathul Bari): terjadi dalam satu malam, dalam keadaan sadar, dengan jasad dan ruh.",
+    "hlm": "sekitar 129–130"
+   },
+   {
+    "teks": "Dalil tegasnya: kerasnya penolakan Quraisy. Seandainya hanya mimpi, tidak akan mengundang keheranan seperti itu, karena mimpi tak terbatas dan bisa dialami siapa saja; seandainya dengan ruh saja, mereka tidak akan menanyakan gambaran Baitul Maqdis. Mukjizat ini tidak lebih sulit diterima akal daripada keajaiban alam semesta.",
+    "hlm": "130"
+   },
+   {
+    "teks": "Keenam: jauhi buku 'Mi'raj Ibnu 'Abbas'; isinya kumpulan cerita palsu tanpa sandaran, dusta besar atas nama Ibnu 'Abbas.",
+    "hlm": "130"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "sekitar 123",
+    "rujukan": "Untuk kisah Isra' dan Mi'raj bacalah Shahih Muslim atau Shahih Bukhari atau sumber-sumber Sunnah lainnya; jangan berpegang pada kitab Mi'raj Ibni 'Abbas (catatan 54)"
+   },
+   {
+    "hlm": "130",
+    "rujukan": "Syarhun Nawawi 'ala Shahihi Muslim (jilid/halaman tak terbaca, catatan 59)"
+   },
+   {
+    "hlm": "130",
+    "rujukan": "Fathul Bari, 7/13?–137 (catatan 60; angka awal kurang jelas)"
+   }
+  ],
+  "beda_dengan_data_lama": [
+   {
+    "tentang": "Waktu dan kesatuan Isra' dan Mi'raj",
+    "kitab_baru": "Isra' dan Mi'raj satu peristiwa dalam satu malam; menurut riwayat Ibnu Sa'd terjadi 18 bulan sebelum hijrah; pendapat lain tahun ke-10 kenabian atau sesudahnya (hlm. sekitar 122, 130)",
+    "data_lama": "Mi'raj: malam Sabtu 17 Ramadhan, 18 bulan sebelum hijrah — Thabaqat, 1/181 (146); Isra': malam 17 Rabi'ul Awwal, setahun sebelum hijrah — Thabaqat, 1/182 (146)"
+   }
+  ],
+  "tak_terbaca": [
+   "hlm. 130: angka jilid dan halaman Syarh an-Nawawi terbaca 'AL9'.",
+   "hlm. sekitar 122–130: teks Arab hadits rusak; isi diambil dari terjemahan Indonesia di kitab.",
+   "hlm. sekitar 124: nama pemikir terbaca 'Husain Haeful', ditulis 'Husain Haikal' sebagai perbaikan ejaan OCR; nama 'Gustav La6on' ditulis Gustave Le Bon."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kisah Isra' Mi'raj ditulis sangat ringkas dari Bukhari-Muslim (penulis sengaja menolak kitab Mi'raj Ibnu 'Abbas), lalu enam 'ibrah. 'Ibrah pertama panjang (tentang konsep mukjizat dan kritik terhadap orientalis serta pemikir Muslim modernis yang disebut namanya), selebihnya hikmah peristiwa dan penegasan pendapat jumhur dengan nukilan an-Nawawi dan Ibnu Hajar. Perbedaan waktu disebut singkat tanpa ditarjih."
+ },
+ {
+  "bab": 31,
   "kitab": "rahiq",
   "halaman": "158–164",
   "judul_dalam_kitab": [
@@ -2000,6 +3067,284 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
    "hlm. 161: rincian rupa para pemakan harta yatim dan riba dalam penglihatan siksa diringkas tanpa gambaran fisik; ciri fisik para nabi tidak ada dalam teks ini."
   ],
   "catatan_pola": "Bab dibuka dengan daftar bernomor enam pendapat tentang waktu peristiwa, lalu penulis menyaring dengan argumen kronologis (wafat Khadijah dan kewajiban shalat) tanpa memastikan salah satu dari tiga yang tersisa. Rincian perjalanan dikutip ringkas dari Ibnul Qayyim (Zadul-Ma'ad) yang menghimpun hadits Al-Bukhari dan Muslim, termasuk pembahasan akidah tentang ru'yah. Penulis menambahkan tafsiran sendiri (empat sungai, isyarat surat Al-Isra') dan menutup dengan hikmah yang menjadi dasar pendapatnya tentang waktu (sekitar Baiat Aqabah)."
+ },
+ {
+  "bab": 32,
+  "kitab": "buthy",
+  "halaman": "sekitar 126–sekitar 127",
+  "judul_dalam_kitab": [
+   {
+    "judul": "(Bagian dari Beberapa 'Ibrah Mu'jizat Isra' Mi'raj)",
+    "hlm": "sekitar 126"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Kitab menyebut terbelahnya bulan pada masa Nabi ﷺ ketika kaum musyrik memintanya sebagai salah satu mukjizat beliau. Peristiwa ini diriwayatkan Bukhari dalam bab Ahaditsul Anbiya', Muslim dalam bab Shifatul Qiyamah, dan imam-imam hadits lainnya.",
+    "hlm": "sekitar 126"
+   },
+   {
+    "teks": "Ibnu Katsir: peristiwa ini diriwayatkan dengan hadits-hadits mutawatir bersanad shahih. Para ulama sepakat bahwa ia terjadi pada masa Nabi ﷺ dan termasuk mukjizat yang mengagumkan.",
+    "hlm": "sekitar 126"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Orang-orang yang menyebut beliau jenius dan menolak mukjizat berpura-pura tidak mengetahui hadits mutawatir yang mencapai derajat pasti ini, tidak pernah menyinggungnya, seolah kitab hadits tidak memuatnya, padahal masing-masing diriwayatkan lewat lebih dari sepuluh jalur sanad.",
+    "hlm": "sekitar 126–127"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "sekitar 127",
+    "rujukan": "Tafsir Ibnu Katsir, 4/26? (catatan 57; angka akhir kurang jelas)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. sekitar 127: angka halaman Tafsir Ibnu Katsir terbaca '4l?6|'."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kitab tidak punya bagian khusus tentang terbelahnya bulan; peristiwa ini hanya disebut sebagai contoh mukjizat mutawatir di dalam 'ibrah Isra' Mi'raj, tanpa kisah, tempat, atau tahun."
+ },
+ {
+  "bab": 33,
+  "kitab": "buthy",
+  "halaman": "sekitar 131–150",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Nabi ﷺ Mendatangi Kabilah dan Permulaan Menganut Islam Kabilah Kaum Anshar",
+    "hlm": "sekitar 131"
+   },
+   {
+    "judul": "Bai'at Aqabah Pertama",
+    "hlm": "134"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "135"
+   },
+   {
+    "judul": "Bai'at Aqabah Kedua",
+    "hlm": "sekitar 141"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "sekitar 144"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Setiap musim haji Nabi ﷺ mendatangi kabilah-kabilah yang datang ke Baitul Haram, membacakan Kitab Allah dan mengajak bertauhid, tetapi tak seorang pun menyambut.",
+    "hlm": "sekitar 131"
+   },
+   {
+    "teks": "Ibnu Sa'd (Thabaqat): beliau mengikuti para jamaah haji sampai ke tempat tinggal mereka dan ke pasar 'Ukazh, Majannah, dan Dzul Majaz, meminta mereka membelanya agar dapat menyampaikan risalah, dengan imbalan surga. Seruannya: ucapkan La ilaha illallah niscaya beruntung, dengannya menguasai Arab dan 'Ajam, dan bila beriman menjadi raja di surga.",
+    "hlm": "sekitar 131"
+   },
+   {
+    "teks": "Abu Lahab selalu membuntuti dan menyeru orang agar tidak mengikuti beliau karena dituduh murtad dan pendusta, sehingga mereka menolak dan menyakiti beliau dengan kasar.",
+    "hlm": "sekitar 131"
+   },
+   {
+    "teks": "Ibnu Ishaq dari az-Zuhri: beliau mendatangi Bani 'Amir bin Sha'sha'ah. Salah seorang mereka (terbaca Bahirah bin Firas) berkata bahwa bila ia mengambil pemuda Quraisy ini, orang Arab akan membunuhnya, lalu bertanya apakah mereka akan memegang kekuasaan sesudah beliau menang. Beliau menjawab urusan kekuasaan di tangan Allah; ia pun menolak, enggan mengorbankan leher kaumnya bila kekuasaan akhirnya untuk orang lain.",
+    "hlm": "sekitar 131–132"
+   },
+   {
+    "teks": "Pada tahun kesebelas kenabian, di 'Aqabah (tempat antara Mina dan Makkah, tempat melempar jumrah) beliau bertemu sekelompok orang Khazraj. Beliau bertanya apakah mereka sekutu Yahudi; mereka membenarkan. Beliau duduk bersama mereka, mengajak beriman, menawarkan Islam, dan membacakan ayat al-Qur'an.",
+    "hlm": "sekitar 132"
+   },
+   {
+    "teks": "Yang menyiapkan hati mereka: Yahudi di negeri mereka dikenal ahli agama dan ilmu, dan saat bertikai mengancam bahwa akan diutus seorang nabi yang mereka ikuti untuk memerangi orang Arab seperti 'Ad dan Iram. Mereka pun saling berkata inilah nabi yang dijanjikan Yahudi, jangan sampai didahului.",
+    "hlm": "133"
+   },
+   {
+    "teks": "Mereka masuk Islam dan berharap Allah mempersatukan kaum mereka yang bermusuhan lewat beliau, berjanji mengajak kaumnya, lalu pulang dengan janji bertemu lagi musim haji berikutnya. Mereka enam orang: As'ad bin Zurarah, 'Auf bin al-Harits, Rafi' bin Malik, Quthbah bin 'Amir, 'Uqbah bin 'Amir, dan Jabir bin 'Abdullah (catatan kaki kitab).",
+    "hlm": "133"
+   },
+   {
+    "teks": "Tahun itu Islam tersebar di Madinah. Tahun berikutnya dua belas lelaki Anshar menemui beliau di 'Aqabah (pertama) dan ber-bai'at seperti bai'at kaum wanita, yaitu tidak untuk perang. Di antara mereka As'ad bin Zurarah, Rafi' bin Malik, 'Ubadah bin ash-Shamit, dan Abul Haitsam bin at-Tayyihan.",
+    "hlm": "134"
+   },
+   {
+    "teks": "Isi bai'at menurut 'Ubadah bin ash-Shamit (Bukhari, Muslim): tidak menyekutukan Allah, tidak mencuri, tidak berzina, tidak membunuh anak, tidak berdusta yang diada-adakan, dan tidak membantah beliau dalam kebaikan. Yang menepati, pahalanya pada Allah; yang melanggar lalu dihukum di dunia, hukuman itu kafarat; yang ditutupi Allah, urusannya terserah Allah, diampuni atau disiksa.",
+    "hlm": "134"
+   },
+   {
+    "teks": "Para utusan Anshar pulang ke Madinah bersama Mush'ab bin 'Umair yang ditugasi mengajarkan al-Qur'an dan hukum agama; ia kemudian dikenal sebagai Muqri' al-Madinah.",
+    "hlm": "134"
+   },
+   {
+    "teks": "Riwayat Ahmad, para ahli hadits, dan al-Hakim (yang menshahihkannya): di musim haji beliau bertanya kepada orang banyak adakah yang mau membawanya kepada kaumnya, karena Quraisy menghalanginya menyampaikan wahyu Allah.",
+    "hlm": "135"
+   },
+   {
+    "teks": "Penduduk Madinah terdiri dari Arab musyrik dan Yahudi pendatang. Arabnya dua kabilah besar, Aus dan Khazraj, yang berperang berkali-kali; menurut Muhammad bin 'Abdul Wahhab (Mukhtashar Siratir Rasul) selama seratus dua puluh tahun. Aus bersekutu dengan Bani Quraizhah, Khazraj dengan Bani Nadhir dan Bani Qainuqa'. Perang terakhir mereka, Bu'ats, terjadi beberapa tahun sebelum hijrah dan menewaskan banyak pemimpin.",
+    "hlm": "137"
+   },
+   {
+    "teks": "Di Madinah Mush'ab mengajak penduduk masuk Islam, membacakan al-Qur'an, dan mengajarkan hukum. Ketika diancam dibunuh, ia membacakan al-Qur'an dan hukum Islam kepada pengancamnya, hingga orang itu meletakkan pedang dan masuk Islam. Dalam waktu singkat Islam masuk ke semua rumah dan menjadi pokok pembicaraan.",
+    "hlm": "139"
+   },
+   {
+    "teks": "Mush'ab dahulu pemuda Makkah yang hidup mewah; ia meninggalkannya demi dakwah sampai syahid di Uhud hanya dengan selembar kain yang tak cukup mengafaninya. Mendengar itu Rasulullah ﷺ menangis mengenang kemewahannya dahulu, lalu memerintahkan kain itu menutup kepalanya dan kedua kakinya ditutup tumbuhan (Muslim).",
+    "hlm": "139–140"
+   },
+   {
+    "teks": "Musim haji berikutnya Mush'ab kembali ke Makkah membawa banyak Muslim Madinah yang berangkat menyusup di tengah rombongan haji kaum musyrik.",
+    "hlm": "sekitar 141"
+   },
+   {
+    "teks": "Riwayat Ibnu Ishaq dari Ka'b bin Malik: mereka berjanji bertemu beliau di 'Aqabah pada pertengahan hari Tasyriq. Larut malam mereka keluar diam-diam dari rombongan dan berkumpul di lembah dekat 'Aqabah: tujuh puluh lelaki dan dua wanita, Nasibah binti Ka'b dan Asma' binti 'Amr bin 'Adi.",
+    "hlm": "sekitar 141"
+   },
+   {
+    "teks": "Beliau datang bersama pamannya, al-'Abbas bin 'Abdul Muththalib. Beliau berbicara, membacakan al-Qur'an, mengajak beriman, lalu meminta bai'at agar mereka membela beliau sebagaimana membela istri dan anak-anak mereka.",
+    "hlm": "sekitar 141"
+   },
+   {
+    "teks": "Al-Bara' bin Ma'rur menjabat tangan beliau dan berjanji membela beliau seperti membela diri sendiri, karena mereka ahli perang dan senjata turun-temurun.",
+    "hlm": "sekitar 141"
+   },
+   {
+    "teks": "Abul Haitsam bin at-Tayyihan menyela: mereka terikat perjanjian dengan Yahudi yang akan mereka putus; apakah beliau akan kembali kepada kaumnya bila Allah memenangkannya? Beliau tersenyum dan menyatakan darah mereka darahnya, negeri mereka negerinya; beliau bagian dari mereka; beliau memerangi siapa yang memerangi mereka dan berdamai dengan siapa yang berdamai dengan mereka.",
+    "hlm": "sekitar 141–142"
+   },
+   {
+    "teks": "Beliau meminta dua belas wakil (naqib) dari kabilah-kabilah dalam rombongan: sembilan dari Khazraj dan tiga dari Aus. Mereka bertanggung jawab atas kaum masing-masing seperti Hawariyyun atas 'Isa putra Maryam, sedang beliau bertanggung jawab atas kaumnya (kaum Muslimin di Makkah).",
+    "hlm": "142"
+   },
+   {
+    "teks": "Yang pertama maju ber-bai'at adalah al-Bara' bin Ma'rur, lalu yang lain. Setelah itu al-'Abbas bin 'Ubadah (nama kakek terbaca 'Niflah') menawarkan untuk menyerang penduduk Mina esok hari; beliau menjawab mereka belum diperintah untuk itu dan menyuruh kembali ke perkemahan.",
+    "hlm": "142"
+   },
+   {
+    "teks": "Pagi harinya sejumlah Quraisy mendatangi orang Khazraj menanyakan kabar bai'at untuk memerangi mereka. Orang musyrik Madinah yang ikut rombongan bersumpah kabar itu tidak benar, karena memang tidak tahu.",
+    "hlm": "142–143"
+   },
+   {
+    "teks": "Setelah rombongan meninggalkan Mina, Quraisy mengetahui yang sebenarnya dan mengejar. Semua lolos kecuali dua naqib, Sa'd bin 'Ubadah dan al-Mundzir bin 'Amr, yang tertangkap di suatu tempat dekat Makkah. Al-Mundzir berhasil meloloskan diri; Sa'd diseret ke Makkah dengan tangan terikat ke leher.",
+    "hlm": "143"
+   },
+   {
+    "teks": "Sa'd bercerita: seorang Quraisy bertanya apakah ia punya kawan Quraisy yang terikat perjanjian perlindungan dengannya. Ia menyebut Jubair bin Muth'im dan al-Harits bin Umayyah (sebagaimana terbaca) yang dagangannya pernah ia lindungi di negerinya; keduanya dipanggil lalu membebaskannya.",
+    "hlm": "143"
+   },
+   {
+    "teks": "Ibnu Hisyam: Bai'atul Harbi (bai'at perang) ini terjadi ketika Allah mengizinkan Rasul-Nya berperang, dan berisi syarat-syarat tambahan dari 'Aqabah pertama yang sama dengan bai'at kaum wanita. Sebagai imbalan, beliau menjanjikan surga.",
+    "hlm": "143"
+   },
+   {
+    "teks": "'Ubadah bin ash-Shamit: mereka ber-bai'at untuk mendengar dan taat dalam keadaan sulit maupun senang, tidak berpecah belah, mengatakan kebenaran di mana pun, dan tidak takut kepada siapa pun di jalan Allah.",
+    "hlm": "143"
+   },
+   {
+    "teks": "Ayat pertama yang mengizinkan perang adalah al-Hajj: 39–40 (Sirah Ibnu Hisyam; Musnad Ahmad; ath-Thabari).",
+    "hlm": "143–sekitar 144"
+   },
+   {
+    "teks": "Atas kehendak Allah, kaum musyrik Makkah akhirnya mengetahui bai'at ini dan kesepakatannya. Penulis menduga hikmahnya menyiapkan sebab-sebab hijrah; berita itu besar pengaruhnya pada kesepakatan mereka membunuh beliau. Bai'at 'Aqabah kedua adalah pengantar pertama hijrah ke Madinah.",
+    "hlm": "sekitar 149–150"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Kesabaran sebelas tahun mulai berbuah. Beliau tidak hanya berdakwah kepada Quraisy, tetapi mendatangi kabilah-kabilah di musim haji, memperkenalkan diri sebagai 'pemandu' yang membawa 'dagangan' agama dan tauhid, berulang kali tanpa sambutan. Jihad dan kesabaran inilah 'harga' bagi tersebarnya Islam yang kemudian meruntuhkan Romawi dan Persia.",
+    "hlm": "135"
+   },
+   {
+    "teks": "Allah mudah saja menegakkan masyarakat Islam tanpa jihad dan derita, tetapi perjuangan berat adalah sunnatullah agar ibadah tercapai dengan sukarela dan yang jujur terbedakan dari yang munafik; tidak adil memperoleh untung tanpa modal. Karena itu Allah mewajibkan dua hal: menegakkan syariat dan masyarakatnya, dan menempuh jalan berduri untuk mencapainya.",
+    "hlm": "135–sekitar 136"
+   },
+   {
+    "teks": "Hasil pertama datang dari luar Quraisy. Sebagaimana Allah mengutus beliau dalam keadaan ummi di tengah umat yang ummi, Allah menghendaki pendukung pertama datang dari luar kaumnya agar tak muncul tuduhan dakwah nasionalis yang dibentuk ambisi kaumnya. Kitab menukil penulis asing (terbaca 'Dient') dalam Hadhirul 'Alamil Islami: orientalis Prancis, Inggris, Jerman, Belgia, dan Belanda selama tiga perempat abad mengkritik sirah dengan metode Eropa, tetapi gagal dan pendapat mereka saling bertentangan.",
+    "hlm": "sekitar 136–137"
+   },
+   {
+    "teks": "Allah telah menyiapkan Madinah: perang panjang Aus–Khazraj membuat mereka mengharapkan agama yang mempersatukan, dan ancaman Yahudi tentang nabi yang akan datang menyiapkan jiwa mereka. Ibnul Qayyim (Zadul Ma'ad) menyebut ini termasuk yang Allah lakukan bagi Rasul-Nya, karena Madinah dikehendaki menjadi titik tolak penyebaran Islam.",
+    "hlm": "137"
+   },
+   {
+    "teks": "Keislaman peserta 'Aqabah pertama bukan sekadar syahadat, tetapi ketetapan hati, pengakuan lisan, dan bai'at untuk membina akhlak dengan prinsip Islam. Syahadat adalah kunci menegakkan masyarakat Islam dan kedaulatan Allah; maka penulis mengkritik orang yang 'tawar-menawar' dengan memilah aspek hidup, sebagian diserahkan kepada Islam dan sebagian diatur hawa nafsu (an-Nisa': 60).",
+    "hlm": "138–139"
+   },
+   {
+    "teks": "Bai'at pertama tidak memuat butir jihad karena jihad dan qital belum disyariatkan; inilah maksud para perawi sirah bahwa bai'at itu 'seperti bai'at kaum wanita'.",
+    "hlm": "139"
+   },
+   {
+    "teks": "Pengutusan Mush'ab menunjukkan dakwah adalah bagian tak terpisahkan dari hakikat Islam, bukan hanya tugas nabi, khalifah, dan ulama. Hakikatnya amar ma'ruf nahi munkar yang mencakup makna jihad, kewajiban setiap Muslim. Karena itu dalam masyarakat Islam tidak ada 'rijaluddin' (petugas agama) khusus; ini tidak menafikan spesialisasi ulama dalam kajian dan ijtihad.",
+    "hlm": "139–140"
+   },
+   {
+    "teks": "Bai'at 'Aqabah kedua secara prinsip sama dengan yang pertama: pernyataan masuk Islam, janji taat, dan ikhlas beragama. Perbedaannya dua. Pertama, jumlahnya: dua belas lelaki pada 'Aqabah pertama, lebih dari tujuh puluh orang dengan dua perempuan pada 'Aqabah kedua. Dua belas orang itu pulang bukan untuk bersembunyi tetapi menyebarkan Islam, dan itu kewajiban setiap Muslim.",
+    "hlm": "sekitar 144"
+   },
+   {
+    "teks": "Kedua: butir bai'at pertama tidak menyebut jihad dengan kekuatan, sedang bai'at kedua menyebut jelas kewajiban jihad dan membela beliau serta dakwahnya dengan segala sarana. Sebabnya, peserta pertama telah berjanji kembali tahun berikutnya, dan izin perang belum diberikan. Bai'at pertama bersifat sementara; bai'at kedua landasan hijrah, memuat prinsip yang akan disyariatkan setelah hijrah, terutama jihad (pembahasan waktu disyariatkannya qital: lihat Bab 54).",
+    "hlm": "sekitar 144–145"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "sekitar 132",
+    "rujukan": "Ath-Thabaqatul Kubra, Ibnu Sa'd, 1/2?? dan Sirah Ibnu Hisyam, 1/423 (catatan 61; angka Thabaqat kurang jelas)"
+   },
+   {
+    "hlm": "133",
+    "rujukan": "Sirah Ibnu Hisyam, 1/425 dan Tarikh ath-Thabari, 2/35? (catatan 62)"
+   },
+   {
+    "hlm": "133",
+    "rujukan": "Diriwayatkan oleh Ibnu Ishaq dari 'Ashim bin 'Umar dari beberapa tokoh kaumnya. Lihat Sirah Ibnu Hisyam, 1/426 (catatan 64)"
+   },
+   {
+    "hlm": "134",
+    "rujukan": "Diriwayatkan oleh Bukhari di dalam bab Utusan Anshar dan Bai'at 'Aqabah; dan Muslim di dalam Kitabul Hudud (catatan 65)"
+   },
+   {
+    "hlm": "135",
+    "rujukan": "Fathul Bari, 7/156; Zadul Ma'ad, 2/?; al-Fathur Rabbani fi Tartibi Musnadil Imam Ahmad, 2?/269 (catatan 66; sebagian angka kurang jelas)"
+   },
+   {
+    "hlm": "137",
+    "rujukan": "Hadhirul 'Alamil Islami, 1/33 (catatan 67)"
+   },
+   {
+    "hlm": "137",
+    "rujukan": "Mukhtashar Siratir Rasul, hal. 124 (catatan 68; angka kurang jelas)"
+   },
+   {
+    "hlm": "137",
+    "rujukan": "Zadul Ma'ad, 2/50 (catatan 69)"
+   },
+   {
+    "hlm": "140",
+    "rujukan": "Muslim, 3/48 (angka kurang jelas). Lihat pula al-Ishabah, Ibnu Hajar, 3/?43 (catatan 70)"
+   },
+   {
+    "hlm": "sekitar 145",
+    "rujukan": "Sirah Ibnu Hisyam; Musnad Imam Ahmad dan ath-Thabari (catatan 71, tanpa halaman)"
+   }
+  ],
+  "beda_dengan_data_lama": [
+   {
+    "tentang": "Jumlah peserta Bai'at 'Aqabah kedua",
+    "kitab_baru": "Tujuh puluh lelaki dan dua wanita menurut riwayat Ka'b bin Malik (hlm. sekitar 141); di bagian 'ibrah disebut 'lebih dari tujuh puluh orang, dua di antaranya perempuan' (hlm. sekitar 144)",
+    "data_lama": "73 laki-laki dan 2 perempuan dari Aus dan Khazraj — Ibnu Hisyam, 1/454 (Shamela ID: 23833)"
+   }
+  ],
+  "tak_terbaca": [
+   "hlm. sekitar 132: nama tokoh Bani 'Amir bin Sha'sha'ah terbaca 'Bahirah bin Firas'.",
+   "hlm. 142: nama kakek al-'Abbas bin 'Ubadah terbaca 'Niflah'.",
+   "hlm. 143: nama tempat Sa'd bin 'Ubadah dan al-Mundzir tertangkap rusak ('eaiut rrir').",
+   "hlm. 143: nama pelindung kedua Sa'd terbaca 'Harits bin Umayyah'.",
+   "hlm. sekitar 136: nama penulis asing terbaca 'Dient'.",
+   "hlm. 139–140: kata 'pelepah' untuk penutup kaki Mush'ab mengikuti terjemahan; teks Arab rusak.",
+   "Angka pada catatan kaki 61, 62, 66, 68, 70 sebagian rusak."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Lima subjudul kitab digabung di bab ini: dakwah ke kabilah dan enam orang Khazraj, 'Aqabah pertama, 'ibrah-nya, 'Aqabah kedua, dan 'ibrah-nya. Kisah 'Aqabah kedua dituturkan cukup rinci dengan sudut pandang Ka'b bin Malik dan Sa'd bin 'Ubadah (orang pertama). 'Ibrah memakai pola 'Pertama, Kedua...' dan menarik ke isu kekinian (kedaulatan syariat, dakwah sebagai kewajiban setiap Muslim). Pembahasan umum jihad di tengah 'ibrah 'Aqabah kedua dipindah ke Bab 54."
  },
  {
   "bab": 33,
@@ -2297,6 +3642,56 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
  },
  {
   "bab": 34,
+  "kitab": "buthy",
+  "halaman": "sekitar 154–156",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Hijrah Rasulullah ﷺ (bagian awal: rencana Quraisy)",
+    "hlm": "sekitar 154"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Selama Abu Bakar menunggu untuk menemani beliau, kaum Quraisy mengetahui bahwa Rasulullah ﷺ telah memiliki pendukung dan sahabat di luar Makkah. Mereka khawatir beliau keluar dari Makkah, menghimpun kekuatan di sana, lalu menyerang mereka.",
+    "hlm": "sekitar 154"
+   },
+   {
+    "teks": "Mereka mengadakan pertemuan di Darun Nadwah, yaitu rumah Qushay bin Kilab tempat Quraisy memutuskan segala perkara, untuk membahas tindakan terhadap Muhammad ﷺ.",
+    "hlm": "sekitar 154"
+   },
+   {
+    "teks": "Mereka sepakat mengambil seorang pemuda kuat dari setiap kabilah Quraisy, masing-masing diberi pedang tajam, lalu membunuh beliau serentak, agar Bani 'Abdi Manaf tidak berani menyerang seluruh Quraisy.",
+    "hlm": "sekitar 154"
+   },
+   {
+    "teks": "Setelah hari pelaksanaannya ditentukan, Jibril datang memerintahkan beliau berhijrah dan melarang beliau tidur di tempat tidurnya malam itu (Sirah Ibnu Hisyam; Thabaqat Ibnu Sa'd).",
+    "hlm": "sekitar 154"
+   },
+   {
+    "teks": "Rasulullah ﷺ memerintahkan 'Ali bin Abi Thalib menunda keberangkatannya sampai selesai mengembalikan barang titipan orang. Penduduk Makkah yang khawatir atas barang berharga biasa menitipkannya kepada beliau karena tahu kejujuran dan amanah beliau.",
+    "hlm": "155"
+   },
+   {
+    "teks": "Pada malam hijrah kaum musyrik menunggu di pintu rumah beliau, mengintai untuk membunuh. Beliau lewat di hadapan mereka dengan selamat karena Allah mendatangkan kantuk kepada mereka. 'Ali tidur tenang di tempat tidur beliau setelah mendapat jaminan dari beliau bahwa mereka tidak akan mencelakainya.",
+    "hlm": "156"
+   }
+  ],
+  "pelajaran": [],
+  "rujukan_kitab": [
+   {
+    "hlm": "sekitar 154",
+    "rujukan": "Sirah Ibnu Hisyam, 1/?55 dan Thabaqat Ibnu Sa'd, 1/212 (catatan 81; angka Ibnu Hisyam kurang jelas)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. sekitar 154: angka halaman Sirah Ibnu Hisyam pada catatan 81 terbaca 'l/155'."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kitab tidak membuat subjudul terpisah untuk Darun Nadwah; rencana pembunuhan dituturkan singkat di dalam bagian 'Hijrah Rasulullah saw', tanpa rincian usulan dan tokohnya. 'Ibrah untuk bagian hijrah ini disatukan di akhir (lihat Bab 35)."
+ },
+ {
+  "bab": 34,
   "kitab": "rahiq",
   "halaman": "177–184",
   "judul_dalam_kitab": [
@@ -2421,6 +3816,272 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Bagian dibuka dengan paragraf analisis tentang makna hijrah, lalu 'beberapa gambaran' diberi nomor (Abu Salamah, Shuhaib, 'Umar dan 'Ayyasy), dengan lanjutan kisah ditaruh di catatan kaki. Subbab Darun Nadwah memberi tanggal Hijriah kenabian beserta padanan Masehi, daftar peserta per kabilah bernomor, lalu dialog usul-tanggapan dikutip berurutan. Penulis menambah analisis ekonomi (angka omset dagang) yang tidak bersumber eksplisit di catatan kaki."
+ },
+ {
+  "bab": 35,
+  "kitab": "buthy",
+  "halaman": "150–157; 160; 160–164",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Nabi ﷺ Mengizinkan Para Sahabatnya Hijrah ke Madinah",
+    "hlm": "150"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "151"
+   },
+   {
+    "judul": "Hijrah Rasulullah ﷺ",
+    "hlm": "sekitar 154"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "160"
+   },
+   {
+    "judul": "Beberapa 'Ibrah (pelajaran dari kisah hijrah, butir pertama sampai keenam)",
+    "hlm": "160"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Ibnu Sa'd dari 'Aisyah: ketika pengikut beliau (dari Madinah) mencapai tujuh puluh orang, Rasulullah ﷺ gembira karena Allah memberinya 'benteng' dari kaum yang ahli perang, senjata, dan pembelaan. Namun siksaan musyrik terhadap kaum Muslimin makin berat, sehingga mereka mengadu dan meminta izin hijrah.",
+    "hlm": "150"
+   },
+   {
+    "teks": "Beliau menjawab bahwa beliau telah diberitahu tempat hijrah mereka adalah Yatsrib; siapa yang ingin keluar hendaklah keluar ke sana. Mereka bersiap dan berangkat secara sembunyi-sembunyi.",
+    "hlm": "150"
+   },
+   {
+    "teks": "Sahabat pertama yang tiba di Madinah adalah Abu Salamah bin 'Abdul Asad, lalu 'Amir bin Rabi'ah bersama istrinya Laila binti Abi Hatsmah, wanita pertama yang datang ke Madinah dengan kendaraan bersekedup. Setelah itu para sahabat datang bergelombang dan tinggal di rumah-rumah Anshar.",
+    "hlm": "150"
+   },
+   {
+    "teks": "Tak seorang sahabat pun berani hijrah terang-terangan kecuali 'Umar bin al-Khaththab. Menurut riwayat 'Ali, 'Umar membawa pedang, busur, dan anak panah ke Ka'bah, thawaf tujuh kali disaksikan tokoh Quraisy, shalat di Maqam, lalu menantang siapa yang ingin ibunya kehilangan anak, istrinya menjanda, atau anaknya yatim untuk menghadangnya di balik lembah. Tak seorang pun mengikutinya kecuali beberapa orang lemah yang ia beri tahu.",
+    "hlm": "150–151"
+   },
+   {
+    "teks": "Kaum Muslimin hijrah berangsur-angsur sampai yang tersisa di Makkah hanya Rasulullah ﷺ, Abu Bakar, 'Ali, orang-orang yang ditahan, yang sakit, dan yang tidak mampu keluar.",
+    "hlm": "151"
+   },
+   {
+    "teks": "Riwayat-riwayat shahih: ketika Abu Bakar meminta izin hijrah, beliau menyuruhnya tidak tergesa karena beliau menunggu izin; Abu Bakar menunda keberangkatan untuk menemani beliau, membeli dua ekor unta, dan memeliharanya empat bulan (Bukhari).",
+    "hlm": "sekitar 154"
+   },
+   {
+    "teks": "Riwayat Bukhari dari 'Aisyah: beliau datang ke rumah Abu Bakar pada waktu yang tidak biasa, meminta agar orang lain keluar; Abu Bakar menjawab yang ada hanya keluarganya. Beliau mengabarkan Allah telah mengizinkan hijrah dan Abu Bakar akan menemani. Abu Bakar menawarkan salah satu dari dua untanya; beliau menerima dengan membayar harganya.",
+    "hlm": "sekitar 154–155"
+   },
+   {
+    "teks": "Bekal makanan disiapkan secepatnya dalam kantong kulit. Asma' binti Abi Bakar memotong ikat pinggangnya untuk mengikat mulut kantong, sehingga dijuluki pemilik dua ikat pinggang. Menurut Thabaqat Ibnu Sa'd, ikat pinggang itu dipotong dua: satu untuk perut kantong dan satu untuk mulutnya.",
+    "hlm": "155"
+   },
+   {
+    "teks": "Abu Bakar menugasi putranya, 'Abdullah, mendengar pembicaraan orang dan menyampaikannya ke gua setiap sore; bekas budaknya, 'Amir bin Fuhairah, menggembalakan kambing di siang hari lalu menggiringnya ke gua sore hari untuk diperah susunya sekaligus menghapus jejak; Asma' ditugasi membawa makanan setiap sore.",
+    "hlm": "155"
+   },
+   {
+    "teks": "Ibnu Ishaq dan Ahmad dari Asma': Abu Bakar membawa seluruh hartanya, enam atau lima ribu dirham. Kakeknya yang buta, Abu Quhafah, mengira Abu Bakar meninggalkan keluarga tanpa harta; Asma' meletakkan batu-batu di tempat uang biasa disimpan, menutupinya dengan kain, dan menyuruh kakeknya merabanya hingga ia tenang, padahal Abu Bakar tidak meninggalkan apa pun.",
+    "hlm": "155–156"
+   },
+   {
+    "teks": "Rasulullah ﷺ berangkat bersama Abu Bakar menuju gua Tsur. Menurut riwayat paling kuat, ini terjadi pada 2 Rabi'ul Awwal, bertepatan 20 September 622 M, tiga belas tahun setelah bi'tsah. Abu Bakar masuk gua lebih dahulu memeriksa kalau ada binatang buas atau ular.",
+    "hlm": "156"
+   },
+   {
+    "teks": "Keduanya menginap di gua tiga hari. 'Abdullah bin Abi Bakar bermalam bersama mereka dan turun ke Makkah menjelang Shubuh; 'Amir bin Fuhairah datang dengan kambing-kambingnya untuk menghapus jejak kaki 'Abdullah.",
+    "hlm": "156"
+   },
+   {
+    "teks": "Kaum musyrik mengawasi semua jalan ke arah Madinah dan memeriksa setiap persembunyian sampai ke gua Tsur. Mendengar langkah mereka di sekitar gua, Abu Bakar berbisik bahwa bila ada yang melihat ke arah kakinya, mereka akan terlihat; beliau menjawab agar Abu Bakar tidak mengira mereka hanya berdua, karena Allah bersama mereka (muttafaq 'alaih). Allah menutup pandangan mereka sehingga tak seorang pun melihat ke arah gua.",
+    "hlm": "156"
+   },
+   {
+    "teks": "Setelah pencarian berhenti, datang 'Abdullah bin Uraiqith, pemandu jalan yang dibayar untuk menunjukkan jalan rahasia ke Madinah, lalu keduanya berangkat menyusuri jalan pantai bersamanya.",
+    "hlm": "156–157"
+   },
+   {
+    "teks": "Quraisy mengumumkan hadiah sebesar diyat masing-masing bagi siapa yang dapat menangkap Muhammad ﷺ dan Abu Bakar.",
+    "hlm": "157"
+   },
+   {
+    "teks": "Di pertemuan Bani Mudlij, seseorang mengabarkan melihat beberapa bayangan hitam di pantai. Suraqah (nama ayah terbaca Ja'tsim) paham itu Muhammad dan sahabatnya, tetapi berpura-pura menyebut mereka orang lain, lalu diam-diam mengejar dengan kuda. Kudanya tersungkur dan ia terpelanting; ia mengejar lagi sampai mendengar bacaan beliau, sementara Abu Bakar berkali-kali menoleh dan beliau berjalan tenang.",
+    "hlm": "157"
+   },
+   {
+    "teks": "Suraqah terhempas lagi, bangun berlumur tanah, dan berteriak minta diselamatkan. Ia meminta maaf, memohon didoakan ampunan, dan menawarkan bekal; beliau menolak bekal dan hanya meminta ia tidak menyebarkan kabar tentang mereka. Ia pulang dan selalu menyarankan para pencari untuk kembali: pagi hari ingin membunuh beliau, sore harinya menjadi pelindung (muttafaq 'alaih; rincian di Bukhari).",
+    "hlm": "157"
+   },
+   {
+    "teks": "Nabi ﷺ berpesan kepada Abu Bakar agar menunda keberangkatan hijrahnya supaya dapat menemani beliau. Abu Bakar masuk Gua Tsur lebih dahulu untuk menjaga Nabi ﷺ dari binatang buas atau ular, dan mengerahkan hartanya, kedua anaknya, serta penggembala kambingnya untuk membantu perjalanan.",
+    "hlm": "161"
+   },
+   {
+    "teks": "Langkah pengamanan yang ditempuh Nabi ﷺ: 'Ali bin Abi Thalib disuruh tidur di tempat tidur beliau memakai selimut beliau, seorang musyrik yang sudah dipastikan dapat dipercaya diupah sebagai penunjuk jalan rahasia, dan beliau bersembunyi di gua selama tiga hari.",
+    "hlm": "sekitar 162"
+   },
+   {
+    "teks": "Ketika para pengejar sampai di depan Gua Tsur sehingga Abu Bakar ketakutan, Nabi ﷺ menenangkannya bahwa mereka tidak hanya berdua, sebab Allah bersama mereka.",
+    "hlm": "sekitar 162"
+   },
+   {
+    "teks": "Saat Suraqah mengejar hendak membunuh dan sudah mendekat, Nabi ﷺ tidak gentar dan tetap melanjutkan bacaan Al-Qur'an serta munajatnya.",
+    "hlm": "sekitar 163"
+   },
+   {
+    "teks": "'Ali ditugasi mengembalikan barang-barang titipan orang kepada pemiliknya. 'Abdullah bin Abu Bakar bolak-balik antara Gua Tsur dan Makkah mencari dan melaporkan berita, sedangkan Asma' binti Abu Bakar menyiapkan bekal dan memasok makanan.",
+    "hlm": "sekitar 163"
+   },
+   {
+    "teks": "Nabi ﷺ keluar dari rumah yang dikepung kaum musyrik yang hendak membunuhnya; para pengepung tertidur sehingga tidak seorang pun melihat beliau, dan beliau menaburkan pasir ke kepala mereka sambil membaca QS Yasin: 9.",
+    "hlm": "sekitar 163–164"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Cobaan sahabat di Makkah berupa gangguan, siksaan, dan hinaan; setelah izin hijrah cobaannya berupa meninggalkan tanah air, harta, rumah, dan keluarga. Mereka berangkat tanpa membawa harta karena harus sembunyi-sembunyi, demi menyelamatkan agama. Inilah gambaran Muslim yang mengikhlaskan agama kepada Allah.",
+    "hlm": "151"
+   },
+   {
+    "teks": "Penduduk Madinah yang melindungi dan menolong memberi teladan ukhuwah Islamiyah. Persaudaraan akidah lebih kuat daripada nasab; karena itu pewarisan di awal Islam didasarkan pada akidah, ukhuwah, dan hijrah, sedang waris berdasar kekerabatan baru ditetapkan setelah Islam sempurna di Madinah (al-Anfal: 72).",
+    "hlm": "151–sekitar 152"
+   },
+   {
+    "teks": "Hukum pertama dari syariat hijrah: wajib hijrah dari Darul Harbi ke Darul Islam. Al-Qurthubi menukil Ibnul 'Arabi: hijrah wajib di masa Rasulullah ﷺ dan tetap wajib sampai kiamat; yang terputus dengan Fathu Makkah hanyalah hijrah di masa Nabi ﷺ, sehingga orang yang tetap tinggal di Darul Harbi bermaksiat. Darul Harbi termasuk tempat Muslim tidak dapat menjalankan syiar zahir seperti shalat, puasa, jamaah, dan azan (an-Nisa': 97–98).",
+    "hlm": "sekitar 152"
+   },
+   {
+    "teks": "Hukum kedua: selama mampu, kaum Muslimin wajib saling menolong walau berlainan negeri; para imam dan ulama sepakat wajib menyelamatkan Muslim yang tertindas atau ditawan di mana pun, dan berdosa besar bila tidak. Abu Bakar bin al-'Arabi: bila jumlah kita memadai, wajib keluar atau mengerahkan harta sampai habis untuk membebaskan mereka.",
+    "hlm": "sekitar 152–153"
+   },
+   {
+    "teks": "Loyalitas dan saling tolong ini tidak boleh terjalin antara Muslim dan non-Muslim (al-Anfal: 73); Ibnul 'Arabi: Allah memutus walayah antara kafir dan mukmin dan menjadikan masing-masing saling melindungi menurut agamanya. Menjalankan ajaran ini pangkal kemenangan, mengabaikannya pangkal kelemahan kaum Muslimin kini.",
+    "hlm": "153"
+   },
+   {
+    "teks": "Allah menjadikan kesucian agama dan akidah di atas segalanya; tanah air, bangsa, harta, dan kehormatan tak bernilai bila akidah terancam. Sunnatullah: kekuatan moral melindungi kekuatan material. Berkorban harta dan tanah air demi agama justru memelihara semua itu.",
+    "hlm": "160"
+   },
+   {
+    "teks": "Buktinya hijrah Nabi ﷺ: lahiriahnya tampak kerugian karena kehilangan negeri, tetapi hakikatnya upaya melindunginya, karena memelihara sesuatu kadang dengan meninggalkannya untuk sementara. Beberapa tahun kemudian, berkat Islam, Makkah dapat diraih kembali dengan kemuliaan yang tak tergoyahkan oleh para pengejar beliau dahulu. (Pembahasan 'ibrah berlanjut sesudah hlm. 160, di luar rentang ini.)",
+    "hlm": "160"
+   },
+   {
+    "teks": "Allah menempatkan kesucian agama dan aqidah di atas segala sesuatu; tanah air, bangsa, harta, dan kehormatan tidak bernilai bila aqidah terancam punah, sehingga hamba diwajibkan mengorbankan semuanya bila perlu demi aqidah.",
+    "hlm": "160"
+   },
+   {
+    "teks": "Menurut sunnatullah, kekuatan moral (aqidah yang benar dan agama yang lurus) menjadi pelindung kekuatan material. Umat yang berakhlak luhur dan teguh beragama akan kokoh negara, harta, dan wibawanya; bila akhlaknya rusak dan aqidahnya menyimpang, kekuatan materialnya segera runtuh. Sejarah menjadi bukti.",
+    "hlm": "160"
+   },
+   {
+    "teks": "Secara lahiriah hijrah tampak sebagai kerugian karena Nabi ﷺ kehilangan negerinya, tetapi hakikatnya justru upaya memelihara negeri itu; meninggalkan sesuatu untuk sementara bisa menjadi cara menjaganya. Beberapa tahun kemudian, berkat agama yang beliau tegakkan, Makkah dapat direbut kembali.",
+    "hlm": "160"
+   },
+   {
+    "teks": "Dari pesan agar Abu Bakar menunda hijrahnya, para ulama menyimpulkan bahwa Abu Bakar adalah orang yang paling dicintai dan paling dekat dengan Rasulullah ﷺ serta paling berhak menjadi khalifah sesudahnya. Kesimpulan ini dikuatkan oleh perintah agar ia menggantikan beliau menjadi imam shalat ketika beliau sakit dan oleh hadits shahih tentang 'seandainya aku mengambil seorang khalil'.",
+    "hlm": "161"
+   },
+   {
+    "teks": "Abu Bakar adalah teladan sahabat yang jujur, setia, dan siap mengorbankan jiwa serta harta demi Rasulullah ﷺ; kepribadian seperti inilah yang harus dimiliki setiap Muslim, sesuai hadits bahwa iman belum sempurna sampai Nabi ﷺ lebih dicintai daripada ayah, anak, dan semua manusia.",
+    "hlm": "161"
+   },
+   {
+    "teks": "Mengapa 'Umar berhijrah terang-terangan menantang musyrikin, sedangkan Nabi ﷺ berhijrah sembunyi-sembunyi? Tindakan 'Umar dan Muslim lain bersifat pribadi dan bukan hujah syar'i; mereka boleh memilih cara sesuai kadar keberanian dan imannya. Nabi ﷺ bertugas menjelaskan syariat: perkataan, perbuatan, sifat, dan taqrir beliau menjadi sumber syariat kedua. Seandainya beliau bertindak seperti 'Umar, orang akan mengira wajib bersikap demikian dan tidak boleh berhati-hati saat bahaya.",
+    "hlm": "161–162"
+   },
+   {
+    "teks": "Allah menegakkan syariat-Nya di dunia menurut hukum sebab-akibat, padahal hakikatnya segala sesuatu terjadi dengan kehendak-Nya. Karena itu Nabi ﷺ menggunakan semua sarana yang masuk akal (tipuan tempat tidur, penunjuk jalan, persembunyian tiga hari, dan lainnya) untuk menunjukkan bahwa iman kepada Allah tidak melarang memakai sebab-sebab yang Allah jadikan sebab.",
+    "hlm": "sekitar 162"
+   },
+   {
+    "teks": "Kehati-hatian itu bukan karena takut tertangkap. Buktinya, beliau tetap tenang ketika para pengejar sudah di mulut gua dan ketika Suraqah mendekat. Kehati-hatian adalah tugas pensyariatan (wazhifah tasyri'iyah); setelah tugas itu ditunaikan, hati beliau tetap bergantung hanya kepada perlindungan Allah. Pelajarannya: Muslim wajib berusaha menempuh sebab, tetapi tidak boleh bergantung kecuali kepada Allah.",
+    "hlm": "sekitar 162–163"
+   },
+   {
+    "teks": "Penugasan 'Ali mengembalikan titipan memperlihatkan sikap kontradiktif musyrikin: mereka mendustakan Nabi ﷺ dan menyebutnya penyihir atau penipu, tetapi tidak menemukan orang yang lebih amanah dan jujur daripada beliau. Penolakan mereka bukan karena meragukan kejujurannya, melainkan karena sombong dan takut kehilangan kepemimpinan.",
+    "hlm": "sekitar 163"
+   },
+   {
+    "teks": "Tugas 'Abdullah dan Asma' menggambarkan kepribadian pemuda Muslim pejuang: kegiatannya tidak terbatas pada ritus ibadah, tetapi mengerahkan seluruh potensinya bagi perjuangan Islam. Sebagian besar orang di sekitar Nabi ﷺ pada masa dakwah dan jihad adalah pemuda belia.",
+    "hlm": "sekitar 163"
+   },
+   {
+    "teks": "Apa yang dialami Suraqah dan kudanya ketika mendekati Nabi ﷺ adalah mukjizat; para imam hadits, terutama al-Bukhari dan Muslim, menyepakati kebenaran riwayatnya.",
+    "hlm": "sekitar 163"
+   },
+   {
+    "teks": "Keluarnya Nabi ﷺ dari rumah yang dikepung tanpa terlihat adalah mukjizat terbesar dalam kisah hijrah. Ia menjadi pengumuman Ilahi sepanjang masa bahwa penindasan yang dialami Nabi ﷺ dan sahabatnya untuk sementara waktu bukan berarti Allah membiarkan mereka atau kemenangan menjauh; musuh Islam tidak patut membanggakannya karena pertolongan Allah dekat.",
+    "hlm": "sekitar 163–164"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "150",
+    "rujukan": "Thabaqat Ibnu Sa'd, 1/210–211; dan Tarikh ath-Thabari, ?/367 (catatan 75; angka ath-Thabari kurang jelas)"
+   },
+   {
+    "hlm": "151",
+    "rujukan": "Usdul Ghabah, 4/58 (catatan 76)"
+   },
+   {
+    "hlm": "153",
+    "rujukan": "Tafsir al-Qurthubi, 5/350 (catatan 77)"
+   },
+   {
+    "hlm": "153",
+    "rujukan": "Ahkamul Qur'an, Ibnul 'Arabi, ?/876 (catatan 78; jilid tak terbaca)"
+   },
+   {
+    "hlm": "153",
+    "rujukan": "Ibid., ?/876 (catatan 79)"
+   },
+   {
+    "hlm": "sekitar 154",
+    "rujukan": "Bukhari, 4/255 (catatan 80)"
+   },
+   {
+    "hlm": "155",
+    "rujukan": "Thabaqat Ibnu Sa'd: Asma' memotong ikat pinggangnya menjadi dua, satu diikatkan ke perut kantong dan satu ke mulutnya (catatan 82)"
+   },
+   {
+    "hlm": "156",
+    "rujukan": "Sirah Ibnu Hisyam, 1/?88 dan Tartibu Musnadil Imam Ahmad, ?/82 (catatan 83; angka kurang jelas)"
+   },
+   {
+    "hlm": "156",
+    "rujukan": "Muttafaq 'alaih (catatan 84)"
+   },
+   {
+    "hlm": "157",
+    "rujukan": "Muttafaq 'alaih; rinciannya disebutkan Bukhari, 4/255–256 (catatan 85)"
+   },
+   {
+    "hlm": "161",
+    "rujukan": "Muslim, 7/105 (OCR: '7ll05') — hadits 'seandainya aku mengambil seorang khalil'"
+   },
+   {
+    "hlm": "161",
+    "rujukan": "Muttafaq 'alaih — hadits 'tidak beriman salah seorang di antara kalian sehingga aku lebih dicintainya'"
+   }
+  ],
+  "beda_dengan_data_lama": [
+   {
+    "tentang": "Tanggal berangkat hijrah",
+    "kitab_baru": "Berangkat dari Makkah ke gua Tsur pada 2 Rabi'ul Awwal, bertepatan 20 September 622 M, tiga belas tahun setelah bi'tsah, 'menurut riwayat yang paling kuat' (hlm. 156)",
+    "data_lama": "Keluar dari gua: Senin, 1 Rabi'ul Awwal (catatan pentahqiq: \"sebagaimana dikatakan\"; lafazh Arabnya ada di data lama) — Ibnu Hisyam, 1/492, catatan kaki (Shamela ID: 23833)"
+   }
+  ],
+  "tak_terbaca": [
+   "hlm. 157: nasab Suraqah terbaca 'Suraqah bin Ja'tsim'; tidak dipastikan.",
+   "hlm. 151: senjata 'Umar terbaca 'pedang, busur, panah' dan satu kata lagi yang rusak.",
+   "hlm. 150: kata 'pengikutnya' tujuh puluh orang dalam riwayat Ibnu Sa'd tidak menyebut tegas 'dari Madinah'; konteksnya pasca-'Aqabah kedua.",
+   "Angka pada catatan kaki 75, 78, 79, 83 sebagian rusak.",
+   "hlm. 161: catatan kaki 88 terbaca 'Muslia7ll05'; jilid/halaman dibaca 7/105 dengan ragu.",
+   "hlm. 161: dua baris jawaban tentang hijrah 'Umar terulang dan rusak OCR; maknanya dapat dipahami dari lanjutan di hlm. 162."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Bab ini menggabungkan dua bagian kitab: izin hijrah bagi sahabat (dengan 'ibrah fiqh hijrah dan walayah dari al-Qurthubi dan Ibnul 'Arabi) dan hijrah Nabi ﷺ (kisah dari Bukhari, Ibnu Sa'd, Ibnu Ishaq, Ahmad; tanggal Masehi ikut disebut). Kitab tidak menyebut kisah laba-laba, merpati, atau Ummu Ma'bad dan tidak merinci titik rute. 'Ibrah hijrah Nabi ﷺ baru dimulai di hlm. 160 setelah kisah Quba' dan rumah Abu Ayyub, dan berlanjut di luar rentang ini. Kisah hijrah sendiri ada sebelum hlm. 160 (rentang lain); di rentang ini kitab langsung masuk ke 'BEBERAPA 'IBRAH' dengan pembuka umum tentang makna hijrah, lalu butir bernomor (Pertama s.d. Kedelapan). Butir pertama sampai keenam menyangkut perjalanan hijrah (bab ini), butir ketujuh dan kedelapan dipindah ke Bab 36 dan 37. Penulis menjawab pertanyaan yang mungkin timbul (mis. 'mengapa 'Umar terang-terangan?') dengan gaya tanya-jawab, dan menyebut sumber hadits secara umum (Bukhari, Muslim, muttafaq 'alaih) di catatan kaki."
  },
  {
   "bab": 35,

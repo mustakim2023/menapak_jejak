@@ -403,15 +403,425 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["kitab_tambahan"]=[
   "penulis": "Dr. Muhammad Sa'id Ramadhan al-Buthy",
   "edisi": "Alih bahasa Aunur Rafiq Shaleh Tamhid, Lc. Robbani Press, Jakarta; KDT 1999, 513 halaman; cetakan kelima September 2002. Gabungan jilid 1, 2, dan 3 edisi sebelumnya. Edisi asli: Darul Fikr, Libanon, cetakan keenam.",
   "cara_rujuk": "Al-Buthy, hlm. N = halaman cetak edisi di atas.",
-  "status": "Baru 80 halaman PDF pertama yang terbaca. Berkas 13,7 MB melebihi batas unduh 10 MB; menunggu berkas dipecah.",
+  "status": "Dibaca utuh dari teks berkas PDF yang Anda lampirkan (513 halaman cetak), lalu diringkas ke 68 bab. Teks itu hasil OCR bawaan PDF dengan mutu sedang: angka, nama, dan nomor catatan kaki yang ragu ditandai, huruf Arab tidak terbaca. Nomor halaman diambil dari kaki halaman; halaman yang kakinya tidak terbaca ditulis \"sekitar\".",
   "latar": "",
   "pola": [
-   "Dari halaman awal yang terbaca: bab pembuka membahas kedudukan sirah, sumber-sumber sirah (Al-Qur'an, Sunnah yang shahih, kitab-kitab sirah) dan generasi penulisnya, lalu hikmah dipilihnya Jazirah Arab.",
-   "Polanya kisah ringkas lalu analisis panjang: penulis mencari hikmah dan pelajaran (ibrah) dari tiap peristiwa, sering dalam butir bernomor, dan menguatkannya dengan ayat dan hadits.",
-   "Catatan kaki menyebut sumber (mis. Wafayat al-A'yan, 'Uyun al-Atsar).",
-   "Kesimpulan ini sementara; dilengkapi setelah seluruh kitab terbaca."
+   "Susunan: bagian pengantar argumentatif (pentingnya sirah, sumber-sumber sirah, hikmah dipilihnya Jazirah Arab, hubungan dakwah Nabi ﷺ dengan para nabi sebelumnya), lalu peristiwa demi peristiwa dari nasab sampai wafat, ditutup masa Khulafa'ur Rasyidin dan bab ziarah.",
+   "Pola tetap tiap peristiwa: kisah ringkas satu sampai beberapa halaman, lalu bagian \"Beberapa 'Ibrah\" yang lebih panjang dan bernomor. Porsi pelajaran sering lebih besar dari kisahnya; inilah ciri utama kitab ini (fiqhus sirah).",
+   "Isi 'ibrah: hukum fiqh yang ditarik dari peristiwa (mis. hukum perjanjian damai dari Hudaibiyah, pembagian ghanimah), pelajaran akidah dan dakwah, serta bantahan terhadap orientalis dan penafsiran modern.",
+   "Penulis kadang mentarjih dengan tegas (mis. lama terhentinya wahyu enam bulan menurut riwayat al-Baihaqi; perang disyariatkan sesudah hijrah) dan menyampaikan pendapat pribadi yang tegas; pendapat itu ditampilkan sebagai pendapat penulis.",
+   "Sumber: catatan kaki bernomor (sekitar 370), terutama Shahih al-Bukhari dan Muslim, Ibnu Hisyam, Thabaqat Ibnu Sa'd, Zadul Ma'ad, Fathul Bari; ada catatan penerjemah."
   ],
-  "peta_bab": []
+  "peta_bab": [
+   {
+    "bab": 1,
+    "halaman": "3–4",
+    "butir": 4,
+    "beda": 0
+   },
+   {
+    "bab": 2,
+    "halaman": "5–7",
+    "butir": 8,
+    "beda": 0
+   },
+   {
+    "bab": 4,
+    "halaman": "8–13",
+    "butir": 11,
+    "beda": 0
+   },
+   {
+    "bab": 6,
+    "halaman": "19–26",
+    "butir": 13,
+    "beda": 0
+   },
+   {
+    "bab": 9,
+    "halaman": "sekitar 27–31",
+    "butir": 3,
+    "beda": 0
+   },
+   {
+    "bab": 10,
+    "halaman": "30–31",
+    "butir": 1,
+    "beda": 1
+   },
+   {
+    "bab": 12,
+    "halaman": "30",
+    "butir": 1,
+    "beda": 0
+   },
+   {
+    "bab": 15,
+    "halaman": "29–30",
+    "butir": 2,
+    "beda": 0
+   },
+   {
+    "bab": 16,
+    "halaman": "30–33",
+    "butir": 2,
+    "beda": 0
+   },
+   {
+    "bab": 17,
+    "halaman": "30–32",
+    "butir": 2,
+    "beda": 0
+   },
+   {
+    "bab": 18,
+    "halaman": "34–39",
+    "butir": 4,
+    "beda": 0
+   },
+   {
+    "bab": 19,
+    "halaman": "40–45",
+    "butir": 4,
+    "beda": 2
+   },
+   {
+    "bab": 20,
+    "halaman": "45–51",
+    "butir": 10,
+    "beda": 1
+   },
+   {
+    "bab": 21,
+    "halaman": "52–54",
+    "butir": 2,
+    "beda": 0
+   },
+   {
+    "bab": 22,
+    "halaman": "55–62",
+    "butir": 7,
+    "beda": 0
+   },
+   {
+    "bab": 23,
+    "halaman": "sekitar 63–65; 66–sekitar 71",
+    "butir": 8,
+    "beda": 0
+   },
+   {
+    "bab": 24,
+    "halaman": "sekitar 71–sekitar 77; 83–91",
+    "butir": 15,
+    "beda": 0
+   },
+   {
+    "bab": 25,
+    "halaman": "78–82",
+    "butir": 6,
+    "beda": 0
+   },
+   {
+    "bab": 26,
+    "halaman": "99–sekitar 107",
+    "butir": 13,
+    "beda": 0
+   },
+   {
+    "bab": 28,
+    "halaman": "92–98",
+    "butir": 11,
+    "beda": 2
+   },
+   {
+    "bab": 29,
+    "halaman": "108–111",
+    "butir": 4,
+    "beda": 0
+   },
+   {
+    "bab": 30,
+    "halaman": "sekitar 112–sekitar 122",
+    "butir": 15,
+    "beda": 1
+   },
+   {
+    "bab": 31,
+    "halaman": "sekitar 122–130",
+    "butir": 9,
+    "beda": 1
+   },
+   {
+    "bab": 32,
+    "halaman": "sekitar 126–sekitar 127",
+    "butir": 2,
+    "beda": 0
+   },
+   {
+    "bab": 33,
+    "halaman": "sekitar 131–150",
+    "butir": 28,
+    "beda": 1
+   },
+   {
+    "bab": 34,
+    "halaman": "sekitar 154–156",
+    "butir": 6,
+    "beda": 0
+   },
+   {
+    "bab": 35,
+    "halaman": "150–157; 160; 160–164",
+    "butir": 23,
+    "beda": 1
+   },
+   {
+    "bab": 36,
+    "halaman": "sekitar 158; 164",
+    "butir": 7,
+    "beda": 2
+   },
+   {
+    "bab": 37,
+    "halaman": "sekitar 158–160; 160, 165–174",
+    "butir": 16,
+    "beda": 0
+   },
+   {
+    "bab": 38,
+    "halaman": "174–184",
+    "butir": 11,
+    "beda": 0
+   },
+   {
+    "bab": 44,
+    "halaman": "262–265; 270–274",
+    "butir": 14,
+    "beda": 1
+   },
+   {
+    "bab": 45,
+    "halaman": "sekitar 322–338",
+    "butir": 9,
+    "beda": 0
+   },
+   {
+    "bab": 46,
+    "halaman": "332",
+    "butir": 2,
+    "beda": 0
+   },
+   {
+    "bab": 47,
+    "halaman": "408–415",
+    "butir": 10,
+    "beda": 1
+   },
+   {
+    "bab": 48,
+    "halaman": "429–432",
+    "butir": 5,
+    "beda": 0
+   },
+   {
+    "bab": 50,
+    "halaman": "329–336",
+    "butir": 13,
+    "beda": 2
+   },
+   {
+    "bab": 51,
+    "halaman": "305–318",
+    "butir": 17,
+    "beda": 0
+   },
+   {
+    "bab": 52,
+    "halaman": "416–428 (ditambah 437)",
+    "butir": 21,
+    "beda": 4
+   },
+   {
+    "bab": 54,
+    "halaman": "sekitar 145–150; 185–188",
+    "butir": 6,
+    "beda": 2
+   },
+   {
+    "bab": 55,
+    "halaman": "188",
+    "butir": 2,
+    "beda": 0
+   },
+   {
+    "bab": 56,
+    "halaman": "189–205",
+    "butir": 22,
+    "beda": 0
+   },
+   {
+    "bab": 57,
+    "halaman": "205–216",
+    "butir": 7,
+    "beda": 0
+   },
+   {
+    "bab": 58,
+    "halaman": "216–233",
+    "butir": 28,
+    "beda": 2
+   },
+   {
+    "bab": 59,
+    "halaman": "241–246",
+    "butir": 11,
+    "beda": 0
+   },
+   {
+    "bab": 60,
+    "halaman": "247–257",
+    "butir": 13,
+    "beda": 1
+   },
+   {
+    "bab": 61,
+    "halaman": "275–289",
+    "butir": 23,
+    "beda": 2
+   },
+   {
+    "bab": 62,
+    "halaman": "290–299",
+    "butir": 12,
+    "beda": 0
+   },
+   {
+    "bab": 63,
+    "halaman": "258–261; 265–270",
+    "butir": 11,
+    "beda": 1
+   },
+   {
+    "bab": 64,
+    "halaman": "sekitar 300–318",
+    "butir": 18,
+    "beda": 1
+   },
+   {
+    "bab": 65,
+    "halaman": "sekitar 319–328",
+    "butir": 18,
+    "beda": 1
+   },
+   {
+    "bab": 66,
+    "halaman": "346–375",
+    "butir": 33,
+    "beda": 3
+   },
+   {
+    "bab": 67,
+    "halaman": "sekitar 375–378; sekitar 382–387",
+    "butir": 23,
+    "beda": 2
+   },
+   {
+    "bab": 68,
+    "halaman": "378–380; 380–389",
+    "butir": 25,
+    "beda": 0
+   },
+   {
+    "bab": 69,
+    "halaman": "sekitar 390–407",
+    "butir": 24,
+    "beda": 1
+   },
+   {
+    "bab": 70,
+    "halaman": "233–236; 236–240",
+    "butir": 21,
+    "beda": 0
+   },
+   {
+    "bab": 72,
+    "halaman": "339–345",
+    "butir": 15,
+    "beda": 1
+   },
+   {
+    "bab": 73,
+    "halaman": "445–446, 454",
+    "butir": 5,
+    "beda": 0
+   },
+   {
+    "bab": 74,
+    "halaman": "sekitar 431, 434, 438–sekitar 439",
+    "butir": 2,
+    "beda": 0
+   },
+   {
+    "bab": 75,
+    "halaman": "433–444",
+    "butir": 13,
+    "beda": 1
+   },
+   {
+    "bab": 76,
+    "halaman": "446–449, 455–462",
+    "butir": 15,
+    "beda": 0
+   },
+   {
+    "bab": 77,
+    "halaman": "450–sekitar 454, 462–463",
+    "butir": 10,
+    "beda": 0
+   },
+   {
+    "bab": 78,
+    "halaman": "464; 468–470",
+    "butir": 7,
+    "beda": 1
+   },
+   {
+    "bab": 79,
+    "halaman": "452; 465",
+    "butir": 4,
+    "beda": 1
+   },
+   {
+    "bab": 80,
+    "halaman": "471–513",
+    "butir": 74,
+    "beda": 1
+   },
+   {
+    "bab": 81,
+    "halaman": "465–468",
+    "butir": 5,
+    "beda": 0
+   },
+   {
+    "bab": 82,
+    "halaman": "466–467",
+    "butir": 4,
+    "beda": 1
+   },
+   {
+    "bab": 88,
+    "halaman": "sekitar 124–130",
+    "butir": 2,
+    "beda": 0
+   },
+   {
+    "bab": 90,
+    "halaman": "14–18",
+    "butir": 9,
+    "beda": 0
+   }
+  ]
  },
  {
   "id": "ghadban",
@@ -419,7 +829,7 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["kitab_tambahan"]=[
   "penulis": "Syaikh Munir Muhammad al-Ghadban",
   "edisi": "Penerjemah Aunur Rafiq Shalih Tamhid, Asfuri B., Anshori Umar S.; penyunting Dadi M.H. Basri, Dendi Irfan, Abu Firhat. Robbani Press, Jakarta; cetakan pertama 1992. KDT: xxiv + 654 halaman (ISBN jilid lengkap dan jilid I). Edisi asli: Maktabah al-Manar, cetakan pertama 1404 H/1984 M. Nomor cetakan berkas ini belum terbaca jelas.",
   "cara_rujuk": "Al-Ghadban, hlm. N = halaman cetak edisi di atas.",
-  "status": "Baru 80 halaman PDF pertama yang terbaca, dan lapisan teks PDF-nya rusak. Berkas 17 MB melebihi batas unduh 10 MB; menunggu berkas dipecah, lalu dibaca ulang dengan OCR.",
+  "status": "Belum bisa dibaca. Teks berkas yang Anda lampirkan memuat sekitar 27 ribu kata untuk 651 halaman (kira-kira sepersepuluh isi buku), sebagian besar hanya kepala halaman dan potongan catatan kaki; catatan di berkas itu sendiri menyebut puluhan halaman tidak terbaca. Lapisan teks PDF-nya rusak, jadi isinya perlu dibaca ulang dari gambar halaman (OCR) dengan PDF yang dipecah di bawah 10 MB.",
   "latar": "",
   "pola": [
    "Dari pengantar yang terbaca: penulis berangkat dari gagasan Sayyid Quthb tentang manhaj haraki dalam Al-Qur'an (Fi Zhilalil Qur'an, Ma'alim fith Thariq) dan ingin menggali manhaj haraki dalam sirah.",

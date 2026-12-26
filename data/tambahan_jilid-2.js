@@ -1,6 +1,66 @@
 window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
  {
   "bab": 9,
+  "kitab": "buthy",
+  "halaman": "sekitar 27–31",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Bagian Kedua: Sejak Kelahiran hingga Kenabian",
+    "hlm": "sekitar 27"
+   },
+   {
+    "judul": "Nasab, Kelahiran dan Penyusuan Nabi saw",
+    "hlm": "sekitar 27"
+   },
+   {
+    "judul": "Beberapa 'Ibrah (butir 1)",
+    "hlm": "30"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Nasab beliau: Muhammad bin 'Abdullah bin 'Abdul Muththalib (bernama Syaibah) bin Hasyim, dan seterusnya sampai Kinanah bin Khuzaimah bin Mudrikah bin Ilyas bin Mudhar bin Nizar bin Ma'add bin 'Adnan.",
+    "hlm": "sekitar 27–28"
+   },
+   {
+    "teks": "Sampai 'Adnan, nasab itu disepakati; di atasnya diperselisihkan. Namun yang tidak diperselisihkan ialah bahwa 'Adnan termasuk keturunan Isma'il bin Ibrahim. Allah memilih beliau dari kabilah yang paling suci dan utama, dan tidak sedikit pun perzinaan jahiliyah menyusup ke dalam nasabnya.",
+    "hlm": "sekitar 28"
+   },
+   {
+    "teks": "Muslim meriwayatkan sabda beliau ﷺ: Allah memilih Kinanah dari keturunan Isma'il, memilih Quraisy dari Kinanah, memilih Bani Hasyim dari Quraisy, dan memilih beliau dari Bani Hasyim.",
+    "hlm": "29"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Nasab beliau menjadi dalil bahwa Allah mengutamakan bangsa Arab atas manusia lain dan Quraisy atas kabilah lain, sebagaimana hadits Muslim tadi dan hadits at-Tirmidzi: beliau berdiri di mimbar, bertanya \"Siapakah aku?\", lalu menjelaskan bahwa Allah menempatkan beliau pada golongan, kabilah, dan rumah tangga yang terbaik.",
+    "hlm": "30–31"
+   },
+   {
+    "teks": "Salah satu konsekuensi mencintai Rasulullah ﷺ ialah mencintai kaum dan kabilah tempat beliau lahir, dari sisi hakikatnya, bukan dari sisi individu; kehormatan Arab dan Quraisy datang dari bernasabnya beliau kepada mereka.",
+    "hlm": "31"
+   },
+   {
+    "teks": "Hal itu tidak bertentangan dengan adanya orang Arab atau Quraisy yang menyimpang dari jalan Allah, karena penyimpangan itu dengan sendirinya memutus kaitan nisbat mereka dengan Rasulullah ﷺ.",
+    "hlm": "31"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "31",
+    "rujukan": "8) At-Tirmidzi, (jilid tak terbaca)/236, Kitabul Manaqib"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. sekitar 27–28: mata rantai nasab antara Hasyim dan Kinanah rusak dalam OCR; hanya ujung awal dan akhirnya yang ditulis.",
+   "hlm. 31: nomor jilid pada catatan kaki 8 (at-Tirmidzi) tidak terbaca."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Bagian \"Nasab, Kelahiran dan Penyusuan\" disajikan sebagai kisah ringkas satu-dua halaman, lalu \"Beberapa 'Ibrah\" bernomor; butir 1 tentang keutamaan nasab dipetakan ke bab ini. Penulis membedakan yang disepakati dan yang diperselisihkan tanpa merinci versi-versinya, dan berdalil dengan hadits Muslim dan at-Tirmidzi."
+ },
+ {
+  "bab": 9,
   "kitab": "rahiq",
   "halaman": "40–41",
   "judul_dalam_kitab": [
@@ -75,6 +135,44 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Kitab menyajikan nasab sebagai daftar berantai dalam tiga lapis menurut tingkat keabsahannya (disepakati, diperselisihkan, pasti bercampur yang tidak benar), lalu langsung masuk ke biografi keluarga dekat. Nama asli leluhur dicantumkan dalam kurung. Sumber lapis kedua diserahkan kepada satu peneliti modern (al-Manshurfuri) dengan pengakuan adanya perbedaan yang mencolok di catatan kaki, tanpa menampilkan versi lain."
+ },
+ {
+  "bab": 10,
+  "kitab": "buthy",
+  "halaman": "30–31",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Bagian Kedua: Sejak Kelahiran hingga Kenabian",
+    "hlm": "sekitar 27"
+   },
+   {
+    "judul": "Nasab, Kelahiran dan Penyusuan Nabi saw",
+    "hlm": "sekitar 27"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Beliau lahir dalam keadaan yatim: ayahnya, 'Abdullah, wafat ketika ibunya mengandung beliau dua bulan.",
+    "hlm": "30"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Keyatiman sejak dalam kandungan termasuk bagian dari hikmah yang diuraikan penulis pada 'ibrah kedua (lihat Bab 17): agar tidak ada yang menuduh dakwah beliau diwarisi dari bimbingan ayah atau kakeknya.",
+    "hlm": "31"
+   }
+  ],
+  "rujukan_kitab": [],
+  "beda_dengan_data_lama": [
+   {
+    "tentang": "Waktu wafat 'Abdullah",
+    "kitab_baru": "Ketika Aminah mengandung beliau dua bulan (hlm. 30)",
+    "data_lama": "Saat Aminah masih mengandung (Ibnu Ishaq) — Ibnu Hisyam, 1/158 (23833); saat Nabi ﷺ di buaian, berusia dua bulan atau lebih (\"kebanyakan ulama\", catatan pentahqiq) — Ibnu Hisyam, 1/158, catatan kaki (23833); saat Nabi ﷺ berusia 28 bulan (catatan pentahqiq) — Ibnu Hisyam, 1/158, catatan kaki (23833)"
+   }
+  ],
+  "tak_terbaca": [],
+  "dikecualikan": [],
+  "catatan_pola": "Hanya satu kalimat fakta di dalam bagian \"Nasab, Kelahiran dan Penyusuan\"; tanpa sanad atau rujukan, dan tanpa menyebut riwayat lain tentang waktu wafatnya 'Abdullah."
  },
  {
   "bab": 10,
@@ -218,6 +316,38 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Kitab menyusun leluhur dekat sebagai biografi bernomor (Hasyim, 'Abdul Muththalib, 'Abdullah), masing-masing berisi peran, peristiwa utama, dan daftar anak. Dialog dikutip langsung untuk memberi warna, angka tahun Masehi ditambahkan (497 M). Perbedaan nama dan jumlah anak ditampilkan berderet ('ada yang berpendapat ... ada pula'), dan perbedaan waktu wafat 'Abdullah ditimbang dengan menyebut pendapat mayoritas. Rujukan di catatan kaki memadukan Ibnu Hisyam dengan karya ringkasan (Talqih, Mukhtashar, Rahmah lil-'Alamin)."
+ },
+ {
+  "bab": 12,
+  "kitab": "buthy",
+  "halaman": "30",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Bagian Kedua: Sejak Kelahiran hingga Kenabian",
+    "hlm": "sekitar 27"
+   },
+   {
+    "judul": "Nasab, Kelahiran dan Penyusuan Nabi saw",
+    "hlm": "sekitar 27"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Sesuai tradisi Arab saat itu, kakeknya 'Abdul Muththalib menyusukan beliau kepada seorang perempuan dari Bani Sa'd bin Bakr bernama Halimah binti Abi Dzu'aib.",
+    "hlm": "30"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Keberkahan yang dialami rumah tangga Halimah karena menyusui beliau dibahas penulis pada 'ibrah ketiga (lihat Bab 16).",
+    "hlm": "sekitar 32"
+   }
+  ],
+  "rujukan_kitab": [],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [],
+  "dikecualikan": [],
+  "catatan_pola": "Penyusuan disebut dalam satu kalimat; tidak ada uraian tentang saudara sesusuan. Pelajarannya digabung dengan kisah di Bani Sa'd."
  },
  {
   "bab": 13,
@@ -395,6 +525,40 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
  },
  {
   "bab": 15,
+  "kitab": "buthy",
+  "halaman": "29–30",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Bagian Kedua: Sejak Kelahiran hingga Kenabian",
+    "hlm": "sekitar 27"
+   },
+   {
+    "judul": "Nasab, Kelahiran dan Penyusuan Nabi saw",
+    "hlm": "sekitar 27"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Nabi Muhammad ﷺ lahir pada Tahun Gajah, yaitu tahun ketika pasukan bergajah berusaha menyerang Makkah dan merobohkan Ka'bah, lalu Allah menggagalkannya dengan mukjizat yang dikisahkan al-Qur'an.",
+    "hlm": "29"
+   },
+   {
+    "teks": "Menurut riwayat yang paling kuat, kelahiran beliau jatuh pada hari Senin, 12 Rabi'ul Awwal.",
+    "hlm": "29–30"
+   }
+  ],
+  "pelajaran": [],
+  "rujukan_kitab": [],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 29: nama pemimpin pasukan bergajah rusak dalam OCR.",
+   "hlm. 29–30: setelah \"hari Senin\" ada kata \"malam\" di awal hlm. 30; tidak jelas apakah berarti malam Senin atau sisa kalimat (\"Senin ... 12 Rabi'ul Awwal\")."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kelahiran disebut ringkas dengan ungkapan \"menurut riwayat yang paling kuat\", tanpa merinci riwayat lain dan tanpa catatan kaki."
+ },
+ {
+  "bab": 15,
   "kitab": "rahiq",
   "halaman": "48–49",
   "judul_dalam_kitab": [
@@ -478,6 +642,79 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Kitab membuka fase kehidupan Nabi ﷺ dengan satu kalimat padat berisi hari, tanggal Hijriah, patokan peristiwa, dan padanan Masehi hasil penelitian modern, lalu menyebut riwayat-riwayat keajaiban kelahiran beserta penilaian kritis singkat (al-Baihaqi meriwayatkan, al-Ghazali tidak mengakui). Perbedaan pendapat kecil (tanggal April, khitan) dipindah ke catatan kaki. Narasi bergerak cepat dari kelahiran ke penamaan dan penyusuan."
+ },
+ {
+  "bab": 16,
+  "kitab": "buthy",
+  "halaman": "30–33",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Bagian Kedua: Sejak Kelahiran hingga Kenabian",
+    "hlm": "sekitar 27"
+   },
+   {
+    "judul": "Nasab, Kelahiran dan Penyusuan Nabi saw",
+    "hlm": "sekitar 27"
+   },
+   {
+    "judul": "Beberapa 'Ibrah (butir 3 dan 4)",
+    "hlm": "sekitar 32"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Para perawi sirah sepakat bahwa pedalaman Bani Sa'd saat itu sedang kemarau sehingga ladang ternak dan pertanian kering. Tak lama setelah beliau tinggal dan menyusu di rumah Halimah, tanaman di sekitar rumahnya menghijau kembali, dan kambing-kambingnya pulang kenyang dan penuh susu.",
+    "hlm": "30"
+   },
+   {
+    "teks": "Selama di pedalaman Bani Sa'd terjadi peristiwa pembelahan dada sebagaimana diriwayatkan Muslim; setelah itu beliau dikembalikan kepada ibunya ketika genap berusia lima tahun.",
+    "hlm": "30"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Menghijaunya ladang Halimah, bahkan unta yang air susunya sudah kering kembali menetes, menunjukkan tingginya derajat beliau di sisi Allah sejak kecil; salah satu bentuk pemuliaan itu adalah pemuliaan Allah kepada rumah Halimah karena beliau tinggal dan menyusu di sana.",
+    "hlm": "sekitar 32"
+   },
+   {
+    "teks": "Hal ini tidak aneh, karena syariat juga mengajarkan meminta hujan saat kemarau dengan perantaraan doa orang-orang saleh dan keluarga Rasulullah ﷺ, demi harapan doa lebih terkabul; keberadaan beliau menjadi sebab datangnya berkah karena, sebagaimana ditegaskan firman Allah, beliau diutus sebagai rahmat bagi semesta alam.",
+    "hlm": "sekitar 32"
+   },
+   {
+    "teks": "Pembelahan dada dianggap tanda awal kenabian dan isyarat pemilihan Allah untuk perkara besar. Riwayatnya shahih dari banyak sahabat, di antaranya Anas bin Malik dalam riwayat Muslim: Jibril datang ketika beliau bermain dengan anak-anak, menelentangkannya, membelah dadanya, mengeluarkan segumpal darah sambil berkata \"ini bagian setan darimu\", mencucinya dalam bejana emas dengan air Zamzam, lalu mengembalikannya; anak-anak berlari kepada ibu susunya berseru bahwa Muhammad dibunuh.",
+    "hlm": "32–33"
+   },
+   {
+    "teks": "Tujuannya, wallahu a'lam, bukan mencabut \"kelenjar kejahatan\" dari tubuh, sebab bila kejahatan bersumber dari bagian tubuh, orang jahat bisa jadi baik dengan operasi. Peristiwa itu adalah pengumuman Ilahi tentang perkara Rasulullah ﷺ dan persiapan pemeliharaan ('ishmah) serta wahyu sejak kecil melalui sarana fisik, agar manusia lebih mudah beriman; semacam \"operasi pembersihan spiritual\" lewat proses fisik.",
+    "hlm": "33"
+   },
+   {
+    "teks": "Karena riwayatnya shahih, tidak boleh dicari-cari takwil jauh untuk mengeluarkan hadits itu dari makna hakiki dan lahirnya. Ukuran menerima hadits adalah keshahihannya, dan ukuran memahaminya adalah petunjuk bahasa; asal setiap perkataan adalah makna hakiki. Bila setiap orang boleh memalingkan lafal ke makna majaz sesukanya, bahasa kehilangan nilainya; sikap itu hanya lahir dari iman yang lemah.",
+    "hlm": "33"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "30",
+    "rujukan": "7) Muslim (catatan kaki tentang pembelahan dada; sisanya rusak)"
+   },
+   {
+    "hlm": "sekitar 32",
+    "rujukan": "10) Disunnahkan meminta doa kepada orang saleh ... (catatan sebagian rusak; terbaca \"al-Qudamah al-Hambali, IV/256\")"
+   },
+   {
+    "hlm": "33",
+    "rujukan": "11) Muslim, 1/101, 102. Dalam riwayat yang shahih, peristiwa pembelahan dada ini disebutkan lebih dari sekali."
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 30: isi catatan kaki 7 rusak.",
+   "hlm. sekitar 32: catatan kaki 10 rusak; yang terbaca hanya \"...al-Qudamah al-Hambali, IV/256\"; nama kitab tidak terbaca.",
+   "hlm. sekitar 32: ayat \"rahmat bagi segenap alam\" dikutip tanpa nama surat dan nomor ayat."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kisah di Bani Sa'd hanya dua kalimat, lalu analisis panjang di \"Beberapa 'Ibrah\" butir 3 (keberkahan, dikaitkan dengan fiqih istisqa' lewat doa orang saleh) dan butir 4 (pembelahan dada). Butir 4 dipakai penulis untuk menegaskan kaidah metodologis: hadits shahih diterima dengan makna hakikinya tanpa takwil. Catatan kaki berisi takhrij dan catatan fiqih."
  },
  {
   "bab": 16,
@@ -580,6 +817,61 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
  },
  {
   "bab": 17,
+  "kitab": "buthy",
+  "halaman": "30–32",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Bagian Kedua: Sejak Kelahiran hingga Kenabian",
+    "hlm": "sekitar 27"
+   },
+   {
+    "judul": "Nasab, Kelahiran dan Penyusuan Nabi saw",
+    "hlm": "sekitar 27"
+   },
+   {
+    "judul": "Beberapa 'Ibrah (butir 2)",
+    "hlm": "31"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Ketika beliau berusia enam tahun, ibunya, Aminah, wafat; beliau lalu diasuh kakeknya, 'Abdul Muththalib. Ketika genap delapan tahun, kakeknya wafat, dan beliau diasuh pamannya, Abu Thalib.",
+    "hlm": "30"
+   },
+   {
+    "teks": "Pamannya (Abu Thalib) sampai akhir hidupnya tidak menyatakan masuk Islam.",
+    "hlm": "31"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Bukan kebetulan beliau lahir yatim lalu segera kehilangan kakeknya, sehingga tumbuh jauh dari asuhan ayah dan kasih ibu. Hikmahnya: agar musuh Islam tidak bisa menuduh beliau mereguk dakwahnya sejak kecil dari bimbingan ayah dan kakek, apalagi 'Abdul Muththalib tokoh kaumnya yang memegang tugas memberi makan dan minum jamaah haji.",
+    "hlm": "31"
+   },
+   {
+    "teks": "Tidak masuk Islamnya Abu Thalib juga mengandung hikmah: agar tidak muncul tuduhan bahwa pamannya punya \"saham\" dalam dakwah dan bahwa urusannya hanyalah urusan kabilah, keluarga, dan kedudukan.",
+    "hlm": "31–32"
+   },
+   {
+    "teks": "Allah menghendaki Rasul-Nya tumbuh yatim, dipelihara oleh perhatian Allah semata, jauh dari tangan yang memanjakan dan harta yang melenakan, agar jiwanya tidak condong pada kemewahan dan kedudukan, dan agar orang tidak mencampuradukkan kenabian dengan kemegahan dunia atau menuduhnya mengaku nabi demi kekuasaan.",
+    "hlm": "32"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "31",
+    "rujukan": "9) Tradisi orang Quraisy pada masa jahiliyah: setiap orang diharuskan mengumpulkan dana sesuai kemampuan untuk membeli makanan dan minuman bagi para tamu yang datang di musim haji."
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 31: beberapa baris sebelum kalimat tentang Abu Thalib hilang dalam OCR (tampak memuat waktu wafat Abu Thalib, diakhiri \"... tahun sebelum hijrah\"); angkanya tidak terbaca."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Fakta wafatnya ibu dan kakek diberikan dengan usia tanpa riwayat pembanding. 'Ibrah butir 2 menafsirkan keyatiman sebagai bagian dari rencana Ilahi untuk menutup celah tuduhan musuh Islam; pola ini (peristiwa dijadikan bantahan terhadap orientalis) berulang di seluruh kitab."
+ },
+ {
+  "bab": 17,
   "kitab": "rahiq",
   "halaman": "52–54",
   "judul_dalam_kitab": [
@@ -674,6 +966,94 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
    "hlm. 53: perumpamaan wajah anak kecil dalam kisah meminta hujan (termasuk judul 'Meminta Hujan dengan Wajah Beliau' dan baris syair tentang wajah) tidak diuraikan, karena menggambarkan rupa beliau."
   ],
   "catatan_pola": "Kitab menyusun masa kanak-kanak sebagai rangkaian perpindahan pengasuh (ibu, kakek, paman), masing-masing dengan subjudul berbunyi emosional. Usia ditulis sangat rinci (8 tahun 2 bulan 10 hari) tanpa menyebut pendapat lain. Kisah pendukung diambil dari Ibnu Hisyam dan riwayat Ibnu 'Asakir, dengan rujukan ringkas di catatan kaki."
+ },
+ {
+  "bab": 18,
+  "kitab": "buthy",
+  "halaman": "34–39",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Perjalanan Rasulullah saw yang Pertama ke Syam dan Usahanya Mencari Rezeki",
+    "hlm": "34"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "35"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Pada usia 12 tahun beliau diajak pamannya, Abu Thalib, ke Syam dalam kafilah dagang. Di Bushra mereka melewati pendeta bernama Bahira, yang banyak mengetahui Injil dan seluk-beluk kenasranian; ia mengamati Nabi ﷺ dan mengajaknya berbicara.",
+    "hlm": "34"
+   },
+   {
+    "teks": "Bahira bertanya tentang status anak itu; Abu Thalib menyebutnya \"anakku\" karena sangat sayang. Bahira menyanggah bahwa ayah anak ini semestinya tidak hidup lagi; Abu Thalib mengaku ia keponakannya yang ayahnya wafat saat ia dalam kandungan. Bahira membenarkan, menyuruhnya membawa pulang anak itu dan menjaganya dari orang Yahudi, karena ia akan memegang perkara besar. Abu Thalib pun segera membawanya kembali ke Makkah.",
+    "hlm": "34"
+   },
+   {
+    "teks": "Memasuki masa remaja beliau mencari rezeki dengan menggembalakan kambing penduduk Makkah dengan upah beberapa qirath, sebagaimana beliau tuturkan sendiri (riwayat Bukhari).",
+    "hlm": "34"
+   },
+   {
+    "teks": "Allah memelihara beliau dari hiburan dan permainan yang biasa dilakukan pemuda sebaya. Beliau menuturkan hanya dua kali ingin ikut, dan dua-duanya dicegah Allah: beliau menitipkan kambing kepada teman sesama penggembala untuk pergi ke kota \"begadang\" seperti para pemuda; di rumah pertama ada pesta dan nyanyian, beliau duduk mendengarkan, lalu Allah menutup telinganya hingga tertidur dan baru terbangun oleh panas matahari. Malam berikutnya terjadi hal serupa, dan sesudah itu beliau tidak pernah lagi menginginkan keburukan.",
+    "hlm": "35"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Hadits Bahira, yang diriwayatkan jumhur ulama sirah dan dikeluarkan at-Tirmidzi secara panjang dari Abu Musa al-Asy'ari, menunjukkan bahwa Ahli Kitab, Yahudi maupun Nasrani, mengetahui tanda-tanda kenabian beliau dari kabar gembira di Taurat dan Injil.",
+    "hlm": "35"
+   },
+   {
+    "teks": "Buktinya banyak: orang Yahudi dulu memohon kedatangan nabi baru untuk menang atas Aus dan Khazraj, lalu mengingkarinya ketika ia datang (al-Baqarah: 89); al-Qurthubi meriwayatkan bahwa saat turun al-Baqarah: 146, 'Umar bertanya kepada 'Abdullah bin Salam, dan ia menjawab mengenal Muhammad ﷺ lebih yakin daripada mengenal anaknya sendiri; keislaman Salman al-Farisi juga berawal dari melacak sifat-sifat beliau dalam Injil dan dari para pendeta.",
+    "hlm": "35–36"
+   },
+   {
+    "teks": "Pengingkaran banyak Ahli Kitab dan tidak adanya nama beliau dalam Injil yang beredar tidak menafikan hal itu, karena pemalsuan dan perubahan kitab-kitab tersebut telah diketahui dan diakui (al-Baqarah: 78–79).",
+    "hlm": "36–37"
+   },
+   {
+    "teks": "Dari menggembala kambing ada tiga pelajaran. Pertama, kehalusan perasaan beliau: walau diasuh penuh kasih oleh pamannya, begitu mampu bekerja beliau berusaha meringankan beban nafkah pamannya, sebagai ungkapan syukur dan budi baik.",
+    "hlm": "37"
+   },
+   {
+    "teks": "Kedua, gambaran hidup yang diridhai Allah bagi hamba saleh: Allah mudah saja menyediakan kemewahan bagi beliau, tetapi menghendaki agar kita tahu bahwa harta terbaik adalah hasil usaha sendiri dan imbalan pelayanan kepada masyarakat, sedangkan yang terburuk didapat tanpa jerih payah dan tanpa manfaat bagi orang lain.",
+    "hlm": "37"
+   },
+   {
+    "teks": "Ketiga, dakwah tidak dihargai bila para da'i menjadikannya sumber nafkah atau hidup dari pemberian orang; maka aktivis dakwah paling patut mencari nafkah dari usaha sendiri agar tidak \"berutang budi\" yang menghalanginya menyatakan kebenaran. Walau saat itu beliau belum tahu akan diserahi dakwah, manhaj Allah telah menyiapkan agar tidak ada sesuatu dari hidup beliau sebelum bi'tsah yang menghalangi dakwahnya.",
+    "hlm": "37–38"
+   },
+   {
+    "teks": "Kisah dua kali hendak ikut hiburan menjelaskan dua hal: beliau memiliki seluruh karakter manusia, termasuk kecenderungan fitrah seorang pemuda; dan Allah melindunginya dari segala penyimpangan meski belum ada wahyu, dengan perlindungan tersembunyi.",
+    "hlm": "38"
+   },
+   {
+    "teks": "Terhimpunnya dua hal itu adalah dalil adanya pemeliharaan Ilahi ('inayah ilahiyah) yang khusus, tanpa perantara pembinaan biasa, karena orang-orang di sekitarnya justru jauh dari jalan itu. Allah sengaja tidak mencabut naluri beliau sejak lahir, agar manusia melihat pemeliharaan itu sehingga lebih mudah beriman kepada risalahnya.",
+    "hlm": "38–39"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "34",
+    "rujukan": "12) Diringkas dari Sirah Ibnu Hisyam, 1/180; diriwayatkan oleh ath-Thabari di dalam Tarikh-nya, al-Baihaqi di dalam Sunan-nya, dan Abu Nu'aim di dalam al-Hilyah. Di antara riwayat-riwayat ini terdapat sedikit perbedaan menyangkut beberapa rincian."
+   },
+   {
+    "hlm": "34",
+    "rujukan": "13) Diriwayatkan oleh Bukhari."
+   },
+   {
+    "hlm": "35",
+    "rujukan": "14) Diriwayatkan oleh Ibnul Atsir dan Hakim dari 'Ali bin Abi Thalib. Hakim berkata: \"Periwayatan ini sesuai dengan syarat Muslim.\" Diriwayatkan oleh ath-Thabrani dari hadits 'Ammar bin Yasir."
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 34: angka jilid/halaman Sirah Ibnu Hisyam di catatan kaki 12 terbaca \"lllS0\" (dibaca 1/180); rujukan Tarikh ath-Thabari tidak terbaca.",
+   "hlm. 36: nama Aus dan Khazraj dalam kutipan ucapan Yahudi rusak (\"Arus d l g t<h g.r3j\")."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kisah Bahira dan menggembala disajikan ringkas dengan dialog, takhrij di catatan kaki (termasuk catatan adanya perbedaan rincian antar-riwayat tanpa merinci). \"Beberapa 'Ibrah\" panjang dan bernomor dalam kata (Pertama, Kedua, Ketiga), menurunkan pelajaran sosial-dakwah (etos kerja, kemandirian da'i) dan akidah ('inayah ilahiyah) dari peristiwa kecil."
  },
  {
   "bab": 18,
@@ -808,6 +1188,108 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
  },
  {
   "bab": 19,
+  "kitab": "buthy",
+  "halaman": "40–45",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Perniagaan Rasulullah saw dengan Harta Khadijah ra dan Pernikahannya dengan Khadijah ra",
+    "hlm": "40"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "41"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Menurut riwayat Ibnul Atsir dan Ibnu Hisyam, Khadijah binti Khuwailid adalah pedagang perempuan yang terhormat dan kaya, yang biasa mempercayakan dagangannya kepada orang lain. Mendengar kejujuran dan akhlak mulia beliau, Khadijah menawarkan beliau membawa dagangannya ke Syam, dengan barang yang lebih baik daripada yang diberikan kepada orang lain, ditemani orang kepercayaannya, Maisarah.",
+    "hlm": "40"
+   },
+   {
+    "teks": "Beliau berhasil membawa keuntungan berlipat. Maisarah sangat kagum pada akhlak dan kejujuran beliau dan melaporkannya kepada Khadijah, yang tertarik pada kejujurannya dan terkejut oleh keberkahan perniagaan itu.",
+    "hlm": "40"
+   },
+   {
+    "teks": "Khadijah lalu menyampaikan keinginannya menikah dengan beliau melalui perantaraan Nafisah binti Munyah. Beliau setuju dan menyampaikannya kepada paman-pamannya, yang kemudian meminang Khadijah melalui pamannya, 'Amr bin Asad. Saat menikah beliau berusia 25 tahun dan Khadijah 40 tahun.",
+    "hlm": "40"
+   },
+   {
+    "teks": "Sebelumnya Khadijah telah dua kali menikah: pertama dengan 'Atiq bin 'A'idz at-Tamimi, kedua dengan Abu Halah at-Tamimi yang bernama Hindun bin Zurarah.",
+    "hlm": "40"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Perniagaan untuk Khadijah adalah kelanjutan dari kehidupan mencari nafkah yang dimulai dengan menggembala kambing; hikmahnya sudah diuraikan pada bahasan sebelumnya.",
+    "hlm": "41"
+   },
+   {
+    "teks": "Khadijah tetap mendapat kedudukan tinggi di sisi Rasulullah ﷺ sepanjang hidupnya: menurut riwayat Bukhari dan Muslim dari 'Ali, beliau menyebut Maryam binti 'Imran dan Khadijah binti Khuwailid sebagai sebaik-baik perempuan pada masanya masing-masing.",
+    "hlm": "41"
+   },
+   {
+    "teks": "Bukhari dan Muslim juga meriwayatkan dari 'Aisyah bahwa ia tidak pernah cemburu kepada istri Nabi ﷺ seperti kepada Khadijah walau tak pernah bertemu dengannya, karena beliau bila menyembelih kambing berpesan agar dagingnya dikirim kepada teman-teman Khadijah; ketika 'Aisyah menegur, beliau bersabda bahwa beliau telah dikaruniai cintanya.",
+    "hlm": "41"
+   },
+   {
+    "teks": "Dalam riwayat lain dari Masruq dari 'Aisyah (salah satunya ath-Thabrani), beliau menegaskan bahwa Allah tidak menggantikan untuknya yang lebih baik daripada Khadijah: ia beriman ketika orang lain kafir, membenarkan ketika orang lain mendustakan, membela dengan hartanya, dan darinya Allah mengaruniakan anak.",
+    "hlm": "41–42"
+   },
+   {
+    "teks": "Pernikahan ini menunjukkan beliau sama sekali tidak mementingkan faktor jasmani dan kesenangan; seandainya demikian, beliau akan memilih gadis atau yang tidak lebih tua darinya. Beliau memilih Khadijah karena kemuliaan akhlaknya di tengah kaumnya, sampai ia dijuluki 'Afifah Thahirah (perempuan suci) pada masa jahiliyah.",
+    "hlm": "42"
+   },
+   {
+    "teks": "Pernikahan itu berlangsung sampai Khadijah wafat pada usia 65 tahun, dan selama itu beliau tidak menikah dengan perempuan lain, padahal masa itu adalah masa bergejolaknya keinginan menambah istri; beliau mampu mendapatkannya tanpa menentang adat, tetapi tidak melakukannya.",
+    "hlm": "42"
+   },
+   {
+    "teks": "Fakta ini membungkam para misionaris, orientalis, dan pengikut mereka yang ingin menggambarkan beliau sebagai pemburu kesenangan jasmani: orang seperti itu tidak akan hidup bersih sampai usia 25 tahun di lingkungan jahiliyah, tidak akan menikahi janda yang lebih tua, dan tidak akan setia sampai melewati masa muda. Penulis menyebut permusuhan sebagian mereka sekadar \"lencana\" identitas, bukan hasil kajian.",
+    "hlm": "42–43"
+   },
+   {
+    "teks": "Pernikahan-pernikahan beliau sesudah itu, dengan 'Aisyah dan lainnya, masing-masing punya kisah, sebab, dan hikmah sendiri yang menambah iman kepada keagungan akhlak beliau, dan jelas bukan untuk memenuhi dorongan seksual, karena bila demikian tentu sudah dilakukan pada masa muda.",
+    "hlm": "43"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "40",
+    "rujukan": "15) Diriwayatkan oleh Ibnu Sayyidin-Nas dalam 'Uyun al-Atsar; Ibnu Hajar dalam al-Ishabah, dan lainnya."
+   },
+   {
+    "hlm": "41",
+    "rujukan": "16) Kata ganti di dalam kata [lafal hadits, rusak dalam OCR] seperti ditunjukkan oleh riwayat Muslim kembali kepada langit untuk yang pertama (Maryam) dan kepada bumi untuk yang kedua (Khadijah). Berkata ath-Thaibi: kata ganti yang pertama kembali kepada umat di masa Maryam hidup, yang kedua kembali kepada umat ini. Lihat Fathul Bari, 7/(halaman tak terbaca)."
+   },
+   {
+    "hlm": "41",
+    "rujukan": "17) Muttafaq 'alaih, lafazh ini bagi Muslim."
+   }
+  ],
+  "beda_dengan_data_lama": [
+   {
+    "tentang": "Suami Khadijah sebelumnya (nama dan urutan)",
+    "kitab_baru": "Pertama 'Atiq bin 'A'idz at-Tamimi, kedua Abu Halah at-Tamimi (Hindun bin Zurarah) (hlm. 40)",
+    "data_lama": "Abu Halah bin Zurarah at-Tamimi, lalu 'Atiq bin 'Abid al-Makhzumi (catatan pentahqiq) — 1/187, catatan kaki (23833); urutan terbalik: 'Atiq sebelum Abu Halah (bab istri-istri) — 2/643–644 (23833)"
+   },
+   {
+    "tentang": "Wali/pihak yang dilamar untuk Khadijah",
+    "kitab_baru": "Paman Khadijah, 'Amr bin Asad (hlm. 40)",
+    "data_lama": "Ayahnya, Khuwailid (Ibnu Ishaq) — 1/190 (23833); pamannya, 'Amr bin Asad, karena Khuwailid sudah wafat; atau saudaranya, 'Amr bin Khuwailid (catatan pentahqiq dan 2/643) — 1/190, catatan kaki; 2/643 (23833)"
+   }
+  ],
+  "tak_terbaca": [
+   "hlm. 41: kutipan riwayat Bukhari–Muslim dari 'Aisyah tentang kedudukan Khadijah sebagian rusak.",
+   "hlm. 41: nama perawi pertama sebelum \"dan ath-Thabrani\" dalam riwayat Masruq dari 'Aisyah tidak terbaca.",
+   "hlm. 42: usia Rasulullah ﷺ saat Khadijah wafat dan rentang usia \"antara 20 dan ...\" tidak terbaca.",
+   "hlm. 44–45: seluruh teks halaman rusak total dalam OCR (lanjutan 'ibrah tentang pernikahan beliau); isinya tidak dapat diringkas.",
+   "hlm. 40: ejaan nama suami pertama Khadijah terbaca \"Atiq bin Aidz at-Tamimi\"; huruf ain/hamzah tidak pasti."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kisah singkat bersumber Ibnul Atsir dan Ibnu Hisyam, lalu \"Beberapa 'Ibrah\" yang dibuka dengan hadits-hadits keutamaan Khadijah (Bukhari, Muslim, dan lainnya) dan dilanjutkan analisis apologetik panjang yang membantah tuduhan misionaris dan orientalis tentang pernikahan Nabi ﷺ. Penjelasan lafal hadits ditaruh di catatan kaki dengan rujukan syarah (Fathul Bari)."
+ },
+ {
+  "bab": 19,
   "kitab": "rahiq",
   "halaman": "56–57",
   "judul_dalam_kitab": [
@@ -886,6 +1368,128 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
    "hlm. 57: sifat rupa Khadijah yang disebut kitab tidak dimasukkan."
   ],
   "catatan_pola": "Kisah dagang dan pernikahan dituturkan berurutan sebab-akibat (kejujuran → tawaran dagang → laporan Maisarah → lamaran), dengan angka usia, jeda waktu, dan mahar yang tegas. Rujukan Ibnu Hisyam dan Fathul Bari diletakkan di catatan kaki, dan perbedaan referensi tentang anak-anak beliau hanya diakui secara umum ('pendapat paling kuat') tanpa menyebut versinya. Kitab tidak memuat kisah rahib di Syam atau penaungan malaikat pada perjalanan ini."
+ },
+ {
+  "bab": 20,
+  "kitab": "buthy",
+  "halaman": "45–51",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Keikutsertaan Nabi saw dalam Membangun Ka'bah",
+    "hlm": "45"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "46"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Ka'bah adalah rumah pertama yang dibangun untuk menyembah dan mengesakan Allah, didirikan Ibrahim atas wahyu dan perintah Allah (al-Baqarah: 127). Setelah itu ia beberapa kali mengalami kerusakan, di antaranya banjir yang menenggelamkan Makkah beberapa tahun sebelum bi'tsah, sehingga Quraisy terpaksa membangunnya kembali demi menjaga kehormatannya; pengagungan Ka'bah adalah sisa syariat Ibrahim yang masih terpelihara di kalangan Arab.",
+    "hlm": "45"
+   },
+   {
+    "teks": "Sebelum bi'tsah, Rasulullah ﷺ ikut serta aktif mengusung batu di pundaknya; menurut riwayat yang paling shahih saat itu beliau berusia 35 tahun. Bukhari meriwayatkan dari Jabir bin 'Abdullah bahwa ketika Ka'bah dibangun, Nabi ﷺ dan al-'Abbas mengangkut batu, lalu al-'Abbas berkata kepada beliau tentang kainnya (dalam terjemahan: \"singkirkan kainmu di atas lutut\"), dan beliau pun mengikatkannya.",
+    "hlm": "45"
+   },
+   {
+    "teks": "Beliau berperan besar menyelesaikan kemelut antarkabilah tentang siapa yang berhak meletakkan Hajar Aswad ke tempatnya; semua pihak tunduk pada usul beliau karena mengenalnya sebagai al-Amin dan mencintainya.",
+    "hlm": "45–46"
+   },
+   {
+    "teks": "Ka'bah dibangun empat kali secara pasti. Pertama oleh Ibrahim dibantu Isma'il atas perintah Allah (al-Baqarah: 127; hadits Ibnu 'Abbas riwayat Bukhari: Isma'il mengusung batu dan Ibrahim membangun). Az-Zarkasyi mengutip Sejarah Makkah karya al-Azraqi tentang ukuran bangunan Ibrahim (sebagian angka rusak dalam OCR; terbaca \"tiga puluh depa\" dan lebar dua puluh depa, tanpa atap); as-Suhaili menyebut tingginya sembilan depa, dan penulis menilai riwayat as-Suhaili lebih tepat.",
+    "hlm": "47–48"
+   },
+   {
+    "teks": "Kedua oleh Quraisy sebelum Islam, dengan keikutsertaan Nabi ﷺ; mereka membangunnya setinggi 18 depa dan membiarkan sebagian (enam depa) di luar, di Hijr Isma'il. Tentang ini beliau bersabda kepada 'Aisyah: kalau bukan karena kaumnya baru lepas dari jahiliyah, beliau akan merombak Ka'bah, memasukkan kembali bagian yang dikeluarkan, menurunkannya sampai tanah, membuat pintu timur dan barat, dan mengembalikannya ke fondasi Ibrahim (muttafaq 'alaih).",
+    "hlm": "48"
+   },
+   {
+    "teks": "Ketiga oleh 'Abdullah bin az-Zubair setelah Ka'bah terbakar di masa Yazid bin Mu'awiyah, ketika pasukan Syam di bawah al-Hushain bin Numair as-Sakuni mengepungnya di Makkah dan melempari Ka'bah dengan manjaniq. Ibnu az-Zubair menunggu musim haji, bermusyawarah dengan orang-orang; Ibnu 'Abbas menyarankan cukup memperbaiki yang rusak, tetapi Ibnu az-Zubair, setelah tiga kali istikharah, merobohkannya sampai rata dengan tanah, memasang tiang dan penutup, lalu membangunnya kembali dengan menambah enam depa (dari Hijr), menambah panjangnya, dan membuat dua pintu (masuk dan keluar), berdasar hadits 'Aisyah tadi.",
+    "hlm": "48–49"
+   },
+   {
+    "teks": "Keempat setelah Ibnu az-Zubair terbunuh: menurut riwayat Muslim dari 'Atha', al-Hajjaj menulis kepada 'Abdul Malik bin Marwan, yang menjawab bahwa tambahan panjang boleh dibiarkan, tetapi bagian Hijr harus dikembalikan seperti semula dan pintu yang dibuka ditutup; maka Ka'bah dibongkar dan dibangun lagi.",
+    "hlm": "49"
+   },
+   {
+    "teks": "Diriwayatkan bahwa seorang khalifah kemudian ingin membangun ulang Ka'bah seperti bangunan Ibnu az-Zubair, tetapi dicegah Imam Malik bin Anas agar rumah itu tidak menjadi permainan para raja yang menghilangkan wibawanya. Menurut an-Nawawi khalifah itu Harun ar-Rasyid; menurut 'Uyun al-Atsar dan I'lam as-Sajid, Abu Ja'far al-Manshur; keduanya hidup semasa Imam Malik, jadi keduanya mungkin.",
+    "hlm": "49"
+   },
+   {
+    "teks": "Pembangunan sebelum Ibrahim diperselisihkan dan diragukan. Sebagian atsar menyebut Adam yang pertama membangunnya, di antaranya riwayat al-Baihaqi dalam Dala'il an-Nubuwwah dari hadits 'Abdullah bin 'Amr (Jibril membuatkan garis, Adam menggali, Hawa mengusung tanah, lalu Adam diilhami untuk thawaf); al-Baihaqi menyatakan Ibnu Lahi'ah meriwayatkannya sendirian dan ia lemah. Riwayat serupa juga lemah; ada pula yang menyebut Syits. Jadi menurut riwayat lemah Ka'bah dibangun lima kali, tetapi penulis berpegang pada yang shahih: empat kali, di luar pemugaran-pemugaran kecil.",
+    "hlm": "50"
+   },
+   {
+    "teks": "Dalam peristiwa Hajar Aswad, perselisihan hampir menjadi perang: Bani 'Abdid-Dar mendekatkan mangkuk berisi darah, lalu bersama Bani 'Adi bersumpah mati sambil mencelupkan tangan ke dalamnya, dan Quraisy terdiam empat atau lima malam tanpa penyelesaian, sampai fitnah itu padam di tangan Rasulullah ﷺ.",
+    "hlm": "50"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Pertama, kemuliaan Ka'bah ditetapkan Allah; cukup bukti bahwa pendirinya Ibrahim atas perintah Allah. Namun Ka'bah hanyalah batu yang tak memberi bahaya dan manfaat bagi orang yang thawaf atau i'tikaf di sana; ia lambang tauhid yang menggantikan rumah-rumah berhala, ikatan dan tempat bertemu kaum beriman dari segala negeri, bangsa, dan bahasa (al-Baqarah: 125). Makna inilah yang dirasakan orang yang thawaf dengan memahami 'ubudiyah, dan dari sinilah terasa perlunya haji dan thawaf.",
+    "hlm": "46–47"
+   },
+   {
+    "teks": "Kedua, penjelasan tentang berapa kali Ka'bah dirusak dan dibangun (lihat ringkasan): empat kali pasti, sisanya diserahkan kepada Allah.",
+    "hlm": "47–50"
+   },
+   {
+    "teks": "Ketiga, kebijaksanaan Nabi ﷺ dalam menyelesaikan masalah dan mencegah pertumpahan darah di tengah kaum yang mudah bermusuhan. Keistimewaan ini harus dikembalikan pertama-tama kepada persiapan Allah untuk tugas risalah, baru kemudian kepada kecerdasan fitrahnya, karena asas pertama kepribadian beliau adalah kerasulannya.",
+    "hlm": "50–51"
+   },
+   {
+    "teks": "Keempat, tingginya kedudukan beliau di semua lapisan Quraisy: dikenal al-Amin, dicintai, tak diragukan kejujuran, akhlak, dan ketulusannya. Ini menyingkap betapa dengki dan angkuhnya mereka ketika kemudian mendustakan dan memusuhi dakwahnya.",
+    "hlm": "51"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "48",
+    "rujukan": "18) Shahih Bukhari, Kitab Ahadits al-Anbiya', bab firman Allah \"wattakhadzallahu Ibrahima khalila\""
+   },
+   {
+    "hlm": "48",
+    "rujukan": "19) Lihat I'lam as-Sajid oleh az-Zarkasyi, hal. (terbaca \"l '16\"); ar-Raudh al-Unuf (jilid/halaman tak terbaca)"
+   },
+   {
+    "hlm": "48",
+    "rujukan": "21) Bukhari meriwayatkannya di dalam Kitab al-Hajj bab Fadhl Makkah. Lihat juga I'lam as-Sajid oleh az-Zarkasyi, hal. 46"
+   },
+   {
+    "hlm": "48",
+    "rujukan": "22) Muttafaq 'alaih, lafazh ini bagi Bukhari"
+   },
+   {
+    "hlm": "49",
+    "rujukan": "23) Lihat 'Uyun al-Atsar, Ibnu Sayyidin-Nas, 1/53; I'lam as-Sajid, az-Zarkasyi, hal. 46. Hadits ini diriwayatkan oleh Muslim pada bab pembongkaran dan pembangunan Ka'bah. Di dalam riwayat ath-Thabari disebutkan bahwa Ka'bah terbakar karena percikan api yang dinyalakan di sekitarnya. Lihat Tarikh ath-Thabari, 5/498"
+   },
+   {
+    "hlm": "49",
+    "rujukan": "24) Muslim, 4/99"
+   },
+   {
+    "hlm": "49",
+    "rujukan": "25) Imam an-Nawawi di dalam Syarah-nya atas Muslim menyebutkan bahwa orang yang bermaksud membongkar Ka'bah adalah ar-Rasyid. Tetapi di dalam 'Uyun al-Atsar dan I'lam as-Sajid disebutkan Abu Ja'far al-Manshur. Seperti diketahui, Imam Malik hidup di masa Harun ar-Rasyid dan al-Manshur. Jadi, kemungkinannya ada."
+   }
+  ],
+  "beda_dengan_data_lama": [
+   {
+    "tentang": "Berapa kali Ka'bah dibangun dan siapa saja",
+    "kitab_baru": "Empat kali yang pasti: Ibrahim, Quraisy, Ibnu az-Zubair, lalu pembangunan ulang atas perintah 'Abdul Malik bin Marwan (lewat al-Hajjaj); pembangunan oleh Adam atau Syits hanya berdasar riwayat lemah, sehingga bila dihitung menjadi lima (hlm. 47–50)",
+    "data_lama": "Catatan pentahqiq: Ka'bah dibangun lima kali: oleh Syits bin Adam, Ibrahim, Quraisy (lima tahun sebelum Islam), Ibnu az-Zubair setelah terbakar, dan seterusnya — 1/192, 1/197, catatan kaki (23833)"
+   }
+  ],
+  "tak_terbaca": [
+   "hlm. 48: tinggi bangunan Ibrahim menurut al-Azraqi terbaca \"t\\\"jutt depa\" (mungkin \"tujuh\"), dan ukuran \"tiga puluh depa\" didahului kata \"dalamnya ke bumi\" — maknanya tidak pasti; mohon dicek.",
+   "hlm. 48: bagian Quraisy yang dibiarkan di Hijr terbaca \"enam ... depa\"; kata \"dalamnya enam\" juga muncul sehingga maknanya tidak pasti.",
+   "hlm. 48: waktu pengepungan Ibnu az-Zubair dalam terjemahan tertulis \"akhir tahun tiga puluh enam\" — tampak janggal untuk masa Yazid; tidak dipakai, perlu dicek ke cetakan/naskah Arab.",
+   "hlm. 48: panjang tambahan Ibnu az-Zubair terbaca \"sepuluh depa\" tetapi kalimatnya rancu; ditulis umum \"menambah panjangnya\".",
+   "hlm. 48: catatan kaki 20 (rujukan as-Suhaili) tidak ada di teks.",
+   "hlm. 46: kalimat al-'Abbas tentang kain dalam terjemahan berbunyi \"Singkirkan kainmu di atas lutut\"; maksud lengkapnya tidak jelas dari terjemahan."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kisah sangat singkat (satu setengah halaman) dengan satu hadits Bukhari, lalu \"Beberapa 'Ibrah\" dengan empat butir bernomor (Pertama–Keempat). Butir kedua berubah menjadi kajian sejarah pembangunan Ka'bah lengkap dengan ukuran, nama, dan penilaian riwayat (shahih vs lemah); penulis mentarjih (as-Suhaili lebih tepat daripada al-Azraqi) dan menyebut dua versi bila sumber berbeda (ar-Rasyid vs al-Manshur) di catatan kaki."
  },
  {
   "bab": 20,
@@ -972,6 +1576,74 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Kitab menyusun renovasi Ka'bah sebagai narasi sebab (kondisi bangunan, banjir) → syarat (harta halal) → pelaksanaan → konflik → penyelesaian, lalu menutup dengan data teknis ukuran Ka'bah dalam hasta dan meter. Nama arsitek dijelaskan penerjemah di catatan kaki, dan semua rujukan (Ibnu Hisyam, al-Bukhari, al-Ghazali, al-Khadhri) dihimpun dalam satu catatan kaki. Perbedaan riwayat tidak ditampilkan."
+ },
+ {
+  "bab": 21,
+  "kitab": "buthy",
+  "halaman": "52–54",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Ikhtila' (Menyendiri) di Gua Hira'",
+    "hlm": "52"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "52"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Mendekati usia empat puluh tahun, tumbuh dalam diri Nabi ﷺ kecenderungan untuk 'uzlah; Allah membuatnya senang menyendiri di Gua Hira' (Hira' adalah nama gunung di barat laut kota Makkah).",
+    "hlm": "52"
+   },
+   {
+    "teks": "Beliau menyendiri dan beribadah di gua itu beberapa malam, kadang sepuluh malam, kadang lebih, sampai sebulan, lalu pulang sebentar untuk mengambil bekal baru dan kembali lagi. Hal itu terus berlangsung sampai wahyu turun kepadanya saat sedang ber-'uzlah.",
+    "hlm": "52"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "'Uzlah menjelang bi'tsah menunjukkan bahwa keislaman seorang Muslim, betapapun baik akhlak dan ibadahnya, belum sempurna tanpa waktu-waktu 'uzlah dan khalwah untuk muhasabah diri, merasakan pengawasan Allah, dan merenungkan tanda-tanda keagungan-Nya di alam; ini lebih wajib lagi bagi para da'i.",
+    "hlm": "52"
+   },
+   {
+    "teks": "Hikmahnya: jiwa punya penyakit seperti sombong, ujub, dengki, riya', dan cinta dunia, yang bisa bersarang di hati walau lahirnya tampak saleh dan sibuk berdakwah. Penyakit ini hanya terobati dengan menyendiri secara rutin untuk merenungkan hakikat diri, kebutuhan kepada Allah, lemahnya manusia, sia-sianya pujian dan celaan, hari akhir, rahmat dan siksa Allah.",
+    "hlm": "52–53"
+   },
+   {
+    "teks": "Hal lain yang penting adalah menumbuhkan mahabbatullah (cinta kepada Allah), sumber pengorbanan dan jihad serta asas setiap dakwah yang benar. Cinta itu tidak tumbuh dari keyakinan rasional semata; bila demikian, para orientalis tentu sudah jadi pelopor orang beriman. Penulis bertanya retoris: adakah ilmuwan yang mengorbankan nyawa demi rumus matematika?",
+    "hlm": "53"
+   },
+   {
+    "teks": "Sarana menumbuhkannya, setelah iman, adalah memperbanyak tafakur tentang ciptaan dan nikmat Allah serta zikir dengan lisan dan hati, yang hanya terwujud dengan 'uzlah dan khalwah dari kesibukan dunia pada waktu-waktu tertentu secara terprogram. Cinta itu membuat semua yang besar terasa kecil, meremehkan tawaran dunia, dan menguatkan menghadapi gangguan dan siksaan.",
+    "hlm": "53"
+   },
+   {
+    "teks": "Dorongan ruhani seperti takut, cinta, dan harap mampu menggerakkan apa yang tak mampu digerakkan pemahaman rasional. Penulis mengutip asy-Syathibi yang membedakan orang yang beramal karena tuntutan Islam dan iman semata dengan orang yang beramal didorong takut, harap, atau cinta, yang membuat berat terasa ringan. Jumhur ulama menyebut sarana ini tasawuf, dan sebagian, seperti Ibnu Taimiyah, menyebutnya ilmu suluk.",
+    "hlm": "54"
+   },
+   {
+    "teks": "Namun khalwah tidak boleh dipahami sebagai meninggalkan pergaulan sama sekali dan tinggal di gua; itu menyelisihi petunjuk Nabi ﷺ dan para sahabat. Khalwah adalah obat yang dipakai seperlunya; berlebihan justru menjadi penyakit. Kisah orang saleh yang terus-menerus menyendiri hanyalah kasus khusus dan tidak bisa dijadikan hujjah.",
+    "hlm": "54"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "54",
+    "rujukan": "26) Al-Muwafaqat, asy-Syathibi, 2/141. Lihat kitab Dhawabith al-Mashlahah fi asy-Syari'ah al-Islamiyah, oleh penulis, hal. 111–112"
+   },
+   {
+    "hlm": "54",
+    "rujukan": "27) Lihat jilid ke-10 dari Fatawa Ibnu Taimiyah; Anda akan dapati nilai tasawuf yang sebenarnya menurut Imam Ibnu Taimiyah."
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 54: angka al-Muwafaqat terbaca \"2ll4l\" (dibaca 2/141) dan jilid Fatawa terbaca \"keX\" (dibaca ke-10); keduanya perlu dicek.",
+   "hlm. 52: kata pembuka bab terbaca \"il\\El\\DeKAIl\" (dibaca \"Mendekati\")."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Kisah hanya satu paragraf tanpa sanad (detail lama ber-khalwah tanpa rujukan), lalu \"Beberapa 'Ibrah\" yang jauh lebih panjang berisi pembinaan ruhani bagi Muslim dan da'i: tazkiyah, mahabbatullah, dan batas-batas khalwah. Penulis mengutip ulama ushul (asy-Syathibi) dan Ibnu Taimiyah di catatan kaki, serta merujuk karyanya sendiri."
  },
  {
   "bab": 21,

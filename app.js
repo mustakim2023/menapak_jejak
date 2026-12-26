@@ -1,4 +1,4 @@
-/* Quthuf min Kutubis Sirah an-Nabawiyyah (dahulu Ngaji Sirah Nabawiyyah) v5.2: menu bab, simulasi Badar, dan ringkasan kitab rujukan tambahan.
+/* Quthuf min Kutubis Sirah an-Nabawiyyah (dahulu Ngaji Sirah Nabawiyyah) v5.3: menu bab, simulasi Badar, dan ringkasan kitab rujukan tambahan.
    Semua isi diambil dari berkas data/*.js (salinan apa adanya dari Kompilasi_Sirah_Lengkap.zip). */
 {
 const $ = i => document.getElementById(i);
@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=5.2';
+  s.src = 'data/' + nama + '.js?v=5.3';
   s.onload = () => { S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); };
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);

@@ -1,6 +1,51 @@
 window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-7"]=[
  {
   "bab": 81,
+  "kitab": "buthy",
+  "halaman": "465–468",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Penutup: Sebagian Sifat Nabi ﷺ dan Keutamaan Ziarah ke Masjid dan Kuburannya",
+    "hlm": "sekitar 464"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Rasulullah ﷺ adalah orang paling dermawan, terlebih pada bulan Ramadhan, paling baik akhlaknya, paling baik pergaulannya, dan paling takut kepada Allah.",
+    "hlm": "sekitar 465–466"
+   },
+   {
+    "teks": "Beliau tidak pernah marah atau mendendam untuk dirinya sendiri; beliau hanya marah bila larangan Allah dilanggar, dan kemarahan itu tidak reda sampai kebenaran menang.",
+    "hlm": "sekitar 466"
+   },
+   {
+    "teks": "Akhlak beliau adalah al-Qur'an. Beliau orang paling tawadhu', memenuhi keperluan keluarganya, merendahkan diri kepada orang-orang lemah, dan orang yang paling pemalu.",
+    "hlm": "sekitar 466"
+   },
+   {
+    "teks": "Beliau bergurau tetapi tidak berkata kecuali yang benar, selalu lembut kepada para sahabat, memuliakan orang yang dimuliakan kaumnya, dan mengangkatnya menjadi pemimpin mereka.",
+    "hlm": "sekitar 467"
+   },
+   {
+    "teks": "Anas meriwayatkan bahwa selama bertahun-tahun melayani beliau, beliau tidak pernah sekali pun berkata \"ah\" kepadanya, tidak pernah menegur mengapa ia melakukan sesuatu, dan tidak pernah menegur mengapa ia tidak melakukan sesuatu.",
+    "hlm": "sekitar 467–468"
+   }
+  ],
+  "pelajaran": [],
+  "rujukan_kitab": [],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 468: lama Anas melayani Nabi ﷺ terbaca \"sepuhth tqltun\" (kemungkinan \"sepuluh tahun\"); angka tidak dimasukkan ke ringkasan.",
+   "hlm. sekitar 467: teks Arab hadits Anas rusak (diabaikan)."
+  ],
+  "dikecualikan": [
+   "hlm. sekitar 465–466: sifat fisik Nabi ﷺ (bentuk tubuh, kelembutan telapak tangan, harum badan) dilewati.",
+   "hlm. sekitar 467–468: bagian awal hadits Anas tentang telapak tangan Nabi ﷺ yang lebih lembut daripada sutra dilewati."
+  ],
+  "catatan_pola": "Sifat-sifat Nabi ﷺ dideretkan sebagai kalimat-kalimat pendek tanpa sanad dan tanpa catatan kaki, lalu ditutup dengan satu hadits Anas yang dikutip dengan teks Arab dan terjemahannya. Tidak ada bagian 'ibrah untuk sifat-sifat ini."
+ },
+ {
+  "bab": 81,
   "kitab": "rahiq",
   "halaman": "590–595",
   "judul_dalam_kitab": [
@@ -131,6 +176,47 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-7"]=[
   "catatan_pola": "Bagian akhlak disusun tematis per sifat (fasih bicara, santun dan pemaaf, dermawan, berani, pemalu, adil dan amanah, tawadhu'), tiap sifat dibuka dengan pernyataan penulis lalu dikuatkan kutipan pendek dari sahabat ('Aisyah, Ibnu 'Abbas, Jabir, 'Ali, Anas, Abu Sa'id) dan satu kisah. Kemudian penulis 'memberi kesempatan' kepada penuturan panjang Hindun bin Abi Halah dan Kharijah binti Zaid, dan menutup dengan ayat al-Qalam: 4 serta shalawat. Sumber di catatan kaki didominasi al-Bukhari, Misykatul Mashabih, dan Asy-Syifa' al-Qadhi 'Iyadh; tidak ada perbandingan riwayat."
  },
  {
+  "bab": 82,
+  "kitab": "buthy",
+  "halaman": "466–467",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Penutup: Sebagian Sifat Nabi ﷺ dan Keutamaan Ziarah ke Masjid dan Kuburannya",
+    "hlm": "sekitar 464"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Beliau ﷺ tidak pernah mencela makanan: bila suka dimakan, bila tidak suka ditinggalkan. Beliau tidak makan sambil bersandar dan tidak makan di atas meja makan. Beliau menyukai manisan, madu, dan labu.",
+    "hlm": "sekitar 466"
+   },
+   {
+    "teks": "Kadang sebulan atau dua bulan tidak ada asap dapur mengepul di salah satu rumah beliau. Beliau menerima hadiah tetapi tidak menerima sedekah.",
+    "hlm": "sekitar 466–467"
+   },
+   {
+    "teks": "Beliau biasa menambal sandal, menjahit pakaian, menjenguk orang sakit, dan memenuhi undangan orang kaya maupun miskin. Alas tidurnya dari kulit berisi sabut pelepah kurma.",
+    "hlm": "sekitar 467"
+   },
+   {
+    "teks": "Beliau tidak banyak mengambil kesenangan dunia; Allah memberinya kunci-kunci kekayaan dunia, tetapi beliau tidak mengambilnya dan memilih akhirat. Beliau banyak berdzikir dan bertafakur, dan tidak tertawa terbahak-bahak melainkan tersenyum.",
+    "hlm": "sekitar 467"
+   }
+  ],
+  "pelajaran": [],
+  "rujukan_kitab": [],
+  "beda_dengan_data_lama": [
+   {
+    "tentang": "Lama dapur beliau tidak menyala",
+    "kitab_baru": "Kadang sebulan atau dua bulan tidak ada asap dapur di salah satu rumah beliau (hlm. sekitar 466–467)",
+    "data_lama": "\"Tiga hilal berlalu tanpa api dinyalakan; makanannya kurma dan air, serta susu kiriman tetangga Anshar. — Thabaqat, 1/345 (146).\""
+   }
+  ],
+  "tak_terbaca": [],
+  "dikecualikan": [],
+  "catatan_pola": "Keseharian beliau dituturkan dalam deretan kalimat pendek tanpa sanad dan catatan kaki, menyatu dengan daftar akhlak di bab penutup. Penulis tidak membedakan riwayat dan tidak menarik pelajaran khusus."
+ },
+ {
   "bab": 85,
   "kitab": "rahiq",
   "halaman": "540–542",
@@ -212,5 +298,138 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-7"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Bagian ini bukan kisah, melainkan analisis penulis sebagai penutup rangkaian peperangan: dimulai dari penilaian kepemimpinan militer, lalu manfaat non-militer, perbandingan perang jahiliah dan jihad, dan diakhiri dengan daftar adab perang yang dikuatkan hadits (Buraidah, riwayat Muslim). Tidak ada angka atau perbedaan riwayat; sumber hanya satu catatan kaki Shahih Muslim."
+ },
+ {
+  "bab": 88,
+  "kitab": "buthy",
+  "halaman": "sekitar 124–130",
+  "judul_dalam_kitab": [
+   {
+    "judul": "(Bagian dari Beberapa 'Ibrah Mu'jizat Isra' Mi'raj) Pertama: Penjelasan tentang Rasul dan Mu'jizat",
+    "hlm": "sekitar 124"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Contoh mukjizat yang disebut kitab: memancarnya air dari jari-jari Rasulullah ﷺ, diriwayatkan Bukhari (bab Wudhu'), Muslim (bab al-Fadha'il), Malik (al-Muwaththa'), dan imam hadits lain lewat banyak jalur. Az-Zarqani menukil al-Qurthubi: peristiwa ini berulang di beberapa tempat dan diriwayatkan dari jalur yang banyak sehingga mencapai tingkat pasti, bahkan mutawatir maknawi.",
+    "hlm": "sekitar 126"
+   },
+   {
+    "teks": "Contoh lain: terbelahnya bulan ketika kaum musyrik memintanya (lihat Bab 32). Isra' dan Mi'raj juga mukjizat; sebagian besar kaum Muslimin sepakat itu termasuk mukjizat beliau yang terbesar.",
+    "hlm": "sekitar 126–127"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Sifat paling menonjol dalam hidup beliau adalah kenabian, yang termasuk nilai gaib di luar ukuran empiris. Menolak mukjizat dari hidup beliau berarti menghancurkan makna kenabian dan pada akhirnya menolak agama, walau sebagian orientalis tidak menyatakan kesimpulan itu dan cukup dengan 'muqaddimah' berupa pujian atas kejeniusan dan keberanian beliau.",
+    "hlm": "sekitar 125"
+   },
+   {
+    "teks": "Sebagian lain menyatakannya terang-terangan karena kebencian, seperti Dr. Syibli Syamil yang menyebut keimanan para pemeluk agama sebagai iman kepada mukjizat yang mustahil. Karena dasar agama sudah mereka tolak, tidak ada gunanya membahas sikap mereka terhadap mukjizat.",
+    "hlm": "sekitar 125–126"
+   },
+   {
+    "teks": "Mukjizat beliau sampai kepada kita dengan sanad shahih dan mutawatir yang mencapai tingkat pasti, sehingga tidak dapat ditolak begitu saja. Para penolaknya menghindari hadits-hadits ini agar 'teori' mereka selamat; kitab menyebut contoh penulis buku Hayatu Muhammad.",
+    "hlm": "sekitar 126–127"
+   },
+   {
+    "teks": "Ketiga: mukjizat sebenarnya makna nisbi. Dalam istilah umum mukjizat adalah perkara luar biasa, padahal 'kebiasaan' berubah menurut zaman, budaya, dan ilmu. Yang benar, yang biasa dan yang luar biasa pada dasarnya sama-sama mukjizat: galaksi, planet, gaya tarik, peredaran darah, ruh, dan manusia sendiri; kitab menukil Chateaubriand yang menyebut manusia 'makhluk metafisik'.",
+    "hlm": "sekitar 127"
+   },
+   {
+    "teks": "Manusia lupa sisi mukjizat alam karena terbiasa, lalu menjadikan hal yang mengejutkan sebagai ukuran iman. Pencipta seluruh alam tidak kesulitan menambah mukjizat atau mengubah sebagian sistemnya; kitab menukil seorang orientalis (terbaca 'William Johns') dengan makna serupa, dan analogi: orang yang menolak mukjizat akan lebih keras menolak gambaran adanya alam seandainya alam belum ada.",
+    "hlm": "sekitar 127–128"
+   },
+   {
+    "teks": "Mukjizat Isra' tidak jauh berbeda dari mukjizat alam semesta dan kehidupan: bila setiap fenomena alam dapat diterima akal, mukjizat ini pun semestinya dapat diterima.",
+    "hlm": "130"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "sekitar 126",
+    "rujukan": "Dr. Syibli Syamil mengatakannya di dalam pengantarnya untuk terjemahan bahasa Arab kitab (nama penulis tak terbaca) ketika menjelaskan teori evolusi Darwin (catatan 55)"
+   },
+   {
+    "hlm": "sekitar 126",
+    "rujukan": "Az-Zarqani 'alal Muwaththa', ?/6? (catatan 56; angka tak terbaca)"
+   },
+   {
+    "hlm": "sekitar 127",
+    "rujukan": "Di antaranya penulis Hayatu Muhammad, yang sengaja menghindari hadits-hadits mukjizat agar 'teori'-nya selamat (catatan 58)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. sekitar 126: nama penulis buku yang diterjemahkan Syibli Syamil terbaca 'Boefuira'.",
+   "hlm. sekitar 126: angka rujukan az-Zarqani terbaca 'U6S'.",
+   "hlm. sekitar 128: nama orientalis terbaca 'Wlliam Johns', tidak dipastikan."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Bagian ini adalah 'ibrah pertama dari bab Isra' Mi'raj di kitab ('Penjelasan tentang Rasul dan Mu'jizat') yang berbentuk risalah teologis: kritik terhadap penghapusan mukjizat dari sirah, bukti mukjizat mutawatir, dan konsep mukjizat sebagai makna nisbi. Dipindahkan ke Bab 88 karena temanya dalail an-nubuwwah, bukan kisah Isra'."
+ },
+ {
+  "bab": 90,
+  "kitab": "buthy",
+  "halaman": "14–18",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Muhammad saw Penutup Para Nabi, dan Hubungan Da'wahnya dengan Da'wah-da'wah Samawiyah Terdahulu",
+    "hlm": "14"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Muhammad ﷺ adalah penutup para nabi; tidak ada nabi sesudahnya. Ini disepakati kaum Muslimin dan termasuk perkara pasti dalam Islam. Dalilnya hadits perumpamaan bangunan yang indah kecuali satu tempat batu bata di sudutnya, dan beliau ﷺ adalah batu bata itu (HR. Bukhari dan Muslim).",
+    "hlm": "14"
+   },
+   {
+    "teks": "Hubungan dakwah beliau dengan dakwah para nabi sebelumnya berdiri di atas dua prinsip: penegasan (ta'kid) dan penyempurnaan (tatmim), sebagaimana tersirat dalam hadits tersebut.",
+    "hlm": "14"
+   },
+   {
+    "teks": "Dakwah para nabi berasas dua: akidah, serta syariat dan akhlak. Akidah mereka sama dari Adam hingga Muhammad ﷺ: iman kepada keesaan Allah, menyucikan-Nya, dan iman kepada perkara gaib seperti hari akhir, hisab, surga, dan neraka. Setiap nabi membenarkan nabi sebelumnya dan memberi kabar gembira tentang nabi sesudahnya (asy-Syura: 13).",
+    "hlm": "14–15"
+   },
+   {
+    "teks": "Akidah tidak mungkin berbeda antara para nabi karena ia termasuk kabar (ikhbar), dan kabar dari orang-orang yang sama-sama jujur tentang satu hal tidak mungkin bertentangan.",
+    "hlm": "15"
+   },
+   {
+    "teks": "Dalam syariat terjadi perbedaan, karena syariat termasuk perintah (insya') yang mengikuti kemaslahatan dan keadaan tiap umat. Syariat nabi sebelum Muhammad ﷺ khusus untuk umat tertentu. Contohnya Musa diutus kepada Bani Israil dengan syariat yang ketat berasas 'azimah, lalu 'Isa datang dengan syariat yang lebih ringan dan menghalalkan sebagian yang diharamkan (Ali 'Imran).",
+    "hlm": "15–16"
+   },
+   {
+    "teks": "Karena itu, dalam akidah tugas tiap nabi hanya menegaskan kembali akidah yang sama; dalam syariat, syariat rasul yang baru menghapus syariat sebelumnya kecuali yang ditegaskan atau didiamkan oleh syariat baru, sesuai pendapat bahwa syariat umat sebelum kita juga syariat kita selama tidak ada nash yang menghapusnya.",
+    "hlm": "16"
+   },
+   {
+    "teks": "Maka menurut penulis tidak tepat istilah \"agama-agama samawi\"; yang ada adalah syariat-syariat samawi. Agama yang benar hanya satu, yaitu Islam, yang diserukan semua nabi dari Adam sampai Muhammad ﷺ.",
+    "hlm": "16–17"
+   },
+   {
+    "teks": "Penulis membuktikan dengan ayat bahwa Ibrahim, Isma'il, dan Ya'qub membawa Islam (al-Baqarah: 130–132), begitu pula Musa (ucapan para penyihir Fir'aun, al-A'raf), dan 'Isa beserta Hawariyyin (Ali 'Imran: 52); agama di sisi Allah adalah Islam (Ali 'Imran: 19).",
+    "hlm": "17–18"
+   },
+   {
+    "teks": "Mengapa pengikut Musa dan 'Isa kemudian berakidah lain? Jawabannya dalam asy-Syura: 14: Ahli Kitab berpecah karena kedengkian setelah ilmu datang kepada mereka, lalu berdusta atas nama para nabi.",
+    "hlm": "18"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Para nabi tidak pernah berbeda dalam risalah akidah; perpecahan agama lahir dari Ahli Kitab sendiri karena kedengkian, bukan dari ajaran nabi mereka.",
+    "hlm": "18"
+   }
+  ],
+  "rujukan_kitab": [],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 15–16: nomor ayat Ali 'Imran tentang 'Isa menghalalkan sebagian yang diharamkan terbaca \"56\", tampak salah OCR; tidak ditulis.",
+   "hlm. 18: nomor ayat al-A'raf tentang para penyihir Fir'aun tidak terbaca.",
+   "hlm. 14–15: beberapa baris uraian akidah para nabi rusak dan terulang karena OCR."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Bagian ini adalah muqaddimah tematik, bukan peristiwa; dipetakan ke Bab 90 karena memuat butir \"penutup para nabi\". Penulis berangkat dari satu hadits, lalu membangun argumen logis (kabar vs perintah) dan menguatkannya dengan rangkaian ayat. Tidak ada subjudul \"Beberapa 'Ibrah\" dan tidak ada catatan kaki rujukan."
  }
 ];
