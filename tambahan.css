@@ -5,3 +5,4 @@
 .tmb-d{margin:10px 0;border:1px solid var(--garis);border-radius:6px;padding:6px 12px;background:var(--kartu)}
 .tmb-d summary{cursor:pointer;font-weight:600;min-height:32px;line-height:32px}
 .toc li.tmb button{font-style:italic}
+.j-tambahan h2 .tg{white-space:nowrap;display:inline-block}
