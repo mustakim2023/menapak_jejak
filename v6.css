@@ -109,6 +109,6 @@ article.kartu{border-radius:12px}
 .jilid-grid.v6 .jilid{align-content:start;gap:6px}
 /* Tombol Jelajah melayang di halaman awal, Pembukaan, dan Daftar Pustaka (susunan halaman itu tidak diubah) */
 #jelajah-apung{display:none}
-body[data-halaman=khusus] #jelajah-apung{display:inline-flex;position:fixed;z-index:20;right:max(10px,env(safe-area-inset-right));top:max(10px,env(safe-area-inset-top));align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:#062e23e6;color:#fdeebc;border:1.5px solid #f2cc66;font:700 15px/1 'Source Sans 3',system-ui,sans-serif;text-decoration:none;box-shadow:0 3px 10px #0005}
+body[data-halaman=khusus] #jelajah-apung{display:inline-flex;position:fixed;z-index:20;left:max(10px,env(safe-area-inset-left));top:max(10px,env(safe-area-inset-top));align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:#062e23e6;color:#fdeebc;border:1.5px solid #f2cc66;font:700 15px/1 'Source Sans 3',system-ui,sans-serif;text-decoration:none;box-shadow:0 3px 10px #0005}
 #jelajah-apung svg{width:17px;height:17px}
-@media(max-width:620px){body[data-halaman=khusus] #jelajah-apung{top:auto;bottom:max(12px,env(safe-area-inset-bottom));padding:9px 14px}}
+@media(max-width:620px){body[data-halaman=khusus] #jelajah-apung{left:8px;top:8px;width:44px;height:44px;padding:0;justify-content:center}#jelajah-apung span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
