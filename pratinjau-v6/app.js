@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=6.0';
+  s.src = 'data/' + nama + '.js?v=6.01';
   s.onload = () => { S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); };
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
@@ -256,7 +256,8 @@ async function halamanBab(n, lapis) {
   if (!masih()) return;
   const bab = (S[berkas] || []).find(b => b.bab === n);
   if (!bab) return tidakAda('Data Bab ' + n + ' tidak ditemukan di ' + j.berkas + '.');
-  const T0 = tambah || [];
+  const URUT_K = { rahiq: 0, buthy: 1, ghadban: 2 };
+  const T0 = [...(tambah || [])].sort((a, b) => (URUT_K[a.kitab] ?? 9) - (URUT_K[b.kitab] ?? 9));
   const urut = urutBab(), i = urut.indexOf(n), seb = urut[i - 1], ber = urut[i + 1];
   const L = bagiLapis(bab.bagian);
   const panel = {
@@ -305,8 +306,8 @@ function pilihLapis(lapis, gulir) {
   if (aktif) aktif.scrollIntoView({ block: 'nearest', inline: 'center' });
   // Daftar isi mengikuti lapisan yang tampil
   const secs = [...root.querySelectorAll('.panel:not([hidden]) section.bag')].filter(s => s.querySelector(':scope > h2, :scope > h3'));
-  root.querySelector('.toc ol').innerHTML = secs.map(s => { const h = s.querySelector(':scope > h2, :scope > h3'); return `<li class="${h.tagName === 'H3' ? 'l3' : 'l2'}"><button data-ke="${s.id}">${E(h.textContent.replace(/\s+/g, ' ').trim())}</button></li>`; }).join('') || '<li class="lbl">Lapisan ini tidak berbagian.</li>';
-  root.querySelector('.toc').hidden = secs.length < 2;
+  root.querySelector('.toc ol').innerHTML = secs.map(s => { const h = s.querySelector(':scope > h2, :scope > h3'), c = h.cloneNode(true); c.querySelectorAll('.tg').forEach(x => x.remove()); c.querySelectorAll('.kd').forEach(x => x.append(' ')); return `<li class="${h.tagName === 'H3' ? 'l3' : 'l2'}"><button data-ke="${s.id}">${E(c.textContent.replace(/\s+/g, ' ').trim())}</button></li>`; }).join('') || '<li class="lbl">Lapisan ini tidak berbagian.</li>';
+  root.querySelector('.toc').hidden = secs.length < 2 || lapis === 'sekilas';
   try { localStorage.setItem('quthuf-terakhir', JSON.stringify({ bab: n, lapis, nama: babIndex[n].nama, waktu: Date.now() })); } catch (e) {}
   if (gulir) { const bar = root.querySelector('.lapis-bar'); if (bar.getBoundingClientRect().top < 0) bar.scrollIntoView({ block: 'start' }); }
 }
