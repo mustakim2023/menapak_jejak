@@ -34,15 +34,26 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "Nasab beliau menjadi dalil bahwa Allah mengutamakan bangsa Arab atas manusia lain dan Quraisy atas kabilah lain, sebagaimana hadits Muslim tadi dan hadits at-Tirmidzi: beliau berdiri di mimbar, bertanya \"Siapakah aku?\", lalu menjelaskan bahwa Allah menempatkan beliau pada golongan, kabilah, dan rumah tangga yang terbaik.",
-    "hlm": "30–31"
+    "hlm": "30–31",
+    "tema": [
+     "keluarga",
+     "akidah"
+    ]
    },
    {
     "teks": "Salah satu konsekuensi mencintai Rasulullah ﷺ ialah mencintai kaum dan kabilah tempat beliau lahir, dari sisi hakikatnya, bukan dari sisi individu; kehormatan Arab dan Quraisy datang dari bernasabnya beliau kepada mereka.",
-    "hlm": "31"
+    "hlm": "31",
+    "tema": [
+     "keluarga",
+     "akidah"
+    ]
    },
    {
     "teks": "Hal itu tidak bertentangan dengan adanya orang Arab atau Quraisy yang menyimpang dari jalan Allah, karena penyimpangan itu dengan sendirinya memutus kaitan nisbat mereka dengan Rasulullah ﷺ.",
-    "hlm": "31"
+    "hlm": "31",
+    "tema": [
+     "keluarga"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -159,7 +170,11 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "Keyatiman sejak dalam kandungan termasuk bagian dari hikmah yang diuraikan penulis pada 'ibrah kedua (lihat Bab 17): agar tidak ada yang menuduh dakwah beliau diwarisi dari bimbingan ayah atau kakeknya.",
-    "hlm": "31"
+    "hlm": "31",
+    "tema": [
+     "akidah",
+     "keluarga"
+    ]
    }
   ],
   "rujukan_kitab": [],
@@ -340,7 +355,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "Keberkahan yang dialami rumah tangga Halimah karena menyusui beliau dibahas penulis pada 'ibrah ketiga (lihat Bab 16).",
-    "hlm": "sekitar 32"
+    "hlm": "sekitar 32",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [],
@@ -480,11 +498,19 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "Penulis menyimpulkan bahwa poligami Nabi ﷺ bukan karena syahwat, melainkan untuk tujuan dakwah: mempererat ikatan dengan para sahabat utama, meredam permusuhan kabilah melalui hubungan besan, mendidik kaum perempuan, dan menghapus hukum anak angkat.",
-    "hlm": "581–584"
+    "hlm": "581–584",
+    "tema": [
+     "keluarga",
+     "dakwah"
+    ]
    },
    {
     "teks": "Tradisi yang mengakar tidak cukup dihapus dengan ucapan; harus disertai perbuatan nyata dari pembawa perubahan, sebagaimana terlihat dalam pernikahan dengan Zainab dan peristiwa penyembelihan kurban di Hudaibiyah.",
-    "hlm": "583–584"
+    "hlm": "583–584",
+    "tema": [
+     "dakwah",
+     "keluarga"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -674,23 +700,40 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "Menghijaunya ladang Halimah, bahkan unta yang air susunya sudah kering kembali menetes, menunjukkan tingginya derajat beliau di sisi Allah sejak kecil; salah satu bentuk pemuliaan itu adalah pemuliaan Allah kepada rumah Halimah karena beliau tinggal dan menyusu di sana.",
-    "hlm": "sekitar 32"
+    "hlm": "sekitar 32",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Hal ini tidak aneh, karena syariat juga mengajarkan meminta hujan saat kemarau dengan perantaraan doa orang-orang saleh dan keluarga Rasulullah ﷺ, demi harapan doa lebih terkabul; keberadaan beliau menjadi sebab datangnya berkah karena, sebagaimana ditegaskan firman Allah, beliau diutus sebagai rahmat bagi semesta alam.",
-    "hlm": "sekitar 32"
+    "hlm": "sekitar 32",
+    "tema": [
+     "ibadah",
+     "akidah"
+    ]
    },
    {
     "teks": "Pembelahan dada dianggap tanda awal kenabian dan isyarat pemilihan Allah untuk perkara besar. Riwayatnya shahih dari banyak sahabat, di antaranya Anas bin Malik dalam riwayat Muslim: Jibril datang ketika beliau bermain dengan anak-anak, menelentangkannya, membelah dadanya, mengeluarkan segumpal darah sambil berkata \"ini bagian setan darimu\", mencucinya dalam bejana emas dengan air Zamzam, lalu mengembalikannya; anak-anak berlari kepada ibu susunya berseru bahwa Muhammad dibunuh.",
-    "hlm": "32–33"
+    "hlm": "32–33",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Tujuannya, wallahu a'lam, bukan mencabut \"kelenjar kejahatan\" dari tubuh, sebab bila kejahatan bersumber dari bagian tubuh, orang jahat bisa jadi baik dengan operasi. Peristiwa itu adalah pengumuman Ilahi tentang perkara Rasulullah ﷺ dan persiapan pemeliharaan ('ishmah) serta wahyu sejak kecil melalui sarana fisik, agar manusia lebih mudah beriman; semacam \"operasi pembersihan spiritual\" lewat proses fisik.",
-    "hlm": "33"
+    "hlm": "33",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Karena riwayatnya shahih, tidak boleh dicari-cari takwil jauh untuk mengeluarkan hadits itu dari makna hakiki dan lahirnya. Ukuran menerima hadits adalah keshahihannya, dan ukuran memahaminya adalah petunjuk bahasa; asal setiap perkataan adalah makna hakiki. Bila setiap orang boleh memalingkan lafal ke makna majaz sesukanya, bahasa kehilangan nilainya; sikap itu hanya lahir dari iman yang lemah.",
-    "hlm": "33"
+    "hlm": "33",
+    "tema": [
+     "metode",
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -846,15 +889,26 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "Bukan kebetulan beliau lahir yatim lalu segera kehilangan kakeknya, sehingga tumbuh jauh dari asuhan ayah dan kasih ibu. Hikmahnya: agar musuh Islam tidak bisa menuduh beliau mereguk dakwahnya sejak kecil dari bimbingan ayah dan kakek, apalagi 'Abdul Muththalib tokoh kaumnya yang memegang tugas memberi makan dan minum jamaah haji.",
-    "hlm": "31"
+    "hlm": "31",
+    "tema": [
+     "akidah",
+     "keluarga"
+    ]
    },
    {
     "teks": "Tidak masuk Islamnya Abu Thalib juga mengandung hikmah: agar tidak muncul tuduhan bahwa pamannya punya \"saham\" dalam dakwah dan bahwa urusannya hanyalah urusan kabilah, keluarga, dan kedudukan.",
-    "hlm": "31–32"
+    "hlm": "31–32",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Allah menghendaki Rasul-Nya tumbuh yatim, dipelihara oleh perhatian Allah semata, jauh dari tangan yang memanjakan dan harta yang melenakan, agar jiwanya tidak condong pada kemewahan dan kedudukan, dan agar orang tidak mencampuradukkan kenabian dengan kemegahan dunia atau menuduhnya mengaku nabi demi kekuasaan.",
-    "hlm": "32"
+    "hlm": "32",
+    "tema": [
+     "akidah",
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1002,35 +1056,60 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "Hadits Bahira, yang diriwayatkan jumhur ulama sirah dan dikeluarkan at-Tirmidzi secara panjang dari Abu Musa al-Asy'ari, menunjukkan bahwa Ahli Kitab, Yahudi maupun Nasrani, mengetahui tanda-tanda kenabian beliau dari kabar gembira di Taurat dan Injil.",
-    "hlm": "35"
+    "hlm": "35",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Buktinya banyak: orang Yahudi dulu memohon kedatangan nabi baru untuk menang atas Aus dan Khazraj, lalu mengingkarinya ketika ia datang (al-Baqarah: 89); al-Qurthubi meriwayatkan bahwa saat turun al-Baqarah: 146, 'Umar bertanya kepada 'Abdullah bin Salam, dan ia menjawab mengenal Muhammad ﷺ lebih yakin daripada mengenal anaknya sendiri; keislaman Salman al-Farisi juga berawal dari melacak sifat-sifat beliau dalam Injil dan dari para pendeta.",
-    "hlm": "35–36"
+    "hlm": "35–36",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Pengingkaran banyak Ahli Kitab dan tidak adanya nama beliau dalam Injil yang beredar tidak menafikan hal itu, karena pemalsuan dan perubahan kitab-kitab tersebut telah diketahui dan diakui (al-Baqarah: 78–79).",
-    "hlm": "36–37"
+    "hlm": "36–37",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Dari menggembala kambing ada tiga pelajaran. Pertama, kehalusan perasaan beliau: walau diasuh penuh kasih oleh pamannya, begitu mampu bekerja beliau berusaha meringankan beban nafkah pamannya, sebagai ungkapan syukur dan budi baik.",
-    "hlm": "37"
+    "hlm": "37",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Kedua, gambaran hidup yang diridhai Allah bagi hamba saleh: Allah mudah saja menyediakan kemewahan bagi beliau, tetapi menghendaki agar kita tahu bahwa harta terbaik adalah hasil usaha sendiri dan imbalan pelayanan kepada masyarakat, sedangkan yang terburuk didapat tanpa jerih payah dan tanpa manfaat bagi orang lain.",
-    "hlm": "37"
+    "hlm": "37",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Ketiga, dakwah tidak dihargai bila para da'i menjadikannya sumber nafkah atau hidup dari pemberian orang; maka aktivis dakwah paling patut mencari nafkah dari usaha sendiri agar tidak \"berutang budi\" yang menghalanginya menyatakan kebenaran. Walau saat itu beliau belum tahu akan diserahi dakwah, manhaj Allah telah menyiapkan agar tidak ada sesuatu dari hidup beliau sebelum bi'tsah yang menghalangi dakwahnya.",
-    "hlm": "37–38"
+    "hlm": "37–38",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Kisah dua kali hendak ikut hiburan menjelaskan dua hal: beliau memiliki seluruh karakter manusia, termasuk kecenderungan fitrah seorang pemuda; dan Allah melindunginya dari segala penyimpangan meski belum ada wahyu, dengan perlindungan tersembunyi.",
-    "hlm": "38"
+    "hlm": "38",
+    "tema": [
+     "akidah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Terhimpunnya dua hal itu adalah dalil adanya pemeliharaan Ilahi ('inayah ilahiyah) yang khusus, tanpa perantara pembinaan biasa, karena orang-orang di sekitarnya justru jauh dari jalan itu. Allah sengaja tidak mencabut naluri beliau sejak lahir, agar manusia melihat pemeliharaan itu sehingga lebih mudah beriman kepada risalahnya.",
-    "hlm": "38–39"
+    "hlm": "38–39",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1138,7 +1217,11 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "Penulis menilai inti Hilful Fudhul adalah menghapus keberanian ala jahiliyah yang dibangkitkan fanatisme, dan menunjukkan bahwa beliau menghargai perjanjian membela orang teraniaya bahkan setelah Islam.",
-    "hlm": "55"
+    "hlm": "55",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1221,35 +1304,62 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "Perniagaan untuk Khadijah adalah kelanjutan dari kehidupan mencari nafkah yang dimulai dengan menggembala kambing; hikmahnya sudah diuraikan pada bahasan sebelumnya.",
-    "hlm": "41"
+    "hlm": "41",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Khadijah tetap mendapat kedudukan tinggi di sisi Rasulullah ﷺ sepanjang hidupnya: menurut riwayat Bukhari dan Muslim dari 'Ali, beliau menyebut Maryam binti 'Imran dan Khadijah binti Khuwailid sebagai sebaik-baik perempuan pada masanya masing-masing.",
-    "hlm": "41"
+    "hlm": "41",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Bukhari dan Muslim juga meriwayatkan dari 'Aisyah bahwa ia tidak pernah cemburu kepada istri Nabi ﷺ seperti kepada Khadijah walau tak pernah bertemu dengannya, karena beliau bila menyembelih kambing berpesan agar dagingnya dikirim kepada teman-teman Khadijah; ketika 'Aisyah menegur, beliau bersabda bahwa beliau telah dikaruniai cintanya.",
-    "hlm": "41"
+    "hlm": "41",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Dalam riwayat lain dari Masruq dari 'Aisyah (salah satunya ath-Thabrani), beliau menegaskan bahwa Allah tidak menggantikan untuknya yang lebih baik daripada Khadijah: ia beriman ketika orang lain kafir, membenarkan ketika orang lain mendustakan, membela dengan hartanya, dan darinya Allah mengaruniakan anak.",
-    "hlm": "41–42"
+    "hlm": "41–42",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Pernikahan ini menunjukkan beliau sama sekali tidak mementingkan faktor jasmani dan kesenangan; seandainya demikian, beliau akan memilih gadis atau yang tidak lebih tua darinya. Beliau memilih Khadijah karena kemuliaan akhlaknya di tengah kaumnya, sampai ia dijuluki 'Afifah Thahirah (perempuan suci) pada masa jahiliyah.",
-    "hlm": "42"
+    "hlm": "42",
+    "tema": [
+     "keluarga",
+     "akhlak"
+    ]
    },
    {
     "teks": "Pernikahan itu berlangsung sampai Khadijah wafat pada usia 65 tahun, dan selama itu beliau tidak menikah dengan perempuan lain, padahal masa itu adalah masa bergejolaknya keinginan menambah istri; beliau mampu mendapatkannya tanpa menentang adat, tetapi tidak melakukannya.",
-    "hlm": "42"
+    "hlm": "42",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Fakta ini membungkam para misionaris, orientalis, dan pengikut mereka yang ingin menggambarkan beliau sebagai pemburu kesenangan jasmani: orang seperti itu tidak akan hidup bersih sampai usia 25 tahun di lingkungan jahiliyah, tidak akan menikahi janda yang lebih tua, dan tidak akan setia sampai melewati masa muda. Penulis menyebut permusuhan sebagian mereka sekadar \"lencana\" identitas, bukan hasil kajian.",
-    "hlm": "42–43"
+    "hlm": "42–43",
+    "tema": [
+     "keluarga",
+     "metode"
+    ]
    },
    {
     "teks": "Pernikahan-pernikahan beliau sesudah itu, dengan 'Aisyah dan lainnya, masing-masing punya kisah, sebab, dan hikmah sendiri yang menambah iman kepada keagungan akhlak beliau, dan jelas bukan untuk memenuhi dorongan seksual, karena bila demikian tentu sudah dilakukan pada masa muda.",
-    "hlm": "43"
+    "hlm": "43",
+    "tema": [
+     "keluarga",
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1428,19 +1538,33 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "Pertama, kemuliaan Ka'bah ditetapkan Allah; cukup bukti bahwa pendirinya Ibrahim atas perintah Allah. Namun Ka'bah hanyalah batu yang tak memberi bahaya dan manfaat bagi orang yang thawaf atau i'tikaf di sana; ia lambang tauhid yang menggantikan rumah-rumah berhala, ikatan dan tempat bertemu kaum beriman dari segala negeri, bangsa, dan bahasa (al-Baqarah: 125). Makna inilah yang dirasakan orang yang thawaf dengan memahami 'ubudiyah, dan dari sinilah terasa perlunya haji dan thawaf.",
-    "hlm": "46–47"
+    "hlm": "46–47",
+    "tema": [
+     "akidah",
+     "ibadah"
+    ]
    },
    {
     "teks": "Kedua, penjelasan tentang berapa kali Ka'bah dirusak dan dibangun (lihat ringkasan): empat kali pasti, sisanya diserahkan kepada Allah.",
-    "hlm": "47–50"
+    "hlm": "47–50",
+    "tema": [
+     "metode"
+    ]
    },
    {
     "teks": "Ketiga, kebijaksanaan Nabi ﷺ dalam menyelesaikan masalah dan mencegah pertumpahan darah di tengah kaum yang mudah bermusuhan. Keistimewaan ini harus dikembalikan pertama-tama kepada persiapan Allah untuk tugas risalah, baru kemudian kepada kecerdasan fitrahnya, karena asas pertama kepribadian beliau adalah kerasulannya.",
-    "hlm": "50–51"
+    "hlm": "50–51",
+    "tema": [
+     "akhlak",
+     "akidah"
+    ]
    },
    {
     "teks": "Keempat, tingginya kedudukan beliau di semua lapisan Quraisy: dikenal al-Amin, dicintai, tak diragukan kejujuran, akhlak, dan ketulusannya. Ini menyingkap betapa dengki dan angkuhnya mereka ketika kemudian mendustakan dan memusuhi dakwahnya.",
-    "hlm": "51"
+    "hlm": "51",
+    "tema": [
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1550,7 +1674,11 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "Penulis menilai cara beliau meletakkan Hajar Aswad sebagai pemecahan yang sangat jitu dan diterima semua pihak, sehingga pertumpahan darah dapat dicegah.",
-    "hlm": "58"
+    "hlm": "58",
+    "tema": [
+     "akhlak",
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1604,27 +1732,51 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "'Uzlah menjelang bi'tsah menunjukkan bahwa keislaman seorang Muslim, betapapun baik akhlak dan ibadahnya, belum sempurna tanpa waktu-waktu 'uzlah dan khalwah untuk muhasabah diri, merasakan pengawasan Allah, dan merenungkan tanda-tanda keagungan-Nya di alam; ini lebih wajib lagi bagi para da'i.",
-    "hlm": "52"
+    "hlm": "52",
+    "tema": [
+     "ibadah",
+     "dakwah"
+    ]
    },
    {
     "teks": "Hikmahnya: jiwa punya penyakit seperti sombong, ujub, dengki, riya', dan cinta dunia, yang bisa bersarang di hati walau lahirnya tampak saleh dan sibuk berdakwah. Penyakit ini hanya terobati dengan menyendiri secara rutin untuk merenungkan hakikat diri, kebutuhan kepada Allah, lemahnya manusia, sia-sianya pujian dan celaan, hari akhir, rahmat dan siksa Allah.",
-    "hlm": "52–53"
+    "hlm": "52–53",
+    "tema": [
+     "akhlak",
+     "ibadah"
+    ]
    },
    {
     "teks": "Hal lain yang penting adalah menumbuhkan mahabbatullah (cinta kepada Allah), sumber pengorbanan dan jihad serta asas setiap dakwah yang benar. Cinta itu tidak tumbuh dari keyakinan rasional semata; bila demikian, para orientalis tentu sudah jadi pelopor orang beriman. Penulis bertanya retoris: adakah ilmuwan yang mengorbankan nyawa demi rumus matematika?",
-    "hlm": "53"
+    "hlm": "53",
+    "tema": [
+     "akidah",
+     "dakwah"
+    ]
    },
    {
     "teks": "Sarana menumbuhkannya, setelah iman, adalah memperbanyak tafakur tentang ciptaan dan nikmat Allah serta zikir dengan lisan dan hati, yang hanya terwujud dengan 'uzlah dan khalwah dari kesibukan dunia pada waktu-waktu tertentu secara terprogram. Cinta itu membuat semua yang besar terasa kecil, meremehkan tawaran dunia, dan menguatkan menghadapi gangguan dan siksaan.",
-    "hlm": "53"
+    "hlm": "53",
+    "tema": [
+     "ibadah",
+     "akidah"
+    ]
    },
    {
     "teks": "Dorongan ruhani seperti takut, cinta, dan harap mampu menggerakkan apa yang tak mampu digerakkan pemahaman rasional. Penulis mengutip asy-Syathibi yang membedakan orang yang beramal karena tuntutan Islam dan iman semata dengan orang yang beramal didorong takut, harap, atau cinta, yang membuat berat terasa ringan. Jumhur ulama menyebut sarana ini tasawuf, dan sebagian, seperti Ibnu Taimiyah, menyebutnya ilmu suluk.",
-    "hlm": "54"
+    "hlm": "54",
+    "tema": [
+     "akidah",
+     "ibadah"
+    ]
    },
    {
     "teks": "Namun khalwah tidak boleh dipahami sebagai meninggalkan pergaulan sama sekali dan tinggal di gua; itu menyelisihi petunjuk Nabi ﷺ dan para sahabat. Khalwah adalah obat yang dipakai seperlunya; berlebihan justru menjadi penyakit. Kisah orang saleh yang terus-menerus menyendiri hanyalah kasus khusus dan tidak bisa dijadikan hujjah.",
-    "hlm": "54"
+    "hlm": "54",
+    "tema": [
+     "ibadah",
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1728,11 +1880,19 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-2"]=[
   "pelajaran": [
    {
     "teks": "Penulis memandang pengasingan diri di Hira' sebagai bagian dari ketentuan Allah untuk menyiapkan beliau: jiwa yang akan mengubah arah kehidupan manusia perlu dikosongkan dan dipisahkan sejenak dari kesibukan dan kebisingan dunia.",
-    "hlm": "61"
+    "hlm": "61",
+    "tema": [
+     "akidah",
+     "ibadah"
+    ]
    },
    {
     "teks": "Penulis menegaskan bahwa takdir Allah melindungi beliau sejak muda dari kebiasaan jahiliyah, sehingga kepribadian beliau terjaga sebelum kenabian.",
-    "hlm": "59"
+    "hlm": "59",
+    "tema": [
+     "akidah",
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [

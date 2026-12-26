@@ -106,3 +106,4 @@ article.kartu{border-radius:12px}
 .lapis-bar a,.chip,.tahap-bar a{flex:none}
 @media(max-width:900px){.toc{border:1px solid var(--garis);border-radius:12px;padding:2px 12px;margin-bottom:10px}}
 .tahap-bar li,.tn,.an,.pintu .ikn,.lanjut .ikn{flex:none}
+.jilid-grid.v6 .jilid{align-content:start;gap:6px}

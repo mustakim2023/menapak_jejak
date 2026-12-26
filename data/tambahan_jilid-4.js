@@ -46,15 +46,26 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Sambutan itu menggambarkan besarnya cinta yang merasuki hati kaum Anshar, dan Nabi ﷺ membalasnya dengan cinta yang sama.",
-    "hlm": "164"
+    "hlm": "164",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Cinta kepada Rasulullah ﷺ tidak semata-mata berarti mengikutinya; cinta justru asas dan pendorong untuk mengikuti. Tanpa cinta yang bergelora di hati, tidak ada dorongan untuk meneladani.",
-    "hlm": "164"
+    "hlm": "164",
+    "tema": [
+     "akhlak",
+     "akidah"
+    ]
    },
    {
     "teks": "Penulis menilai keliru orang yang beranggapan cinta kepada Rasulullah ﷺ hanya bermakna mengikuti dan meneladani amalnya. Nabi ﷺ menjadikan gelora cinta kepadanya ukuran iman yang harus mengalahkan cinta kepada anak, orang tua, dan semua manusia; perbandingan itu menunjukkan bahwa cinta kepada beliau sejenis dengan cinta kepada anak dan orang tua, yaitu bersumber dari perasaan dan hati.",
-    "hlm": "164"
+    "hlm": "164",
+    "tema": [
+     "akidah",
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -165,7 +176,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Penulis menutup bagian ini dengan menyatakan bahwa kedatangan di Madinah menandai berakhirnya satu paruh dakwah Islam, yaitu periode Makkah.",
-    "hlm": "199"
+    "hlm": "199",
+    "tema": [
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -325,59 +339,108 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Tabarruk Abu Ayyub dan istrinya dengan bekas jari Nabi ﷺ pada sisa makanan menunjukkan bahwa mengharap berkah dari peninggalan Nabi ﷺ disyariatkan dan dibenarkan oleh beliau.",
-    "hlm": "165"
+    "hlm": "165",
+    "tema": [
+     "akidah",
+     "ibadah"
+    ]
    },
    {
     "teks": "Contoh lain tabarruk: Ummu Salamah menyimpan beberapa helai rambut Nabi ﷺ dalam kotak; bila ada sahabat sakit mata atau penyakit lain, ia mengirim air yang telah dicelupi rambut itu untuk diminum (al-Bukhari, Kitab al-Libas). Ummu Sulaim menampung keringat Nabi ﷺ yang tidur di tempat tidurnya, memerasnya ke dalam botol kecil untuk berkah anak-anaknya, dan beliau membenarkannya (Muslim, Kitab al-Fadha'il). Para sahabat juga berebut air bekas wudhu beliau dan bertabarruk dengan pakaian dan bejana minum beliau (al-Bukhari dan Muslim).",
-    "hlm": "165"
+    "hlm": "165",
+    "tema": [
+     "akidah",
+     "ibadah"
+    ]
    },
    {
     "teks": "Masjid adalah asas utama pembentukan masyarakat Islam, karena masyarakat Muslim tidak kokoh tanpa komitmen pada sistem, aqidah, dan tatanan Islam yang hanya tumbuh dari semangat masjid. Karena itu Nabi ﷺ mendirikan masjid sebelum yang lain.",
-    "hlm": "sekitar 170"
+    "hlm": "sekitar 170",
+    "tema": [
+     "ibadah",
+     "politik"
+    ]
    },
    {
     "teks": "Ikatan ukhuwwah dan mahabbah hanya tumbuh bila kaum Muslimin bertemu setiap hari berkali-kali di rumah Allah sampai perbedaan pangkat, kekayaan, dan status sosial terhapus. Persamaan dan keadilan hanya terwujud bila mereka berdiri dalam satu shaf menghambakan diri kepada-Nya; tanpa kesamaan dalam 'ubudiyah, egoisme tidak tertundukkan.",
-    "hlm": "171"
+    "hlm": "171",
+    "tema": [
+     "ibadah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Kesatuan kaum Muslimin yang beragam latar belakang diikat oleh hukum dan syariat Allah; tanpa masjid tempat berkumpul mempelajari hukum itu, mereka akan tetap terpecah-belah.",
-    "hlm": "171"
+    "hlm": "171",
+    "tema": [
+     "ibadah",
+     "politik"
+    ]
    },
    {
     "teks": "Sebagian fuqaha Hanafiyah menjadikan hadits pembelian kebun ini dalil sahnya tindakan anak yang belum dewasa, karena Nabi ﷺ membeli dari dua anak yatim setelah tawar-menawar. Jumhur fuqaha berpendapat tindakan anak yang belum baligh tidak sah, berdasarkan QS al-An'am: 152.",
-    "hlm": "172"
+    "hlm": "172",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Dalil Hanafiyah itu dibantah dengan dua hal: (1) dalam riwayat Ibnu 'Uyainah, Nabi ﷺ membicarakan pembelian itu dengan paman kedua anak yang menjadi penanggung jawab mereka, sehingga pembelian dilakukan melalui wali; (2) Nabi ﷺ memiliki walayah khusus sebagai wali umum seluruh kaum Muslimin, bukan sebagai individu.",
-    "hlm": "172"
+    "hlm": "172",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Imam an-Nawawi: hadits ini menunjukkan bolehnya memindahkan kuburan usang; setelah tanah yang bercampur sisa jasad dibersihkan, boleh shalat di atasnya atau menjadikannya masjid. Tanah kuburan usang juga boleh dijual dan tetap menjadi milik serta warisan ahli waris pemiliknya selama belum diwakafkan. Ulama sirah menegaskan kuburan di kebun itu sudah lama dan usang, namun tetap diperintahkan digali dan dibersihkan.",
-    "hlm": "172"
+    "hlm": "172",
+    "tema": [
+     "ibadah",
+     "keluarga"
+    ]
    },
    {
     "teks": "Penulis menambahkan: bolehnya memindahkan kuburan usang dan menjadikannya masjid berlaku bila tanah itu bukan tanah wakaf; bila tanah wakaf, peruntukannya tidak boleh diubah dari bunyi wakafnya.",
-    "hlm": "173"
+    "hlm": "173",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Pemugaran masjid (memperkuat bangunan, atap, dan tiangnya) dibolehkan bahkan dianjurkan oleh semua ulama berdasarkan perbuatan 'Umar dan 'Utsman; walaupun tidak dilakukan Nabi ﷺ, hal itu tidak berarti larangan, karena tidak merusak hikmah masjid dan justru menambah pemeliharaan syiar Allah. Ulama menguatkannya dengan QS at-Taubah: 18 tentang memakmurkan masjid.",
-    "hlm": "173"
+    "hlm": "173",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Mengukir dan menghiasi masjid umumnya dimakruhkan ulama, sebagian mengharamkan. Semua sepakat haram memakai harta wakaf untuk itu; bila dananya dari harta pembangunan masjid sendiri masih diperselisihkan. Az-Zarkasyi menukil al-Baghawi: tidak boleh mengukir masjid dengan harta wakaf dan pelakunya wajib mengganti; bila dengan hartanya sendiri, makruh karena mengganggu kekhusyukan. (Catatan kaki: ini pendapat fuqaha Syafi'iyah; fuqaha Hanafiyah dan lainnya membolehkan bila diperlukan.)",
-    "hlm": "173"
+    "hlm": "173",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Beda pemugaran dan hiasan: hiasan merusak hikmah masjid karena mengganggu kekhusyukan dan mengingatkan pada kemegahan dunia, padahal masuk masjid bertujuan menjauhkan pikiran dari perhiasan dunia. 'Umar ketika memerintahkan pembangunan masjid berpesan agar melindungi orang dari hujan dan tidak mewarnainya merah atau kuning yang menimbulkan fitnah.",
-    "hlm": "sekitar 174"
+    "hlm": "sekitar 174",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Tentang menulis ayat Al-Qur'an di bagian kiblat masjid, az-Zarkasyi dalam I'lam al-Masajid menyebut makruh menurut Imam Malik; sebagian ulama membolehkan dan sebagian tidak menganggapnya salah, berdasarkan perbuatan 'Utsman pada Masjid Nabi ﷺ yang tidak diingkari siapa pun.",
-    "hlm": "sekitar 174"
+    "hlm": "sekitar 174",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Penulis mengkritik cara memakmurkan masjid di masa kini dengan ukiran dan lukisan megah sehingga orang yang masuk tidak lagi merasakan 'ubudiyah, melainkan kekaguman pada seni bangunan; akibatnya kaum fakir kehilangan tempat untuk menjauh dari kemegahan dunia yang dulu didapat di masjid.",
-    "hlm": "sekitar 174"
+    "hlm": "sekitar 174",
+    "tema": [
+     "ibadah",
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -498,11 +561,18 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Penulis menjelaskan fungsi masjid sebagai pusat pendidikan, pemersatu masyarakat, dan pusat pemerintahan, bukan sekadar tempat ibadah.",
-    "hlm": "211"
+    "hlm": "211",
+    "tema": [
+     "ibadah",
+     "politik"
+    ]
    },
    {
     "teks": "Penulis menyebut keterlibatan langsung Nabi ﷺ dalam pembangunan memompa semangat para sahabat bekerja.",
-    "hlm": "210"
+    "hlm": "210",
+    "tema": [
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -596,63 +666,115 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Negara tidak berdiri tanpa kesatuan dan dukungan umat, dan kesatuan tidak lahir tanpa persaudaraan dan saling mencintai. Persaudaraan pun harus didahului aqidah pemersatu; persaudaraan antara orang yang berbeda aqidah dan pemikiran adalah mimpi. Karena itu Nabi ﷺ menjadikan aqidah Islam asas persaudaraan dan menempatkan semua orang dalam satu barisan 'ubudiyah tanpa beda kecuali takwa dan amal saleh.",
-    "hlm": "sekitar 176"
+    "hlm": "sekitar 176",
+    "tema": [
+     "akhlak",
+     "politik"
+    ]
    },
    {
     "teks": "Masyarakat berbeda dari kerumunan manusia karena tegaknya prinsip saling tolong-menolong; bila dijalankan dengan adil, lahir masyarakat yang adil dan sejahtera. Jaminan alamiah bagi keadilan adalah persaudaraan dan kasih sayang; baru sesudahnya jaminan kekuasaan dan undang-undang. Tanpa persaudaraan, keadilan justru menjadi sumber kebencian dan kedengkian.",
-    "hlm": "sekitar 176–177"
+    "hlm": "sekitar 176–177",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Karena itu persaudaraan Muhajirin–Anshar dijadikan dasar prinsip keadilan sosial, yang kemudian berkembang menjadi hukum dan undang-undang syariat; tanpa basis ukhuwwah, prinsip keadilan itu tidak akan berpengaruh positif.",
-    "hlm": "sekitar 177"
+    "hlm": "sekitar 177",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Persaudaraan itu bukan sekadar slogan, melainkan tanggung jawab bersama yang nyata dalam semua hubungan Muhajirin dan Anshar, seperti ditunjukkan Sa'd bin Rabi' dan para sahabat lain. Hak waris berdasar ukhuwwah disyariatkan untuk menampakkan bahwa ukhuwwah adalah kewajiban dengan konsekuensi sosial.",
-    "hlm": "sekitar 177"
+    "hlm": "sekitar 177",
+    "tema": [
+     "akhlak",
+     "keluarga"
+    ]
    },
    {
     "teks": "Hikmah penghapusannya: sistem waris final pun tetap berdasar ukhuwwah Islam, karena orang yang berlainan agama tidak saling mewarisi. Pada masa awal hijrah, Muhajirin meninggalkan keluarga dan harta sehingga perlu tanggung jawab khusus yang lebih kuat daripada kekerabatan; setelah mereka mapan dan kekhawatiran perpecahan hilang, ikatan kerabat dapat diakui kembali di samping ikatan Islam.",
-    "hlm": "sekitar 178"
+    "hlm": "sekitar 178",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Persaudaraan yang diadakan dua kali menegaskan bahwa asas ukhuwwah adalah ikatan Islam; di Madinah ia hanya diperbarui karena tuntutan situasi bertemunya Muhajirin dan Anshar dalam satu negara.",
-    "hlm": "sekitar 178"
+    "hlm": "sekitar 178",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Dalam istilah modern piagam ini lebih tepat disebut dustur (undang-undang dasar). Ia memuat hal-hal yang dibahas dustur modern menyangkut urusan dalam dan luar negeri. Dibuat Nabi ﷺ berdasarkan wahyu, ditulis para sahabat, dan disepakati kaum Muslimin serta tetangga Yahudi mereka, ia membuktikan bahwa masyarakat Islam sejak awal berdiri di atas perundang-undangan yang lengkap dan perangkat manajemen yang diperlukan negara.",
-    "hlm": "181"
+    "hlm": "181",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Dengan demikian tertolak tuduhan bahwa Islam hanya mengatur hubungan manusia dengan Rabbnya tanpa mengatur negara; menurut penulis, tuduhan itu dilontarkan musuh Islam untuk membatasi peran Islam di masyarakat. Hukum-hukum syariat sesudahnya pun turun dalam kerangka struktur sosial yang saling melengkapi.",
-    "hlm": "181–sekitar 182"
+    "hlm": "181–sekitar 182",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Piagam menunjukkan keadilan Nabi ﷺ terhadap Yahudi. Menurut penulis perjanjian itu tidak bertahan lama karena mereka melanggarnya dengan berbagai penipuan dan pengkhianatan, sehingga kaum Muslimin tidak punya pilihan selain mengembalikan perjanjian itu kepada mereka.",
-    "hlm": "sekitar 182"
+    "hlm": "sekitar 182",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pasal pertama: Islam satu-satunya faktor pemersatu kaum Muslimin menjadi satu umat, dan semua perbedaan larut di dalamnya; inilah asas pertama masyarakat Islam yang kokoh.",
-    "hlm": "sekitar 182"
+    "hlm": "sekitar 182",
+    "tema": [
+     "politik",
+     "akidah"
+    ]
    },
    {
     "teks": "Pasal kedua dan ketiga: ciri terpenting masyarakat Islam adalah solidaritas dan takaful; setiap orang bertanggung jawab atas yang lain dalam urusan dunia dan akhirat, dan hukum syariat menjelaskan cara pelaksanaannya.",
-    "hlm": "sekitar 182–183"
+    "hlm": "sekitar 182–183",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Pasal keenam: persamaan sesama Muslim adalah rukun syariat yang harus diterapkan rinci. Jaminan perlindungan yang diberikan Muslim siapa pun, termasuk wanita, wajib dihormati rakyat maupun penguasa; ini kesepakatan ulama dan para imam madzhab. Contohnya Ummu Hani' binti Abu Thalib pada Fathu Makkah melindungi seorang lelaki, yaitu Ibnu Hubairah, yang hendak dibunuh oleh saudaranya, dan Nabi ﷺ bersabda bahwa beliau melindungi orang yang ia lindungi. (Catatan kaki: fuqaha memberi syarat, misalnya tidak membahayakan kaum Muslimin seperti melindungi mata-mata, serta terbatas jumlah atau masa tertentu, tidak lebih dari empat bulan.)",
-    "hlm": "183"
+    "hlm": "183",
+    "tema": [
+     "politik",
+     "keluarga"
+    ]
    },
    {
     "teks": "Penulis membedakan persamaan dalam syariat Islam, yang berdasar fitrah dan menjamin kebahagiaan lelaki dan wanita, dari seruan persamaan para pengagum peradaban modern yang menurutnya menjadikan wanita sarana hiburan.",
-    "hlm": "183–184"
+    "hlm": "183–184",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Pasal kesebelas: hakim yang adil bagi kaum Muslimin dalam semua perselisihan hanyalah syariat Allah, yaitu Kitab Allah dan Sunnah Rasul-Nya; mencari penyelesaian kepada selainnya berdosa dan terancam kesengsaraan dunia serta siksa akhirat.",
-    "hlm": "184"
+    "hlm": "184",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Dengan melaksanakan piagam ini dan berpegang pada pasal-pasalnya, Negara Islam tegak di atas pilar yang kokoh, lalu meluas ke barat dan timur dan menyumbangkan peradaban kepada umat manusia.",
-    "hlm": "184"
+    "hlm": "184",
+    "tema": [
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -802,15 +924,26 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Penulis menilai persaudaraan Muhajirin–Anshar sebagai tindakan tepat dan bijaksana yang memecahkan banyak persoalan kaum Muslim yang baru tiba.",
-    "hlm": "213"
+    "hlm": "213",
+    "tema": [
+     "akhlak",
+     "politik"
+    ]
    },
    {
     "teks": "Dengan pembinaan rohani seperti ini, menurut penulis, para sahabat tampil sebagai generasi ideal setelah para nabi dan semua aspek kehidupan sosial dapat tumbuh sempurna.",
-    "hlm": "217"
+    "hlm": "217",
+    "tema": [
+     "dakwah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Penulis memandang perjanjian dengan Yahudi sebagai undang-undang yang luwes dan penuh tenggang rasa, yang menjadikan Madinah ibu kota Islam.",
-    "hlm": "218–219"
+    "hlm": "218–219",
+    "tema": [
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -956,15 +1089,25 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Penulis menyimpulkan bahwa perbedaan kondisi Makkah dan Madinah menjelaskan perbedaan isi ayat Makkiyah (dasar-dasar dan akhlak pribadi) dan kebutuhan syariat Madinah (masyarakat dan negara).",
-    "hlm": "201–202"
+    "hlm": "201–202",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Penulis menganalisis sebab permusuhan Yahudi secara ekonomi dan rasial: dakwah yang menyatukan kabilah dan melarang riba mengancam sumber kekayaan mereka.",
-    "hlm": "206"
+    "hlm": "206",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Kelemahlembutan Nabi ﷺ yang lebih dominan daripada kekerasan disebut sebagai sebab banyaknya orang masuk Islam dalam waktu singkat.",
-    "hlm": "209"
+    "hlm": "209",
+    "tema": [
+     "akhlak",
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1059,35 +1202,63 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Kisah berita bohong adalah satu mata rantai dari rangkaian penyiksaan dan ujian berat yang dilancarkan musuh Islam terhadap Nabi ﷺ, dan lebih menyakitkan hati beliau daripada gangguan lain karena menyangkut kehormatan. Wahyu yang diharapkan segera membongkar kebohongan itu tidak kunjung turun lebih dari sebulan, menambah kecemasan.",
-    "hlm": "sekitar 270–271"
+    "hlm": "sekitar 270–271",
+    "tema": [
+     "keluarga",
+     "politik"
+    ]
    },
    {
     "teks": "Hikmah peristiwa ini antara lain menampakkan sisi kemanusiaan Nabi ﷺ: beliau terguncang dan ragu sebagaimana manusia lain, mencari jawaban, dan meminta pandangan para sahabat.",
-    "hlm": "sekitar 271–272"
+    "hlm": "sekitar 271–272",
+    "tema": [
+     "akidah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Wahyu sengaja diperlambat lebih dari sebulan agar manusia melihat dua hakikat. Pertama, kenabian tidak mengeluarkan beliau dari status manusia, sehingga tidak boleh dinisbatkan kepadanya sesuatu yang hanya pantas bagi Allah. Kedua, wahyu bukan perasaan jiwa yang memancar dari diri beliau dan tidak tunduk pada kehendak atau harapannya; seandainya demikian, beliau dapat menyelesaikan fitnah itu sejak hari pertama dengan menjadikan pembelaan atas keluarganya sebagai 'al-Qur'an', tetapi beliau tidak memiliki kewenangan itu.",
-    "hlm": "sekitar 272"
+    "hlm": "sekitar 272",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Penulis mengutip Dr. Muhammad 'Abdullah Darraz (an-Naba'ul 'Azhim): kaum munafik membuat berita bohong, wahyu tertunda, orang ramai membicarakannya, sedangkan beliau hanya berkata dengan hati-hati bahwa ia tidak mengetahui 'Aisyah selain kebaikan; setelah sebulan bertanya dan bermusyawarah, beliau tetap hanya mengucapkan kalimat bersyarat kepada 'Aisyah. Itu ucapan orang yang tidak mengetahui yang gaib, jujur, dan tidak mengikuti prasangka. Begitu selesai mengucapkannya, turunlah awal surat an-Nur.",
-    "hlm": "sekitar 272–273"
+    "hlm": "sekitar 272–273",
+    "tema": [
+     "akidah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Apa yang menghalangi beliau mengumumkan kebersihan 'Aisyah sejak hari pertama dan menyebutnya wahyu? Menurut kutipan itu, karena beliau tidak pernah berdusta kepada manusia maupun kepada Allah; kitab mengutip ayat tentang ancaman bagi orang yang mengada-adakan perkataan atas nama Allah.",
-    "hlm": "273"
+    "hlm": "273",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "'Aisyah adalah orang pertama yang memahami kedua hakikat itu. Karena itu ia menolak berdiri berterima kasih kepada beliau dan hanya memuji Allah. Sepintas ucapan itu tampak tidak layak diucapkan di hadapan Nabi ﷺ, tetapi situasi saat itu membenarkannya: untuk meneguhkan akidah kaum mukminin, membantah orang munafik, dan menampakkan tauhid dan 'ubudiyah yang utuh kepada Allah. Kisah ini mengandung hikmah Ilahi yang memantapkan akidah, sebagaimana an-Nur: 11 menyebutnya kebaikan bagi kaum Muslimin.",
-    "hlm": "273"
+    "hlm": "273",
+    "tema": [
+     "akidah",
+     "keluarga"
+    ]
    },
    {
     "teks": "Dalam peristiwa ini disyariatkan hukuman dera (hadd qadzaf): Nabi ﷺ memerintahkan orang yang terang-terangan mengucapkan tuduhan dicambuk delapan puluh kali; hal ini tidak diperselisihkan.",
-    "hlm": "273"
+    "hlm": "273",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Mengapa 'Abdullah bin Ubay, gembong dan sumber isu, luput dari hukuman? Menurut Ibnul Qayyim, karena ia mengendalikan berita itu dengan licik: mengumpulkan kabar lalu menceritakannya kembali sebagai cerita orang lain, sehingga tidak dapat dinisbatkan langsung kepadanya; sedangkan hadd hanya dikenakan kepada orang yang langsung mengucapkan tuduhan.",
-    "hlm": "273–274"
+    "hlm": "273–274",
+    "tema": [
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1183,23 +1354,41 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "'Umrah ini adalah pemenuhan janji Allah kepada Rasul-Nya dan para sahabat bahwa mereka akan masuk Makkah dan thawaf, seperti jawaban beliau kepada 'Umar di Hudaibiyah dan firman Allah dalam al-Fath: 27.",
-    "hlm": "sekitar 337"
+    "hlm": "sekitar 337",
+    "tema": [
+     "akidah",
+     "ibadah"
+    ]
    },
    {
     "teks": "'Umrah ini juga persiapan bagi 'kemenangan besar' sesudahnya. Pemandangan banyaknya Muhajirin dan Anshar mengelilingi beliau dengan penuh hormat, thawaf, sa'i, dan seluruh ibadah membekas dalam jiwa kaum musyrik dan menimbulkan rasa takut, berlawanan dengan anggapan bahwa kaum Muslimin lemah akibat penyakit panas dan buruknya cuaca Yatsrib; riwayat Muslim dari Ibnu 'Abbas menyebut mereka heran melihat kaum Muslimin lebih gagah dari dugaan.",
-    "hlm": "sekitar 337–338"
+    "hlm": "sekitar 337–338",
+    "tema": [
+     "ibadah",
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran pertama: dalam thawaf yang diikuti sa'i disunnahkan menampakkan lengan dan berlari kecil pada tiga putaran pertama, serta berlari kecil di antara dua tanda di tempat sa'i; tidak disunnahkan bagi perempuan.",
-    "hlm": "338"
+    "hlm": "338",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Pelajaran kedua: sebagian fuqaha membolehkan akad nikah dalam keadaan ihram berdasarkan riwayat akad beliau dengan Maimunah saat ihram. Jumhur tidak membolehkan orang berihram melangsungkan akad untuk dirinya atau orang lain; Hanafiyah berpendapat orang berihram tidak boleh mewakili akad untuk orang lain yang tidak berihram.",
-    "hlm": "338"
+    "hlm": "338",
+    "tema": [
+     "ibadah",
+     "keluarga"
+    ]
    },
    {
     "teks": "Rasulullah ﷺ ber-'umrah empat kali dan berhaji sekali. Menurut riwayat Muslim dari Anas, semua 'umrah dilakukan pada Dzulqa'dah kecuali yang bersama haji: 'umrah Hudaibiyah, 'umrah tahun berikutnya, 'umrah dari al-Ji'ranah ketika ghanimah Hunain dibagi, dan 'umrah bersama haji beliau.",
-    "hlm": "338"
+    "hlm": "338",
+    "tema": [
+     "ibadah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1236,6 +1425,87 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Kisah 'umrah qadha' ringkas dari Ibnu Sa'd dan Ibnu Ishaq, dengan dua riwayat tentang waktu akad Maimunah disebut berdampingan. Bagian 'Ibrah menghubungkan peristiwa dengan janji di Hudaibiyah (aqidah) dan dengan Fathu Makkah (strategi dakwah), lalu dua pelajaran fiqh bernomor (berlari kecil dalam thawaf dan akad nikah saat ihram) dengan perbandingan jumhur dan Hanafiyah, ditutup data jumlah 'umrah Nabi ﷺ."
+ },
+ {
+  "bab": 45,
+  "kitab": "rahiq",
+  "halaman": "465-467",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Umrah Qadha'",
+    "hlm": "465"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Pada bulan Dzulqa'dah tersiar kabar bahwa Rasulullah ﷺ dan para sahabat akan melaksanakan umrah qadha'. Semua yang dahulu ikut peristiwa Hudaibiyah diperintahkan berangkat, kecuali yang telah gugur, ditambah orang lain yang ingin berumrah; jumlahnya dua ribu orang selain wanita dan anak-anak.",
+    "hlm": "465"
+   },
+   {
+    "teks": "Madinah diwakilkan kepada Uwaih bin Abu Rahm al-Ghifari (ejaan teks hasil pindai). Enam puluh unta kurban dibawa, diurus oleh Najiyah bin Jundab. Rasulullah ﷺ berihram untuk umrah sejak Dzul Hulaifah dan bertalbiyah, diikuti kaum Muslimin.",
+    "hlm": "465"
+   },
+   {
+    "teks": "Karena khawatir Quraisy berkhianat, senjata dan pasukan tetap disiapkan. Di Ya'jaj senjata (perisai, panah, pedang, tombak) diturunkan dan dijaga Aus bin Khauli al-Anshari bersama seratus orang; kaum Muslimin masuk Makkah hanya dengan pedang tersarung seperti musafir.",
+    "hlm": "465"
+   },
+   {
+    "teks": "Rasulullah ﷺ masuk Makkah di atas untanya al-Qashwa', dikelilingi kaum Muslimin yang bertalbiyah. Kaum musyrikin menyingkir ke bukit Qaiqa'an (ejaan teks hasil pindai) di utara Makkah untuk menonton, sambil berbisik bahwa rombongan itu telah dilemahkan demam Yatsrib.",
+    "hlm": "465"
+   },
+   {
+    "teks": "Beliau memerintahkan para sahabat berlari kecil pada tiga putaran pertama dan berjalan biasa di antara dua rukun, serta membuka pundak kanan dengan menyelempangkan kain di pundak kiri, untuk memperlihatkan kekuatan kepada kaum musyrikin.",
+    "hlm": "465"
+   },
+   {
+    "teks": "Beliau masuk dari arah Tsaniyah dan terus bertalbiyah sampai di rukun, lalu thawaf. 'Abdullah bin Rawahah berjalan di depan beliau sambil bersyair dan menyandang pedang. Ketika 'Umar menegurnya, Rasulullah ﷺ membiarkannya, karena syairnya lebih mengena daripada lemparan panah (hadits Anas).",
+    "hlm": "466"
+   },
+   {
+    "teks": "Melihat cara thawaf itu, kaum musyrikin saling berkata bahwa orang-orang yang mereka sangka lemah karena sakit ternyata lebih perkasa.",
+    "hlm": "466"
+   },
+   {
+    "teks": "Seusai thawaf, beliau sa'i antara Shafa dan Marwah, lalu menyembelih kurban di Marwah dan mencukur rambut, diikuti kaum Muslimin. Beliau bersabda bahwa Marwah dan setiap jalan di Makkah adalah tempat menyembelih. Sebagian pasukan dikirim ke Ya'jaj menggantikan penjaga senjata agar mereka bisa berumrah.",
+    "hlm": "466"
+   },
+   {
+    "teks": "Beliau tinggal di Makkah tiga hari. Pagi hari keempat, kaum musyrikin meminta 'Ali menyampaikan bahwa waktunya telah habis; beliau pun keluar dan singgah di Sarif.",
+    "hlm": "466-467"
+   },
+   {
+    "teks": "Putri Hamzah mengikuti rombongan sambil memanggil 'Paman!'. 'Ali, Ja'far, dan Zaid berebut mengasuhnya; Rasulullah ﷺ menyerahkannya kepada Ja'far karena bibi anak itu adalah istri Ja'far.",
+    "hlm": "467"
+   },
+   {
+    "teks": "Pada umrah ini Rasulullah ﷺ menikahi Maimunah binti al-Harits al-'Amiriyah. Ja'far bin Abu Thalib diutus menemuinya sebelum masuk Makkah; Maimunah menyerahkan urusannya kepada al-'Abbas, suami saudarinya Ummul Fadhl. Abu Rafi' membawanya menyusul ke Sarif.",
+    "hlm": "467"
+   },
+   {
+    "teks": "Penamaan umrah qadha': penulis menyebut alasan yang lebih diterima para peneliti, yaitu sebagai pengganti umrah yang gagal tahun sebelumnya di Hudaibiyah. Umrah ini punya empat nama: qadha', qadhiyah, qishash, dan shulh.",
+    "hlm": "467"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Perintah berlari kecil dan membuka pundak kanan saat thawaf dimaksudkan untuk menampakkan kekuatan kaum Muslimin di hadapan kaum musyrikin.",
+    "hlm": "465",
+    "tema": [
+     "ibadah",
+     "dakwah"
+    ]
+   }
+  ],
+  "rujukan_kitab": [],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "Nama wakil di Madinah terbaca 'Uwaih' dari hasil pindai; perlu dicek ke kitab cetak (hlm. 465).",
+   "Nama bukit terbaca 'Gaiga an' dari hasil pindai (huruf Q sering terbaca G); perlu dicek ke kitab cetak (hlm. 465)."
+  ],
+  "dikecualikan": [
+   "Lanjutan halaman 467 tentang satuan pasukan sesudah umrah qadha' sudah dimuat di bab sariyyah tahun 7–8 H."
+  ],
+  "catatan_pola": "Ditambahkan sesudah pemeriksaan cakupan halaman: hlm. 465–467 belum masuk bab mana pun."
  },
  {
   "bab": 46,
@@ -1338,35 +1608,61 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Haji adalah warisan bangsa Arab dari Ibrahim, sisa ajaran hanif, tetapi telah bercampur kebatilan syirik sampai warna syirik lebih dominan. Kotoran jahiliah itu habis pada tahun 9 H, ketika diumumkan bahwa Masjidil Haram harus bersih dari syirik untuk selamanya.",
-    "hlm": "409"
+    "hlm": "409",
+    "tema": [
+     "ibadah",
+     "akidah"
+    ]
    },
    {
     "teks": "Pendapat pertama tentang tempo lebih tepat karena Bara'ah tidak membawa hal baru; ia hanya menegaskan perjanjian yang sudah ada. Seandainya tidak demikian, tidak ada artinya 'Ali membacakannya di hadapan kaum musyrik sebagai peringatan.",
-    "hlm": "410"
+    "hlm": "410",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Hakikat jihad: surat Bara'ah, yang termasuk bagian Al-Qur'an terakhir turun, menegaskan bahwa jihad dalam syariat bukan semata perang defensif sebagaimana diinginkan para orientalis (QS at-Taubah: 1–5).",
-    "hlm": "410–sekitar 411"
+    "hlm": "410–sekitar 411",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Namun al-Buthy tidak melihat alasan kuat bahwa ayat-ayat ini menghapus ayat jihad defensif (QS al-Hajj: 39). Jihad disyariatkan untuk menegakkan kalimat Allah dan membangun masyarakat serta negara Islam; sarananya menurut kondisi, kadang nasihat dan bimbingan, kadang perang defensif, kadang perang ofensif sebagai puncak jihad, dan penilaiannya diserahkan kepada penguasa Muslim yang ikhlas. Pemakaian satu sarana sesuai maslahat bukan berarti penghapusan sarana yang lain.",
-    "hlm": "sekitar 411–sekitar 412"
+    "hlm": "sekitar 411–sekitar 412",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Haji Abu Bakar juga merupakan pengajaran tata cara haji kepada kaum Muslimin dan pendahuluan bagi haji yang dipimpin langsung oleh Rasulullah ﷺ (sebagian kalimat rusak).",
-    "hlm": "sekitar 412"
+    "hlm": "sekitar 412",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Kisah masjid dhirar adalah puncak makar munafik; bukan sekadar nifak, melainkan konspirasi terhadap kaum Muslimin, sehingga Nabi ﷺ mengambil tindakan tegas berdasarkan wahyu: membongkar kedok mereka lalu menghancurkan dan membakar bangunan yang mereka namai masjid padahal markas penghancuran.",
-    "hlm": "414"
+    "hlm": "414",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Hukum Islam terhadap munafik: tindakan diambil hanya berdasarkan lahiriah, sedangkan hakikat hati diserahkan kepada Allah; tetapi terhadap konspirasi dan makar yang membahayakan kaum Muslimin harus diambil tindakan tegas dan setiap perangkap mereka dihancurkan. Ini sesuai kebijakan Rasulullah ﷺ dan kesepakatan hampir semua imam.",
-    "hlm": "414–415"
+    "hlm": "414–415",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Tabiat nifak sama di setiap waktu dan tempat: menjilat penjajah asing untuk memerangi Islam, berpura-pura mengagumi Islam di hadapan kaum Muslimin, dan ketika berhasil membunuh para dai, mengklaim sedang memperbarui Islam dengan melenyapkan 'musuh Islam'.",
-    "hlm": "415"
+    "hlm": "415",
+    "tema": [
+     "politik",
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1469,11 +1765,19 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Penulis menilai Perang Tabuk sebagai titik balik: pengaruhnya terlihat dari semakin gencarnya utusan kabilah datang ke Madinah sesudahnya.",
-    "hlm": "537"
+    "hlm": "537",
+    "tema": [
+     "jihad",
+     "politik"
+    ]
    },
    {
     "teks": "Pengumuman pada haji 9 H dipandang penulis sebagai akhir era paganisme di Jazirah Arab.",
-    "hlm": "539"
+    "hlm": "539",
+    "tema": [
+     "akidah",
+     "ibadah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1546,23 +1850,40 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Pelajaran terpenting dari pengiriman para utusan: tanggung jawab menyebarkan dan memperjuangkan Islam adalah tanggung jawab seluruh kaum Muslimin di setiap zaman dan tempat. Tidak cukup menyatakan Islam dengan lisan, mengamalkan sebagian ajarannya, atau berpegang pada Islam untuk diri sendiri tanpa peduli pada orang lain.",
-    "hlm": "sekitar 431"
+    "hlm": "sekitar 431",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Para ulama dan empat imam sepakat bahwa dakwah di dalam dan di luar negeri kaum Muslimin adalah fardhu kifayah; bila jumlah dai yang diperlukan belum terpenuhi di suatu negeri, seluruh penduduknya berdosa. Jumhur berpendapat kewajiban ini atas laki-laki dan wanita, orang merdeka dan budak, selama mukallaf dan mampu, sesuai kemampuan dan sarana masing-masing.",
-    "hlm": "sekitar 431–432"
+    "hlm": "sekitar 431–432",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Wasiat kepada Mu'adz dan Abu Musa menunjukkan adab dai: mengutamakan taisir (memudahkan) daripada ta'sir dan tadhyiq (mempersulit dan mempersempit), lebih banyak tabsyir (kabar gembira) daripada ancaman yang disebut beliau tanfir (membuat orang lari dari Islam). Contoh penerapannya adalah dakwah bertahap: syahadat, lalu shalat, lalu zakat.",
-    "hlm": "432"
+    "hlm": "432",
+    "tema": [
+     "dakwah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Taisir dan tabsyir tidak boleh melampaui batas syariat: tidak berarti boleh mengubah sebagian hukum Islam demi kemudahan manusia, dan tidak berarti mengakui kemaksiatan, meskipun boleh memilih sarana untuk menolak kemaksiatan itu.",
-    "hlm": "432"
+    "hlm": "432",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Termasuk adab dai, dan juga adab imarah dan wilayah, adalah menghindari kezaliman, terutama dalam memungut harta orang tanpa hak. Karena Mu'adz memegang dua sifat sekaligus, dai dan penguasa, Nabi ﷺ memperingatkannya dengan keras tentang doa orang teraniaya.",
-    "hlm": "432"
+    "hlm": "432",
+    "tema": [
+     "politik",
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1666,43 +1987,76 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Sariyah ke kabilah-kabilah dan surat kepada para raja menandai periode baru. Sejak hijrah sampai Hudaibiyah dakwah bersifat defensif di samping tugas damai: beliau tidak pernah memulai serangan, dan tidak mengirim sariyah untuk mengajak kabilah masuk Islam lalu memeranginya bila menolak.",
-    "hlm": "332"
+    "hlm": "332",
+    "tema": [
+     "jihad",
+     "dakwah"
+    ]
    },
    {
     "teks": "Setelah Hudaibiyah dan aman dari gangguan Quraisy, beliau memasuki periode memerangi orang yang telah menerima dan memahami dakwah tetapi menolak karena sombong dan memusuhi. Menurut kitab, amal dan perkataan beliau pada periode ini menjadi hukum syar'i yang disepakati sampai hari kiamat.",
-    "hlm": "332"
+    "hlm": "332",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Penulis menolak pandangan bahwa jihad dalam syariat hanya untuk perang defensif dan membalas serangan, apalagi dengan dalih PBB sudah membela orang tertindas. Menurutnya pandangan itu lahir dari ketakutan negara-negara asing terhadap bangkitnya semangat jihad di hati kaum Muslimin.",
-    "hlm": "332–333"
+    "hlm": "332–333",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Hikmah periode ini dijelaskan dengan perbandingan: negara modern memaksa warganya tunduk pada sistemnya; maka masuk akal bila Allah, Pencipta manusia, berhak menuntut manusia tunduk pada hukum-Nya. Manusia diciptakan untuk menegakkan hukum Allah sebagai khalifah (al-Baqarah: 30), dan kedaulatan hanya milik Allah.",
-    "hlm": "333–334"
+    "hlm": "333–334",
+    "tema": [
+     "jihad",
+     "akidah"
+    ]
    },
    {
     "teks": "Namun kitab menegaskan bahwa dakwah damai dengan hikmah, diskusi, dan nasihat yang baik wajib didahulukan dalam waktu lama. Pemaksaan yang dimaksud hanya terhadap ateis, musyrik, dan penyembah berhala; Ahli Kitab tidak dipaksa kecuali untuk tunduk pada sistem masyarakat Islam, dengan harapan interaksi mereka dengan kaum Muslimin meluruskan aqidahnya.",
-    "hlm": "334"
+    "hlm": "334",
+    "tema": [
+     "dakwah",
+     "jihad"
+    ]
    },
    {
     "teks": "Pelajaran dari surat-surat: pertama, dakwah Nabi ﷺ untuk seluruh umat manusia, bersifat insani-menyeluruh tanpa unsur ras, bangsa, atau golongan; karena itu beliau menyurati semua pemimpin dunia, sebagaimana riwayat Anas tentang surat kepada Kisra, Kaisar, Najasyi, dan semua pemimpin.",
-    "hlm": "334"
+    "hlm": "334",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Kedua, sikap Heraklius dan pengikutnya menunjukkan kesombongan banyak Ahli Kitab terhadap kebenaran: agama dijadikan tradisi dan simbol fanatisme golongan. Heraklius tampak mencari kebenaran, tetapi ternyata hanya menguji rakyatnya demi mengukuhkan kekuasaannya.",
-    "hlm": "334–335"
+    "hlm": "334–335",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Ketiga, bolehnya memakai cincin perak dan mengukir nama di atasnya; sebagian ulama menganggap sunnah memakai cincin perak di jari kelingking sebagaimana dilakukan Nabi ﷺ.",
-    "hlm": "335"
+    "hlm": "335",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Keempat, kaum Muslimin harus menyiapkan sarana dakwah ke seluruh dunia, terutama penguasaan bahasa setiap kaum, sebagaimana enam utusan yang diberangkatkan dalam sehari masing-masing menguasai bahasa negeri yang dituju.",
-    "hlm": "335"
+    "hlm": "335",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Kelima, dengan memperhatikan skala prioritas, kaum Muslimin lebih dahulu memperbaiki diri dan menerapkan sistem Islam pada kehidupan mereka, baru kemudian berdakwah ke luar. Beliau mampu mengirim utusan jauh lebih awal, tetapi itu akan mengganggu kewajiban yang harus disempurnakan lebih dahulu; perbaikan internal adalah bagian besar dari dakwah karena manusia mencari teladan.",
-    "hlm": "335"
+    "hlm": "335",
+    "tema": [
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1944,11 +2298,18 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Penulis memandang dakwah sebagai prioritas dan tujuan perjuangan kaum Muslim, sehingga korespondensi dengan raja dibahas sebelum aktivitas militer.",
-    "hlm": "419"
+    "hlm": "419",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    },
    {
     "teks": "Penulis menilai peristiwa Dihyah dan Judzam terjadi sesudah Hudaibiyah dan menyalahkan mayoritas penulis maghazi yang menempatkannya sebelumnya.",
-    "hlm": "430"
+    "hlm": "430",
+    "tema": [
+     "metode"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2100,31 +2461,52 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Syarat pengembalian orang Quraisy yang masuk Islam terasa berat bagi para sahabat, terlebih saat Abu Jandal dikembalikan. Namun kisah Abu Bashir menunjukkan jalan keluar yang dijanjikan: syarat itu justru menjadi beban Quraisy sampai mereka sendiri meminta pembatalannya. Para sahabat pun sadar dan imannya kepada hikmah Ilahiah dan kenabian beliau makin mantap.",
-    "hlm": "sekitar 312–313"
+    "hlm": "sekitar 312–313",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Hukum 5: para ulama menjadikan Hudaibiyah dalil bolehnya perjanjian damai antara kaum Muslimin dan musuh untuk waktu tertentu, dengan atau tanpa ganti rugi yang diterima kaum Muslimin, sebab di Hudaibiyah mereka tidak menerima ganti rugi apa pun.",
-    "hlm": "sekitar 317"
+    "hlm": "sekitar 317",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Bila perdamaian mengharuskan kaum Muslimin membayar harta kepada musuh, menurut jumhur tidak boleh karena merendahkan martabat mereka dan tidak ada dalilnya, kecuali dalam darurat yang sangat, misalnya dikhawatirkan binasa atau ditawan, sebagaimana tawanan boleh menebus diri dengan harta.",
-    "hlm": "sekitar 317"
+    "hlm": "sekitar 317",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Hukum 6: asy-Syafi'i, Ahmad, dan sejumlah imam berpendapat perjanjian damai harus dibatasi waktunya dan tidak lebih dari sepuluh tahun, sesuai masa perjanjian Nabi ﷺ dengan Quraisy.",
-    "hlm": "sekitar 317"
+    "hlm": "sekitar 317",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Hukum 7: syarat perjanjian ada yang sah dan ada yang batil. Yang sah adalah yang tidak bertentangan dengan nash, seperti musuh membayar harta, atau musuh mengembalikan orang Muslim yang datang kepada mereka atau menjamin keamanannya. Para imam menyepakati syarat terakhir, kecuali asy-Syafi'i yang mensyaratkan orang itu punya keluarga yang melindunginya di tengah kaum kafir.",
-    "hlm": "sekitar 317"
+    "hlm": "sekitar 317",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Syarat yang batil adalah yang bertentangan dengan hukum syariat, seperti mengembalikan perempuan muslimah atau maharnya kepada musuh, atau menyerahkan sebagian senjata atau harta kaum Muslimin. Dasarnya sikap Nabi ﷺ yang tidak mengembalikan perempuan muslimah, dan larangan tegas al-Qur'an.",
-    "hlm": "sekitar 317–318"
+    "hlm": "sekitar 317–318",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Apakah itu berarti beliau mengingkari janji? Kitab menjawab: naskah perjanjian tidak tegas menyebut perempuan, bahkan mungkin hanya berlaku bagi laki-laki. Lagi pula tindakan Nabi ﷺ baru menjadi hukum setelah dikukuhkan al-Qur'an, dan al-Qur'an mengakui semua butir perjanjian kecuali pengembalian perempuan muslimah, seandainya pun butir itu termasuk.",
-    "hlm": "318"
+    "hlm": "318",
+    "tema": [
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2350,19 +2732,33 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Penulis menilai perjanjian Hudaibiyah, walau tampak lemah, adalah kemenangan besar: pengakuan Quraisy atas kekuatan Muslim, lepasnya klaim kepemimpinan Quraisy (klausul 3), berakhirnya perang yang dimulai Quraisy (klausul 2), dan terbatasnya penghalangan ke Masjidil Haram hanya setahun (klausul 1).",
-    "hlm": "412–413"
+    "hlm": "412–413",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Tujuan perang dalam Islam menurut penulis adalah kebebasan beragama, bukan harta atau pemaksaan; kebebasan yang dibuka perjanjian ini melipatgandakan jumlah kaum Muslim.",
-    "hlm": "412–413"
+    "hlm": "412–413",
+    "tema": [
+     "jihad",
+     "politik"
+    ]
    },
    {
     "teks": "Klausul 4 yang tampak menguntungkan Quraisy justru menunjukkan ketakutan mereka, dan dalam praktik (kisah Abu Bashir) berbalik merugikan Quraisy sendiri hingga mereka yang memintanya dihapus.",
-    "hlm": "414, 417"
+    "hlm": "414, 417",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Kemurungan sahabat timbul karena perasaan mendahului pemikiran tentang dampak; jawaban Abu Bakar yang sama persis dengan jawaban Nabi ﷺ menunjukkan keteguhannya.",
-    "hlm": "414–415"
+    "hlm": "414–415",
+    "tema": [
+     "akidah",
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2526,51 +2922,91 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Tsaqif yang dahulu menyambut Rasulullah ﷺ di Thaif dengan penolakan, lemparan batu, dan hinaan kini datang masuk Islam dengan jujur dan taat. Ini bukti sabda beliau kepada Zaid bin Haritsah dalam perjalanan pulang dari Thaif bahwa Allah akan memberi jalan keluar, membela agama-Nya, dan memenangkan Nabi-Nya.",
-    "hlm": "sekitar 418–419"
+    "hlm": "sekitar 418–419",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Tidak ada dendam dalam diri Nabi ﷺ: ketika mengepung Thaif beliau justru mendoakan hidayah bagi Tsaqif. Ketika utusan mereka datang, Abu Bakar dan al-Mughirah berlomba menyampaikan kabar gembira itu, beliau menyambut dengan ceria dan memberikan seluruh waktunya untuk mengajar mereka.",
-    "hlm": "419"
+    "hlm": "419",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Menurut al-Buthy itu tabiat kenabian, bukan tabiat manusia biasa yang memperjuangkan ideologi: sasaran satu-satunya adalah dakwah diterima dan Allah ridha. Islam tidak mengenal dendam; ia memerintahkan jihad tanpa kebencian, membangun kekuatan tanpa kesombongan, mengajak kasih sayang tanpa merendahkan diri. Kedatangan utusan adalah pemenuhan janji kemenangan dari Allah.",
-    "hlm": "sekitar 420"
+    "hlm": "sekitar 420",
+    "tema": [
+     "akhlak",
+     "akidah"
+    ]
    },
    {
     "teks": "Pertama: boleh menempatkan orang musyrik di masjid bila diharapkan keislamannya, seperti beliau menerima utusan Tsaqif dan utusan Nasrani di masjid. Az-Zarkasyi: ar-Rafi'i dan an-Nawawi membolehkan orang kafir masuk masjid selain Masjidil Haram dengan syarat tidak dilarang dalam perjanjian dzimmah, yang mengizinkan seorang Muslim mukallaf yang layak, dan tujuannya mendengar Al-Qur'an, belajar Islam, diharapkan masuk Islam, atau keperluan serupa. Ada ulama (al-Qadhi Abu 'Ali al-Fariqi) yang tidak membolehkan bila keislamannya tidak diharapkan.",
-    "hlm": "sekitar 420–sekitar 421"
+    "hlm": "sekitar 420–sekitar 421",
+    "tema": [
+     "ibadah",
+     "dakwah"
+    ]
    },
    {
     "teks": "Menurut ar-Raudhah, orang kafir tidak diizinkan masuk masjid untuk tidur, makan, dan sejenisnya; al-Fariqi juga tidak membolehkan untuk mempelajari matematika atau bahasa; kebolehan itu bersyarat tidak membahayakan masjid, tidak membawa najis, dan tidak mengganggu orang shalat. Al-Buthy menambahkan: fitnah dari wanita kafir berpakaian ketat lebih berbahaya, sehingga mereka harus dilarang masuk masjid sekadar melihat seni bangunan dan hiasannya.",
-    "hlm": "sekitar 421"
+    "hlm": "sekitar 421",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Kedua: perlakuan baik terhadap para utusan dan orang yang meminta keamanan (musta'min). Utusan datang mewakili kaumnya, biasanya beberapa orang; musta'min datang sendiri mencari keamanan sambil mempelajari Islam. Allah memerintahkan melindunginya lalu mengantarkannya ke tempat aman (QS at-Taubah: 6), dan hukum ini berlaku pula bagi utusan.",
-    "hlm": "sekitar 421"
+    "hlm": "sekitar 421",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Ketiga: yang berhak memimpin adalah orang yang paling mengerti Al-Qur'an; karena itu beliau mengangkat 'Utsman bin Abil 'Ash, yang dalam waktu singkat menjadi yang paling paham Kitab Allah di antara kawan-kawannya. Imarah dan wilayah adalah tanggung jawab keagamaan untuk menegakkan pemerintahan dan masyarakat Islam.",
-    "hlm": "sekitar 421–422"
+    "hlm": "sekitar 421–422",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Keempat: wajib menghancurkan berhala secara mutlak, disembah atau tidak, berdasarkan keumuman dalil dan perintah beliau menghancurkan patung yang dikeluarkan dari Ka'bah padahal tidak disembah. Ini juga menunjukkan haramnya membuat patung dalam berbagai bentuk dan memilikinya dengan alasan apa pun.",
-    "hlm": "422"
+    "hlm": "422",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Para utusan secara umum dua kelompok: utusan kaum musyrik, yang kebanyakan masuk Islam dan pulang membawa tauhid kepada kaumnya; dan utusan Ahli Kitab, yang kebanyakan tetap pada agama Yahudi atau Nasrani.",
-    "hlm": "422"
+    "hlm": "422",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Kisah 'Adi dibahas khusus karena mengandung pelajaran dasar akidah dan gambaran jelas pribadi Nabi ﷺ: bersih dari ambisi kekuasaan, kerajaan, dan kesombongan. Beliau tidak pernah berbeda dari para sahabat dalam majelis, pola hidupnya tidak melebihi orang fakir, dan tidak berpangku tangan saat sahabat bekerja. Kesederhanaan rumah beliau menjadi jawaban bagi yang menuduh beliau berdakwah demi kekuasaan dan harta.",
-    "hlm": "425–426"
+    "hlm": "425–426",
+    "tema": [
+     "akidah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Ramalan beliau kepada 'Adi terbukti: di masa 'Umar bin 'Abdul 'Aziz petugas zakat di Afrika tidak menemukan orang yang berhak menerima, lalu harta itu dipakai membeli budak untuk dimerdekakan; keamanan menyebar sehingga orang melintas tanpa takut selain kepada Allah dan serigala atas kambingnya; dan istana Babilonia jatuh ke tangan kaum Muslimin.",
-    "hlm": "427"
+    "hlm": "427",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "'Adi mendapatkan tanda kenabian dalam gaya hidup beliau, dalam ucapan beliau, lalu dalam peristiwa sejarah yang membuktikannya. Orang berakal yang bebas berpikir pasti menerima kebenaran Islam meski melalui perjalanan berat; yang dikuasai hawa nafsu dan kebencian tidak dapat lepas dari kebatilan (QS Fushshilat: 5).",
-    "hlm": "427–428"
+    "hlm": "427–428",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2829,15 +3265,26 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-4"]=[
   "pelajaran": [
    {
     "teks": "Penulis menilai Fathu Makkah dan Tabuk sebagai pembalik keadaan yang membuat bangsa Arab menentukan sikap kepada Islam, terlihat dari lonjakan jumlah pasukan 10.000 → 30.000 → 144.000 jamaah haji.",
-    "hlm": "543–544"
+    "hlm": "543–544",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    },
    {
     "teks": "Penulis membedakan keislaman orang pedalaman yang mengekor pemimpin dari keislaman masyarakat kota yang lebih kokoh, dengan dasar QS At-Taubah: 97–99.",
-    "hlm": "556–557"
+    "hlm": "556–557",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Keberhasilan dakwah digambarkan sebagai kesatuan bangsa Arab, kesatuan manusia, dan keadilan sosial yang belum pernah ada dalam sejarah.",
-    "hlm": "559–560"
+    "hlm": "559–560",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [

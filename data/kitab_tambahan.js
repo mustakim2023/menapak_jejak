@@ -5,7 +5,7 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["kitab_tambahan"]=[
   "penulis": "Syaikh Shafiyyurrahman al-Mubarakfuri",
   "edisi": "Terjemahan Kathur Suhardi. Pustaka Al-Kautsar, Jakarta. Cetakan pertama Agustus 1997, cetakan ke-37 Agustus 2012. xxxii + 600 halaman. Edisi asli: Darussalam, Riyadh, cetakan pertama 1414 H.",
   "cara_rujuk": "Ar-Rahiq, hlm. N = halaman cetak edisi di atas (halaman PDF = halaman cetak + 33).",
-  "status": "Sudah dibaca utuh (600 halaman cetak) dan dipetakan ke 63 bab.",
+  "status": "Sudah dibaca utuh (600 halaman cetak) dan dipetakan ke 64 bab.",
   "latar": "Karya ini juara pertama lomba penulisan sirah Rabithah al-'Alam al-Islami yang diumumkan pada Mu'tamar Sirah Nabawiyah di Pakistan, Rabi'ul Awwal 1396 H; hadiah diserahkan di Makkah 12 Rabi'ul Awwal 1399 H (Sambutan Sekjen Rabithah, hlm. xiii–xvi). Penulis menyatakan sengaja menulis dengan ketebalan sedang dan tidak banyak menyertakan dalil (Pengantar Penulis, hlm. xi–xii).",
   "pola": [
    "Susunan: kronologis dari keadaan bangsa Arab sebelum Islam sampai wafat, lalu dua bab penutup (rumah tangga Nabi ﷺ, sifat dan akhlak). Masa Makkah dibagi menjadi tiga tahapan dakwah (sembunyi-sembunyi, terang-terangan, di luar Makkah), masa Madinah juga dibagi tahapan (hlm. 72–73, 200, 418, 505).",
@@ -207,6 +207,12 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["kitab_tambahan"]=[
     "bab": 39,
     "halaman": "200–209",
     "butir": 18,
+    "beda": 0
+   },
+   {
+    "bab": 45,
+    "halaman": "465-467",
+    "butir": 13,
     "beda": 0
    },
    {

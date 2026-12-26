@@ -34,7 +34,11 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
   "pelajaran": [
    {
     "teks": "Kajian sirah pada hakikatnya menampakkan seluruh aspek kemanusiaan itu sekaligus, terhimpun dalam satu teladan yang paling sempurna; karena itulah Allah menjadikan beliau teladan bagi seluruh manusia.",
-    "hlm": "4"
+    "hlm": "4",
+    "tema": [
+     "metode",
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [],
@@ -180,11 +184,17 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
   "pelajaran": [
    {
     "teks": "Pilihan Allah atas Jazirah Arab bukan karena alasan kemudahan semata, tetapi agar mukjizat kenabian dan syariat Islam tampak jelas dan tidak tercampur dengan dakwah buatan manusia; penulis memandangnya sebagai rahmat besar bagi hamba-hamba-Nya.",
-    "hlm": "12"
+    "hlm": "12",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Peradaban dan kebudayaan hanya menjadi sarana kebahagiaan bila pemegangnya memiliki pemikiran yang benar, dan pemikiran yang benar hanya diperoleh lewat wahyu Ilahi.",
-    "hlm": "9"
+    "hlm": "9",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -401,11 +411,18 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
   "pelajaran": [
    {
     "teks": "Letak geografis Jazirah Arab dipandang penulis sebagai faktor penting: gurun menjadi benteng kemerdekaan, sementara posisinya di persimpangan benua membuatnya menjadi titik temu perdagangan, peradaban, dan agama.",
-    "hlm": "1–2"
+    "hlm": "1–2",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    },
    {
     "teks": "Penulis menilai kondisi politik sekitar jazirah sebagai garis menurun: penindasan rakyat oleh penguasa diktator dan perpecahan kabilah tanpa sandaran bersama — gambaran keadaan yang kemudian diubah oleh Islam.",
-    "hlm": "21–22"
+    "hlm": "21–22",
+    "tema": [
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -650,11 +667,17 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
   "pelajaran": [
    {
     "teks": "Penulis menilai pembagian jabatan Quraisy sebagai bentuk pemerintahan kecil yang bermusyawarah, dengan pembatasan jabatan yang menyerupai parlemen modern.",
-    "hlm": "20"
+    "hlm": "20",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Dari kisah penyembelihan dan kelahiran Ishaq, penulis menarik kesimpulan kronologis: peristiwa penyembelihan terjadi sebelum Ishaq lahir, karena kabar gembira kelahiran Ishaq datang sesudahnya.",
-    "hlm": "5–6"
+    "hlm": "5–6",
+    "tema": [
+     "metode"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -797,11 +820,17 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
   "pelajaran": [
    {
     "teks": "Hubungan Islam dengan masa jahiliyah menjelaskan mengapa Rasulullah ﷺ menetapkan sebagian tradisi dan prinsip yang sudah dikenal bangsa Arab, sekaligus menghapus dan memerangi yang lain: yang ditetapkan adalah sisa millah Ibrahim, yang dihapus adalah tambahan syirik.",
-    "hlm": "26"
+    "hlm": "26",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Penulis mengingatkan pembaca agar menilai sejauh mana metodologi dan objektivitas kajian orientalis yang diagungkan sebagian orang, dengan contoh pemalsuan kutipan oleh Gibb; orang yang mendahulukan hawa nafsu di atas akidah membelenggu akalnya sendiri.",
-    "hlm": "22; 26"
+    "hlm": "22; 26",
+    "tema": [
+     "metode"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -971,7 +1000,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
   "pelajaran": [
    {
     "teks": "Penulis menegaskan bahwa kemusyrikan Arab tumbuh dari anggapan 'inovasi baik' yang dikira tidak mengubah agama Ibrahim, dan bahwa semua agama yang ada saat itu telah menyimpang, sehingga dunia Arab membutuhkan risalah baru.",
-    "hlm": "24, 31–32"
+    "hlm": "24, 31–32",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1155,11 +1187,18 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
   "pelajaran": [
    {
     "teks": "Penulis berpendapat akhlak-akhlak terpuji ini, ditambah letak geografis Jazirah Arab, menjadi sebab bangsa Arab dipilih mengemban risalah yang menyeluruh; akhlak itu berharga dan bermanfaat luas bila diperbaiki — dan itulah tugas Islam.",
-    "hlm": "39"
+    "hlm": "39",
+    "tema": [
+     "akhlak",
+     "dakwah"
+    ]
    },
    {
     "teks": "Menurut penulis, akhlak paling menonjol setelah memenuhi janji adalah kemuliaan jiwa dan pantang mundur, karena kejahatan tidak dapat disingkirkan dan keadilan tidak dapat ditegakkan tanpa kekuatan dan tekad seperti itu.",
-    "hlm": "39"
+    "hlm": "39",
+    "tema": [
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1271,11 +1310,17 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
   "pelajaran": [
    {
     "teks": "Penulis memandang Peristiwa Gajah sebagai pembuka yang disiapkan Allah bagi Nabi ﷺ dan Bait-Nya: Baitul Maqdis pernah dikuasai musuh walau penduduknya muslim (Bukhtanashar 587 SM, Romawi 70 M), tetapi Ka'bah tidak pernah dikuasai orang Nasrani walau penduduknya musyrik.",
-    "hlm": "45"
+    "hlm": "45",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Peristiwa itu mengalihkan perhatian dua kekuatan dunia (Persia dan Romawi) ke Baitullah; bila kemudian muncul nubuwah dari penduduknya, itulah inti yang dituju peristiwa ini, sekaligus menjelaskan hikmah pertolongan Allah atas orang musyrik melawan orang beriman di luar hukum sebab-akibat.",
-    "hlm": "45"
+    "hlm": "45",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [

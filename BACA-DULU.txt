@@ -1,9 +1,9 @@
 قُطُوفٌ مِنْ كُتُبِ السِّيرَةِ النَّبَوِيَّةِ
-Memetik Hikmah dari Kitab-Kitab Sirah, versi 5.3 (26 Desember 2026)
+Memetik Hikmah dari Kitab-Kitab Sirah, versi 6.0 (26 Desember 2026)
 Disusun oleh مُسْتَقِيمٌ الْبَرْبَاسِيُّ
 
 Cara membuka di laptop:
-1. Pastikan folder ini utuh: index.html, app.js, halaman.js, halaman.css, satu-layar.css, tambahan.css, folder data, dan folder gambar.
+1. Pastikan folder ini utuh: index.html, app.js, halaman.js, halaman.css, satu-layar.css, tambahan.css, v6.css, folder data, dan folder gambar.
 2. Klik dua kali index.html (buka dengan Chrome atau Edge).
 
 Isi versi ini:
@@ -17,3 +17,10 @@ Isi versi ini:
 - Simulasi Perang Badar (35 kejadian, denah skematis, atas = utara). Perang lain menunggu persetujuan.
 
 Font dimuat dari internet. Tanpa internet, huruf tetap tampil dengan font bawaan komputer.
+- Baru di 6.0: susunan baru dengan enam pintu masuk di menu atas (Baca, Jalur Tahapan, Peristiwa dan Peta, Tokoh dan Tempat, Pelajaran, Sumber) dan pencarian seluruh isi.
+- Setiap bab punya tujuh lapisan: Sekilas, Kisah Bertahap, Data dari Kitab, Kata Kitab-kitab, Pelajaran dan Fiqh, Perbedaan Riwayat, serta Tokoh, Tempat, Rujukan (dan pilihan Semua). Isi bab dari kompilasi tidak diubah, hanya ditempatkan di lapisan.
+- Kisah per adegan untuk 16 peperangan dan pengiriman pasukan, lengkap dengan Tambahan Keterangan dari transkrip kajian.
+- Halaman Pelajaran dan Fiqh: 692 butir dari Ar-Rahiq dan al-Buthy dalam 8 tema.
+- Jalur Tahapan menurut pembagian Ar-Rahiq al-Makhtum (hlm. 72, 200, 418, 504).
+- Baca Ar-Rahiq dan al-Buthy dari awal menurut urutan halaman kitab.
+- Halaman awal tidak diubah dan tetap pas satu layar.

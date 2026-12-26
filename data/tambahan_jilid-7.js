@@ -127,11 +127,18 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-7"]=[
   "pelajaran": [
    {
     "teks": "Kitab menyimpulkan bahwa kesempurnaan akhlak beliau menjadi sebab hati manusia tertarik, orang yang keras menjadi lunak, dan manusia masuk Islam berbondong-bondong.",
-    "hlm": "595"
+    "hlm": "595",
+    "tema": [
+     "akhlak",
+     "dakwah"
+    ]
    },
    {
     "teks": "Kitab menegaskan hakikat sifat beliau tidak dapat diketahui sepenuhnya; uraian yang ada hanya sebagian kecil.",
-    "hlm": "595"
+    "hlm": "595",
+    "tema": [
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -275,15 +282,26 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-7"]=[
   "pelajaran": [
    {
     "teks": "Kitab menilai kekalahan di Uhud dan Hunain bukan karena kesalahan kepemimpinan Rasulullah ﷺ, melainkan karena kelemahan atau pembangkangan sebagian pasukan, dan justru menampakkan kecakapan beliau membalik keadaan.",
-    "hlm": "540"
+    "hlm": "540",
+    "tema": [
+     "jihad",
+     "politik"
+    ]
    },
    {
     "teks": "Kitab menganalisis buah peperangan beliau dari sisi non-militer: keamanan, dakwah, penyaringan kaum munafik, kaderisasi panglima, dan pemecahan masalah ekonomi kaum Muhajirin.",
-    "hlm": "540–541"
+    "hlm": "540–541",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Kitab menekankan perubahan tujuan dan etika perang dari pola jahiliah menjadi jihad yang terikat aturan dan bertujuan kemaslahatan menyeluruh.",
-    "hlm": "541–542"
+    "hlm": "541–542",
+    "tema": [
+     "jihad",
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -322,27 +340,47 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-7"]=[
   "pelajaran": [
    {
     "teks": "Sifat paling menonjol dalam hidup beliau adalah kenabian, yang termasuk nilai gaib di luar ukuran empiris. Menolak mukjizat dari hidup beliau berarti menghancurkan makna kenabian dan pada akhirnya menolak agama, walau sebagian orientalis tidak menyatakan kesimpulan itu dan cukup dengan 'muqaddimah' berupa pujian atas kejeniusan dan keberanian beliau.",
-    "hlm": "sekitar 125"
+    "hlm": "sekitar 125",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Sebagian lain menyatakannya terang-terangan karena kebencian, seperti Dr. Syibli Syamil yang menyebut keimanan para pemeluk agama sebagai iman kepada mukjizat yang mustahil. Karena dasar agama sudah mereka tolak, tidak ada gunanya membahas sikap mereka terhadap mukjizat.",
-    "hlm": "sekitar 125–126"
+    "hlm": "sekitar 125–126",
+    "tema": [
+     "akidah",
+     "metode"
+    ]
    },
    {
     "teks": "Mukjizat beliau sampai kepada kita dengan sanad shahih dan mutawatir yang mencapai tingkat pasti, sehingga tidak dapat ditolak begitu saja. Para penolaknya menghindari hadits-hadits ini agar 'teori' mereka selamat; kitab menyebut contoh penulis buku Hayatu Muhammad.",
-    "hlm": "sekitar 126–127"
+    "hlm": "sekitar 126–127",
+    "tema": [
+     "akidah",
+     "metode"
+    ]
    },
    {
     "teks": "Ketiga: mukjizat sebenarnya makna nisbi. Dalam istilah umum mukjizat adalah perkara luar biasa, padahal 'kebiasaan' berubah menurut zaman, budaya, dan ilmu. Yang benar, yang biasa dan yang luar biasa pada dasarnya sama-sama mukjizat: galaksi, planet, gaya tarik, peredaran darah, ruh, dan manusia sendiri; kitab menukil Chateaubriand yang menyebut manusia 'makhluk metafisik'.",
-    "hlm": "sekitar 127"
+    "hlm": "sekitar 127",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Manusia lupa sisi mukjizat alam karena terbiasa, lalu menjadikan hal yang mengejutkan sebagai ukuran iman. Pencipta seluruh alam tidak kesulitan menambah mukjizat atau mengubah sebagian sistemnya; kitab menukil seorang orientalis (terbaca 'William Johns') dengan makna serupa, dan analogi: orang yang menolak mukjizat akan lebih keras menolak gambaran adanya alam seandainya alam belum ada.",
-    "hlm": "sekitar 127–128"
+    "hlm": "sekitar 127–128",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Mukjizat Isra' tidak jauh berbeda dari mukjizat alam semesta dan kehidupan: bila setiap fenomena alam dapat diterima akal, mukjizat ini pun semestinya dapat diterima.",
-    "hlm": "130"
+    "hlm": "130",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -419,7 +457,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-7"]=[
   "pelajaran": [
    {
     "teks": "Para nabi tidak pernah berbeda dalam risalah akidah; perpecahan agama lahir dari Ahli Kitab sendiri karena kedengkian, bukan dari ajaran nabi mereka.",
-    "hlm": "18"
+    "hlm": "18",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [],

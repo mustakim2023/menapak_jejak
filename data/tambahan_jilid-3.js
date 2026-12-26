@@ -46,35 +46,61 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Hadits permulaan wahyu adalah asas seluruh hakikat agama; meyakininya syarat mutlak untuk meyakini semua berita gaib dan syariat yang dibawa Nabi ﷺ, karena wahyu satu-satunya pembeda antara orang yang membuat syariat dengan akalnya dan orang yang menyampaikan syariat dari Rabbnya tanpa mengubah.",
-    "hlm": "sekitar 57"
+    "hlm": "sekitar 57",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Karena itu musuh Islam berusaha menafsirkan wahyu secara palsu: sebagai ilham atau intuisi, hasil renungan panjang yang perlahan membentuk akidah untuk melawan paganisme, pelajaran dari pendeta Bahira, bahkan penyakit saraf atau ayan. Rincian cara turunnya wahyu dalam hadits shahih justru menjawab semua tuduhan itu.",
-    "hlm": "sekitar 57"
+    "hlm": "sekitar 57",
+    "tema": [
+     "akidah",
+     "metode"
+    ]
    },
    {
     "teks": "Munculnya Jibril secara nyata di hadapan beliau dan perintah \"Bacalah\" menunjukkan wahyu bukan urusan batin pribadi, melainkan penerimaan kebenaran dari luar diri (haqiqah kharijiyah); dekapan tiga kali menegaskannya.",
-    "hlm": "58"
+    "hlm": "58",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Rasa takut dan cemas beliau sampai memutus khalwah adalah bukti bahwa beliau tidak pernah mengharapkan atau membayangkan risalah itu sebelumnya; orang yang perlahan merenungkan akidah tidak akan terkejut ketakutan, dan rasa takut yang menggigilkan tubuh tidak bisa dibuat-buat.",
-    "hlm": "58–59"
+    "hlm": "58–59",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Kekhawatiran beliau bahwa yang dilihatnya jin, dan Allah tidak langsung menenangkannya dengan kabar bahwa itu Jibril, menampakkan pemisahan total antara kepribadian beliau sebelum dan sesudah bi'tsah, serta bahwa akidah dan syariat Islam tidak pernah \"diolah\" di kepala beliau. Diilhamkannya Khadijah membawa beliau kepada Waraqah adalah penegasan lain bahwa yang datang adalah wahyu seperti kepada nabi-nabi sebelumnya.",
-    "hlm": "59"
+    "hlm": "59",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Terhentinya wahyu sekitar enam bulan atau lebih adalah bantahan paling tepat bagi orientalis yang menganggap wahyu produk renungan: beliau sampai cemas, khawatir dimurkai Allah, dan (menurut riwayat Bukhari) terdetik ingin menjatuhkan diri dari gunung, sampai malaikat muncul lagi di antara langit dan bumi menyatakan beliau utusan Allah, lalu turun al-Muddatstsir: 1–2.",
-    "hlm": "59–60"
+    "hlm": "59–60",
+    "tema": [
+     "akidah",
+     "metode"
+    ]
    },
    {
     "teks": "Bila ditanya mengapa para sahabat tidak melihat malaikat: keberadaan sesuatu tidak disyaratkan terlihat, karena penglihatan manusia terbatas; Allah mampu memberi seseorang kemampuan melihat yang tak dilihat orang lain. Penulis mengutip Malik bin Nabi tentang buta warna dan cahaya inframerah serta ultraungu yang tak terlihat mata.",
-    "hlm": "sekitar 60"
+    "hlm": "sekitar 60",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Kesinambungan wahyu sesudahnya juga membuktikan kebenarannya: (1) beliau membedakan al-Qur'an dari hadits, memerintahkan Al-Qur'an segera dicatat sedangkan hadits cukup dihafal, dan melarang mencampur keduanya; (2) beliau sering ditanya lalu menunggu sampai ayat turun, dan kadang ayat turun menegur atau mengoreksi tindakan beliau; (3) beliau ummi sehingga tak mungkin mengetahui lewat meditasi kisah-kisah seperti Yusuf, ibu Musa, dan Fir'aun (al-'Ankabut: 48); (4) kejujuran beliau 40 tahun di tengah kaumnya meyakinkan kejujurannya terhadap dirinya sendiri, dan Yunus: 94 seolah jawaban atas penelitian awal beliau tentang wahyu, sehingga beliau bersabda tidak ragu dan tidak akan bertanya.",
-    "hlm": "60–62"
+    "hlm": "60–62",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -235,11 +261,17 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Penulis memandang pilihan menyendiri sebagai bagian dari ketentuan Allah untuk menyiapkan beliau menerima risalah: jiwa yang akan diarahkan kepada urusan besar perlu dikosongkan sejenak dari kesibukan dunia dan kebisingan manusia (mengutip Fi Zhilal Al-Qur'an).",
-    "hlm": "61–62"
+    "hlm": "61–62",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Penantian wahyu setelah terputus dinilai penulis (mengikuti Ibnu Hajar) sebagai sebab keteguhan hati beliau ketika wahyu datang lagi.",
-    "hlm": "67"
+    "hlm": "67",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -389,43 +421,80 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Kerahasiaan dakwah di tahun-tahun pertama bukan karena Nabi ﷺ takut atas dirinya. Sejak diperintah berdakwah (awal surat al-Muddatstsir) beliau sadar dirinya utusan Allah dan yakin Allah melindunginya. Seandainya diperintah terang-terangan sejak hari pertama, beliau tidak akan menundanya sedetik pun walau berisiko mati.",
-    "hlm": "sekitar 67"
+    "hlm": "sekitar 67",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Allah mengilhamkan kepada beliau (ilham bagi Nabi ﷺ termasuk semacam wahyu) agar memulai secara rahasia dan hanya kepada orang yang diyakini akan menerima. Ini pelajaran bagi para da'i untuk merencanakan dengan cermat dan menyiapkan sarana, dengan syarat tidak mengurangi tawakal dan tidak menganggap sarana sebagai penentu utama.",
-    "hlm": "sekitar 67"
+    "hlm": "sekitar 67",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Cara dakwah pada tahap ini termasuk siyasah syar'iyyah beliau sebagai imam, bukan bagian tugas tabligh sebagai Nabi. Karena itu pemimpin dakwah di setiap masa boleh luwes (rahasia atau terang, lunak atau keras) sesuai keadaan, dalam batas empat tahapan yang ditunjukkan sirah, selama menimbang kemaslahatan kaum Muslimin dan dakwah.",
-    "hlm": "sekitar 67"
+    "hlm": "sekitar 67",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    },
    {
     "teks": "Jumhur fuqaha sepakat: bila kaum Muslimin sedikit atau lemah sehingga diduga keras akan dibunuh musuh tanpa hasil, didahulukan kemaslahatan menjaga jiwa. Al-'Izz bin 'Abdussalam menyatakan haram berperang dalam keadaan itu karena hanya membawa kerugian dan menyenangkan orang kafir.",
-    "hlm": "sekitar 68"
+    "hlm": "sekitar 68",
+    "tema": [
+     "dakwah",
+     "jihad"
+    ]
    },
    {
     "teks": "Penulis menambahkan: mendahulukan jiwa di sini hanya tampak lahiriah, hakikatnya juga demi agama, karena keselamatan mereka memungkinkan jihad di medan lain. Kesimpulannya: wajib berdamai atau merahasiakan dakwah bila menampakkannya membahayakan; tidak boleh merahasiakan bila terang-terangan mungkin dan berfaidah; tidak boleh berdamai dengan pihak zalim atau berhenti memerangi mereka bila kekuatan dan sarana sudah cukup.",
-    "hlm": "sekitar 68"
+    "hlm": "sekitar 68",
+    "tema": [
+     "dakwah",
+     "jihad"
+    ]
    },
    {
     "teks": "Hikmah pengikut awal kebanyakan orang lemah: ini hasil alami dakwah para nabi. Kaum Nuh mengejek pengikutnya sebagai orang hina (Hud: 27); pengikut Musa yang ditindas diwariskan negeri (al-A'raf: 137); di kaum Tsamud hanya orang lemah yang beriman kepada Shalih (al-A'raf: 75–76).",
-    "hlm": "sekitar 68"
+    "hlm": "sekitar 68",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Hakikat agama semua nabi adalah menolak kekuasaan manusia atas manusia dan kembali kepada kekuasaan Allah semata. Karena itu penolakan datang dari yang mengaku berdaulat, sedang kaum tertindas menyambutnya. Contohnya dialog Rub'i bin 'Amir dengan Rustum, panglima Persia, pada perang al-Qadisiyah: kaum Muslimin datang untuk mengeluarkan manusia dari penyembahan manusia kepada penyembahan Allah.",
-    "hlm": "69"
+    "hlm": "69",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Ucapan Rub'i bahwa kaum Muslimin tidak saling memperbudak membuat orang-orang tertindas di barisan Rustum membenarkannya, sedang para pemimpin merasa tersambar, salah seorang berkata ia melontarkan ucapan yang dirindukan budak-budak mereka.",
-    "hlm": "70"
+    "hlm": "70",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Bukan berarti keislaman kaum lemah sekadar keinginan bebas dari tiran. Tokoh dan kaum lemah sama-sama tahu kejujuran Nabi ﷺ; para elite terhalang gengsi kepemimpinan (contoh paling nyata Abu Thalib), sedang kaum lemah tidak terhalang apa pun. Iman kepada uluhiyah Allah menumbuhkan 'izzah dan menghapus rasa gentar kepada selain-Nya.",
-    "hlm": "70"
+    "hlm": "70",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Bantahan atas tuduhan musuh Islam bahwa dakwah ini lahir dari ilham lingkungan Arab: seandainya begitu, hasil tiga tahun tidak hanya sekitar empat puluh orang yang kebanyakan fakir dan budak, sebagian bahkan dari bangsa asing seperti Shuhaib ar-Rumi dan Bilal al-Habsyi. Justru lingkungan Arab yang kemudian memaksa beliau hijrah dan pengikutnya ke Habasyah.",
-    "hlm": "70–sekitar 71"
+    "hlm": "70–sekitar 71",
+    "tema": [
+     "akidah",
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -593,15 +662,25 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Perintah-perintah dalam awal Al-Muddatstsir tampak sederhana tetapi berat pengamalannya dan besar pengaruhnya; isinya sudah mencakup materi dakwah dan tabligh.",
-    "hlm": "70"
+    "hlm": "70",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Pemberian peringatan menuntut adanya hari pembalasan di luar kehidupan dunia, yaitu Hari Kiamat; karena itu iman kepada akhirat menjadi bagian pokok dakwah.",
-    "hlm": "70"
+    "hlm": "70",
+    "tema": [
+     "akidah",
+     "dakwah"
+    ]
    },
    {
     "teks": "Merahasiakan keislaman dan pertemuan di Darul Arqam dinilai sebagai langkah bijak, sebab bentrokan fisik yang berulang dapat menghancurkan kaum Muslimin yang masih sedikit.",
-    "hlm": "96–97"
+    "hlm": "96–97",
+    "tema": [
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -743,51 +822,90 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Pertama: dakwah terang-terangan mengejutkan Quraisy dengan sesuatu yang asing sama sekali, tampak dari reaksi Abu Lahab dan kesepakatan para tokoh memusuhi beliau. Ini cukup menjawab orang yang menggambarkan Islam sebagai buah nasionalisme Arab; tuduhan itu dilontarkan demi tujuan, bukan karena benar.",
-    "hlm": "sekitar 74"
+    "hlm": "sekitar 74",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Kedua: perintah khusus memperingatkan kerabat setelah perintah tabligh umum mengisyaratkan tingkatan tanggung jawab: terhadap diri sendiri; terhadap keluarga dan kerabat, kewajiban setiap Muslim yang sifatnya sama dengan dakwah Rasul kepada kaumnya, bahkan wajib 'memaksa' keluarga melaksanakannya; lalu tanggung jawab orang alim atas kampungnya dan penguasa atas negaranya, sebagai pengganti tanggung jawab Rasulullah ﷺ (ulama pewaris para nabi; penguasa disebut khalifah). Karena itu imam dan penguasa harus berilmu.",
-    "hlm": "sekitar 74–75"
+    "hlm": "sekitar 74–75",
+    "tema": [
+     "dakwah",
+     "keluarga"
+    ]
    },
    {
     "teks": "Nabi ﷺ sendiri memikul ketiganya: sebagai mukallaf atas dirinya, sebagai kepala keluarga atas keluarga dan kerabat, dan sebagai Nabi dan Rasul atas seluruh manusia.",
-    "hlm": "75"
+    "hlm": "75",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Ketiga: celaan beliau atas kaum yang menjadi 'tawanan' tradisi leluhur menunjukkan bahwa agama ini, akidah maupun hukumnya, bertumpu pada akal dan logika. Iman harus dibangun atas keyakinan dan pemikiran bebas, bukan kebiasaan; kitab mengutip bait Jauharatut Tauhid bahwa orang yang bertaqlid dalam tauhid imannya tidak lepas dari keraguan.",
-    "hlm": "75–76"
+    "hlm": "75–76",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Islam tidak mengandung unsur tradisi: akidahnya berdasar akal, hukumnya berdasar kemaslahatan dunia dan akhirat. Menyebut ibadah, hukum, dan akhlak Islam sebagai 'tradisi Islam' adalah istilah keliru yang disengaja, agar hukum seperti nikah, talak, dan jilbab dipandang tradisi yang boleh ditinggalkan.",
-    "hlm": "76–sekitar 77"
+    "hlm": "76–sekitar 77",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Prinsip berdiri di atas akal dan bertujuan; prinsip Islam tidak pernah menyalahi kebenaran karena pembuatnya Pencipta akal. Prinsip mengatur perkembangan zaman, sedang tradisi ibarat benalu yang harus dibuang dari pemikiran sehat.",
-    "hlm": "sekitar 77"
+    "hlm": "sekitar 77",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Pelajaran perundingan, pertama: dakwah beliau bersih dari kepentingan pribadi. Allah menakdirkan Quraisy menawarkan kekuasaan dan harta lebih dulu sebagai bantahan dini atas tuduhan para orientalis seperti Kramer dan van Vloten bahwa beliau berdakwah demi kekuasaan dan kekayaan; beliau menolak dan tetap tabah disiksa.",
-    "hlm": "86–87"
+    "hlm": "86–87",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Kehidupan sehari-hari beliau membuktikannya: 'Aisyah (Bukhari) menuturkan rak makanannya hampir kosong sampai beliau wafat; Anas (Bukhari) menuturkan beliau tidak pernah makan di atas meja makan dan roti halus; beliau tidur di atas tikar anyaman. Ketika para istri menuntut perbaikan nafkah, turun al-Ahzab: 28–29; beliau memberi pilihan, dan mereka memilih tetap bersama beliau.",
-    "hlm": "87–sekitar 89"
+    "hlm": "87–sekitar 89",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Kedua: makna hikmah dalam dakwah. Syariat menentukan sarana sebagaimana menentukan tujuan; tujuan benar tidak membolehkan sarana apa saja. Menerima tawaran menjadi raja demi dakwah tidak dibenarkan karena bertentangan dengan prinsip dakwah; kemuliaan dan kejujuran harus ada pada tujuan dan sarana, sehingga para da'i justru dituntut lebih banyak berkorban.",
-    "hlm": "sekitar 89–90"
+    "hlm": "sekitar 89–90",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Hikmah tidak disyariatkan untuk mempermudah tugas da'i atau menghindari kesulitan, tetapi untuk memilih jalan paling efektif agar diterima akal; hikmah adalah meletakkan sesuatu pada tempatnya. Di sinilah beda hikmah dengan tipu daya dan dengan sikap menyerah.",
-    "hlm": "90"
+    "hlm": "90",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Contohnya teguran surat 'Abasa ketika beliau berpaling dari 'Abdullah bin Ummi Maktum demi menarik hati tokoh Quraisy, walau niatnya mulia. Tidak seorang pun boleh mengubah atau meremehkan hukum Islam dengan dalih kebijaksanaan dakwah.",
-    "hlm": "90"
+    "hlm": "90",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Ketiga: sikap beliau didukung Allah (al-Isra': 90–93). Permintaan mukjizat mereka tidak dikabulkan bukan karena beliau tidak diberi mukjizat selain al-Qur'an, tetapi karena tuntutan itu lahir dari kekafiran, keangkuhan, dan penghinaan; seandainya tulus, Allah akan mengabulkannya (al-Hijr: 14–15).",
-    "hlm": "90–91"
+    "hlm": "90–91",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -983,11 +1101,18 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Penulis menegaskan bahwa seruan di Shafa menjadi tujuan penyampaian dakwah: pembenaran terhadap risalah dijadikan inti hubungan beliau dengan kerabatnya, sehingga fanatisme kekerabatan Arab mencair oleh peringatan dari Allah.",
-    "hlm": "79–80"
+    "hlm": "79–80",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Penolakan Quraisy dijelaskan sebagai kesadaran mereka bahwa tauhid menghapus uluhiyah selain Allah dan meruntuhkan kepemimpinan serta kepentingan mereka, bukan karena mereka meragukan kejujuran beliau.",
-    "hlm": "80–81"
+    "hlm": "80–81",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1103,27 +1228,51 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Mengapa orang yang berada di jalan benar disiksa? Karena sifat pertama manusia di dunia adalah mukallaf: dakwah dan jihad adalah taklif terpenting, ubudiyah menuntut taklif, dan taklif menuntut kesiapan menanggung beban dan melawan hawa nafsu.",
-    "hlm": "79"
+    "hlm": "79",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Kewajiban hamba ada dua: berpegang pada Islam dan membangun masyarakat Islam, serta menempuh kesulitan dengan mengorbankan jiwa dan harta untuk itu. Perjuangan yang terlalu mudah tidak membuktikan ubudiyah dan tidak membedakan mukmin sejati dari munafik.",
-    "hlm": "79–80"
+    "hlm": "79–80",
+    "tema": [
+     "dakwah",
+     "jihad"
+    ]
    },
    {
     "teks": "Penderitaan para penyeru kepada Allah adalah sunnatullah sejak awal sejarah dan tuntutan tiga hal: sifat ubudiyah (adz-Dzariyat: 56), sifat taklif atas setiap mukallaf, dan pembuktian orang yang jujur dan yang dusta (al-'Ankabut: 1–3; Ali 'Imran: 142).",
-    "hlm": "80–81"
+    "hlm": "80–81",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Sunnatullah ini tidak berubah bahkan bagi para nabi dan orang pilihan; karena itu Rasulullah ﷺ dan sahabat juga dianiaya. Penyiksaan bukan rintangan, melainkan jalan biasa bagi yang ingin membuktikan iman; makin berat ujian makin dekat tujuan, sehingga Muslim harus makin optimis (al-Baqarah: 214).",
-    "hlm": "81"
+    "hlm": "81",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Jawaban beliau kepada Khabbab bermakna: siksaan adalah jalan yang memang harus ditempuh dan pertanda dekatnya kemenangan, bukan sebab putus asa.",
-    "hlm": "82"
+    "hlm": "82",
+    "tema": [
+     "dakwah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Beliau memberi kabar gembira penaklukan Persia dan Romawi, tetapi keduanya baru takluk setelah beliau wafat. Kemenangan terkait sunnatullah: kaum Muslimin harus lebih dulu 'membayar harga' kemenangan dan membuktikan bai'at mereka kepada Allah (at-Taubah: 111), meskipun Rasulullah ﷺ ada di tengah mereka.",
-    "hlm": "82"
+    "hlm": "82",
+    "tema": [
+     "akidah",
+     "jihad"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1368,11 +1517,18 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Penulis merumuskan enam faktor keteguhan kaum Muslimin di bawah siksaan: iman kepada Allah, kepemimpinan Rasulullah ﷺ, rasa tanggung jawab, iman kepada Hari Akhir, Al-Qur'an, dan kabar gembira tentang kemenangan.",
-    "hlm": "131–140"
+    "hlm": "131–140",
+    "tema": [
+     "akidah",
+     "dakwah"
+    ]
    },
    {
     "teks": "Bertahapnya cara Quraisy, dari ejekan, keraguan, tandingan dongeng, tawar-menawar, sampai penyiksaan, dijelaskan sebagai akibat kegagalan tiap cara sebelumnya.",
-    "hlm": "84–88"
+    "hlm": "84–88",
+    "tema": [
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1528,43 +1684,77 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Pertama: berpegang pada agama dan menegakkannya adalah sumber setiap kekuatan dan pagar bagi semua hak (harta, tanah, kebebasan, kehormatan). Negeri, harta, dan kehidupan dijadikan sarana mempertahankan akidah dan siap dikorbankan bila perlu; bila agama tegak, yang dikorbankan akan kembali lebih kuat.",
-    "hlm": "101"
+    "hlm": "101",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Sunnatullah sepanjang sejarah: kekuatan moral melindungi peradaban dan kekuatan material. Bangsa yang maju secara materi tetapi rusak akhlak dan sistem sosialnya sedang menuju kehancuran, sedang bangsa yang berkorban demi akidah yang benar akan memperoleh kembali negeri dan hartanya.",
-    "hlm": "sekitar 102"
+    "hlm": "sekitar 102",
+    "tema": [
+     "akidah",
+     "politik"
+    ]
    },
    {
     "teks": "Karena itu hijrah disyariatkan. Hijrah sendiri adalah bentuk penderitaan demi agama, bukan menghindar mencari kesenangan. Makkah saat itu belum Darul Islam, sehingga kondisinya sama dengan Habasyah; negeri mana pun yang lebih memungkinkan menjalankan agama dan berdakwah lebih patut ditinggali.",
-    "hlm": "sekitar 102–103"
+    "hlm": "sekitar 102–103",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Hukum hijrah dari Darul Islam ada tiga: wajib bila Muslim tidak dapat menjalankan syiar Islam (shalat, puasa, azan, haji); boleh bila ia menghadapi cobaan yang menyulitkan; haram bila hijrahnya membuat terabaikan kewajiban yang tidak dapat dilaksanakan orang lain.",
-    "hlm": "103"
+    "hlm": "103",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Kedua: ada titik temu prinsip Nabi Muhammad ﷺ dan Nabi 'Isa. Najasyi, Nasrani yang tulus, membenarkan penjelasan al-Qur'an tentang 'Isa di hadapan para uskup; seandainya ajaran 'anak Allah' dan trinitas benar, ia tentu membela Quraisy. Ini bukti semua nabi membawa akidah yang sama, dan perselisihan ahli kitab muncul karena dengki.",
-    "hlm": "103"
+    "hlm": "103",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Ketiga: bila perlu, kaum Muslimin boleh meminta perlindungan non-Muslim, baik ahli kitab seperti Najasyi (yang kemudian masuk Islam) maupun musyrik, seperti para pelindung kaum Muslimin ketika kembali ke Makkah.",
-    "hlm": "103"
+    "hlm": "103",
+    "tema": [
+     "politik",
+     "dakwah"
+    ]
    },
    {
     "teks": "Syaratnya perlindungan itu tidak membahayakan dakwah, tidak mengubah hukum agama, dan tidak menghalangi nahi munkar. Dalilnya: ketika Abu Thalib meminta beliau berhenti berdakwah dan mencela berhala, Rasulullah ﷺ menyatakan keluar dari perlindungan pamannya dan menolak diam.",
-    "hlm": "104"
+    "hlm": "104",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    },
    {
     "teks": "Datangnya utusan Nasrani di tengah siksaan, boikot, dan tekanan adalah bukti bahwa penderitaan para aktivis dakwah bukan kegagalan; musuh tidak mampu menghalangi tersebarnya Islam. Abu Jahal seakan menyadarinya, terlihat dari ucapannya yang kasar.",
-    "hlm": "106"
+    "hlm": "106",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Iman para utusan itu kelanjutan iman mereka kepada 'Isa dan Injil yang memerintahkan mengikuti Rasul sesudahnya, bukan pindah ke agama lain (al-Qashash: 53). Karena itu ahli kitab cukup diajak menegakkan Taurat dan Injil (al-Ma'idah: 68).",
-    "hlm": "106–sekitar 107"
+    "hlm": "106–sekitar 107",
+    "tema": [
+     "akidah",
+     "dakwah"
+    ]
    },
    {
     "teks": "Ad-Dinul Haq hanya satu sejak Adam sampai Nabi Muhammad ﷺ; ungkapan 'agama-agama langit' tidak benar. Yang beragam adalah syariat langit, dan setiap syariat menghapus sebelumnya; din atau akidah tidak boleh disamakan dengan syariat (hukum amaliah ibadah dan muamalah).",
-    "hlm": "sekitar 107"
+    "hlm": "sekitar 107",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1705,11 +1895,19 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Penulis membaca tiga kisah surat Al-Kahfi sebagai isyarat ilahi bagi kaum Mukmin yang tertindas: hijrah demi agama, kemungkinan berbaliknya keadaan, dan janji bahwa bumi diwariskan kepada hamba Allah yang shalih.",
-    "hlm": "97–98"
+    "hlm": "97–98",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Sujud kaum musyrik saat mendengar An-Najm dijelaskan sebagai bukti bahwa kebenaran telah merasuk ke jiwa mereka; kisah Gharaniq dipandang sebagai dusta yang mereka karang untuk menutupi sujud itu.",
-    "hlm": "99–100"
+    "hlm": "99–100",
+    "tema": [
+     "akidah",
+     "metode"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1898,11 +2096,17 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Penulis menegaskan bahwa kekerasan Quraisy justru menguatkan posisi Islam dengan masuknya Hamzah dan Umar.",
-    "hlm": "105"
+    "hlm": "105",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Dari penggabungan riwayat, penulis menyimpulkan bahwa Islam masuk ke hati Umar secara bertahap, melalui pergulatan antara kekaguman pada Al-Qur'an dan fanatisme tradisi.",
-    "hlm": "109–110"
+    "hlm": "109–110",
+    "tema": [
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2042,27 +2246,50 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Boikot menggambarkan puncak penderitaan selama tiga tahun. Kaum musyrik Bani Hasyim dan Bani Muththalib ikut menanggungnya karena hamiyyah kekerabatan dan enggan terhina bila keponakan mereka dibunuh pihak luar, tanpa pertimbangan akidah; mereka memadukan dua keinginan: berpegang pada syirik dan fanatisme membela kerabat.",
-    "hlm": "94"
+    "hlm": "94",
+    "tema": [
+     "dakwah",
+     "keluarga"
+    ]
    },
    {
     "teks": "Kaum Muslimin, terutama Rasulullah ﷺ, bersabar karena mengikuti perintah Allah, mengutamakan akhirat, dan memandang dunia rendah dibanding ridha Allah.",
-    "hlm": "94–95"
+    "hlm": "94–95",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Tuduhan bahwa 'ashabiyah Bani Hasyim yang mengawal dakwah tidak berdasar: fanatisme jahiliyah tidak memandang prinsip benar atau batil; yang dibela adalah diri beliau dari 'orang luar', bukan risalahnya; mereka pun tidak mampu meringankan penderitaan kaum Muslimin. Meski demikian, pembelaan seperti itu boleh dimanfaatkan sebagai salah satu sarana jihad.",
-    "hlm": "95"
+    "hlm": "95",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Tuduhan bahwa dakwah ini revolusi ekonomi kaum lapar atau revolusi kiri terbantah: mereka menolak tawaran kekuasaan dan harta, bertahan makan dedaunan, tetap setia mendampingi beliau, dan meninggalkan seluruh harta ketika hijrah ke Madinah.",
-    "hlm": "95–96"
+    "hlm": "95–96",
+    "tema": [
+     "akidah",
+     "dakwah"
+    ]
    },
    {
     "teks": "Dua dalih penuduh dijawab. Mayoritas pengikut awal fakir dan budak karena syariat keadilan wajar ditentang para penindas dan mudah diterima orang yang tidak terlibat kezaliman. Para sahabat menaklukkan Romawi dan Persia setelah menjalankan Islam dengan baik, dan itu bukan bukti mereka masuk Islam demi takhta.",
-    "hlm": "96–sekitar 97"
+    "hlm": "96–sekitar 97",
+    "tema": [
+     "akidah",
+     "dakwah"
+    ]
    },
    {
     "teks": "Seandainya tujuan 'Umar dan Sa'd bin Abi Waqqash di al-Qadisiyah merebut harta Kisra, mereka akan gagal. Rub'i bin 'Amir menancapkan tombaknya di permadani istana Rustum dan menawarkan: bila masuk Islam, kalian beserta tanah dan harta kalian kami tinggalkan. Dunia diberikan kepada mereka justru karena mereka tidak memikirkannya (al-Qashash: 5).",
-    "hlm": "sekitar 97–98"
+    "hlm": "sekitar 97–98",
+    "tema": [
+     "akhlak",
+     "jihad"
+    ]
    }
   ],
   "rujukan_kitab": [],
@@ -2200,7 +2427,11 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Penulis menjelaskan boikot sebagai pilihan Quraisy untuk mencapai sasaran yang sama dengan pembunuhan tanpa menanggung akibat pertumpahan darah dengan Bani Hasyim.",
-    "hlm": "119"
+    "hlm": "119",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2278,23 +2509,40 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Hikmah dipercepatnya wafat Abu Thalib sebelum kaum Muslimin kuat: seandainya ia hidup mendampingi beliau sampai tegaknya negara di Madinah, akan timbul kesan dialah tokoh di balik layar dakwah, dan bahwa beliau bernasib baik terlindungi sementara sahabat disiksa.",
-    "hlm": "108–sekitar 109"
+    "hlm": "108–sekitar 109",
+    "tema": [
+     "akidah",
+     "keluarga"
+    ]
    },
    {
     "teks": "Kehilangan dua pelindung lahiriah ini menampakkan dua hakikat. Pertama, perlindungan dan kemenangan hanya dari Allah, dengan atau tanpa pembelaan manusia. Kedua, 'ishmah yang dijanjikan (al-Ma'idah: 67) bukan bebas dari gangguan, tetapi perlindungan dari pembunuhan dan dari rintangan yang dapat menghentikan dakwah; karena itu setelah al-Hijr: 94–95 Allah berfirman tentang sempitnya dada beliau (al-Hijr: 97–99).",
-    "hlm": "sekitar 109–110"
+    "hlm": "sekitar 109–110",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Termasuk sunnatullah bahwa beliau menghadapi cobaan berat, agar para da'i di setiap zaman menganggap ringan cobaan mereka. Seandainya beliau berhasil tanpa derita, umat sesudahnya ingin berdakwah dengan 'santai' dan merasa berat menghadapi ujian.",
-    "hlm": "110"
+    "hlm": "110",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Anggapan bahwa tahun itu dinamakan 'tahun duka cita' semata karena kehilangan paman dan istri, lalu dijadikan dalih upacara berkabung berhari-hari dengan bendera, adalah keliru. Kesedihan beliau karena hampir seluruh pintu dakwah tertutup setelah wafat keduanya; ke mana pun beliau pergi, jalan tertutup dan orang mencemooh.",
-    "hlm": "110–111"
+    "hlm": "110–111",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Kesedihan karena manusia berpaling dari kebenaran begitu berat sehingga Allah menurunkan ayat penghibur yang mengingatkan bahwa tugas beliau hanya menyampaikan (al-An'am: 33–35).",
-    "hlm": "111"
+    "hlm": "111",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2425,7 +2673,11 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Penulis menilai perlindungan Abu Thalib sebagai benteng yang menjaga dakwah, sekaligus mencatat bahwa ia tidak beruntung karena wafat di atas agama leluhurnya.",
-    "hlm": "128"
+    "hlm": "128",
+    "tema": [
+     "dakwah",
+     "keluarga"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2555,39 +2807,71 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Pertama: penderitaan di Tha'if adalah bagian dari tabligh. Beliau diutus bukan hanya menyampaikan akidah, ibadah, akhlak, dan muamalah, tetapi juga mengajarkan cara bersabar dan menguatkan kesabaran (Ali 'Imran: 200). Seperti sabda 'shalatlah sebagaimana kalian melihat aku shalat' dan 'ambillah manasik dariku', seakan beliau berkata: bersabarlah sebagaimana kalian melihat aku bersabar.",
-    "hlm": "sekitar 114–115"
+    "hlm": "sekitar 114–115",
+    "tema": [
+     "dakwah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Doa di kebun bukan tanda putus asa. Beliau menghadapi penganiayaan dengan ridha dan sabar, dan tidak membalas walau mampu, sebagaimana tampak dari jawaban beliau kepada malaikat penjaga gunung.",
-    "hlm": "115–116"
+    "hlm": "115–116",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Pengaduan kepada Allah adalah ibadah dan taqarrub; tidak ada pertentangan antara sabar dan mengadu kepada Allah. Lewat kesabaran beliau mengajarkan tugas setiap Muslim, lewat pengaduan beliau mengajarkan kewajiban ubudiyah. Beliau tetap manusia yang merasakan sakit dan senang, tetapi rela menanggung derita demi ridha Allah; di situ letak pahala dan makna taklif.",
-    "hlm": "116–sekitar 117"
+    "hlm": "116–sekitar 117",
+    "tema": [
+     "ibadah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Kedua: setiap penderitaan beliau disertai 'penawar' Ilahi agar putus asa tidak merasuk. Di Tha'if penawarnya adalah 'Addas yang bersimpuh mencium beliau setelah tahu beliau seorang nabi. Kitab mengutip tulisan Musthafa Shadiq ar-Rafi'i tentang simbol takdir dalam peristiwa ini: kecupan datang setelah umpatan, dan setangkai anggur melambangkan ikatan Islam yang penuh kasih.",
-    "hlm": "sekitar 117–118"
+    "hlm": "sekitar 117–118",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Dua anak Rabi'ah termasuk musuh keras Islam yang pernah mendatangi Abu Thalib menuntut agar Muhammad ﷺ dihentikan; namun naluri permusuhan itu seketika berubah menjadi naluri kemanusiaan. Agama Nasrani yang benar datang mendukung Islam, karena dua agama yang benar ibarat saudara kandung dalam akal dan pemahaman.",
-    "hlm": "sekitar 117"
+    "hlm": "sekitar 117",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Ketiga: Zaid bin Haritsah yang melindungi beliau dengan tubuhnya adalah teladan sikap setiap Muslim terhadap pemimpin dakwah. Kini bentuknya kesiapan menanggung derita di jalan dakwah; di setiap zaman harus ada pemimpin dakwah pengganti kepemimpinan Nabi ﷺ yang didukung kaum Muslimin dengan harta dan jiwa.",
-    "hlm": "118"
+    "hlm": "118",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    },
    {
     "teks": "Keempat: kisah jin di Nakhlah adalah dalil keberadaan jin dan bahwa mereka mukallaf; ada yang beriman dan ada yang ingkar. Dalilnya qath'i karena disebut nash al-Qur'an yang jelas (awal surat al-Jin; al-Ahqaf: 29–31).",
-    "hlm": "118"
+    "hlm": "118",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Setiap Muslim wajib mengimani adanya jin sebagai makhluk hidup yang dibebani ibadah meski tak terjangkau indera. Kaum Muslimin sepakat bahwa orang yang mengingkari keberadaan jin murtad, karena mengingkari kabar mutawatir dari al-Qur'an dan Sunnah. Kaidah ilmiah: tidak terlihatnya sesuatu tidak berarti ketiadaannya.",
-    "hlm": "sekitar 120–121"
+    "hlm": "sekitar 120–121",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Kelima: jawaban tenang beliau kepada Zaid menunjukkan bahwa yang dialami di Tha'if tidak memengaruhi keyakinan beliau. Ini bukan sekadar ketabahan manusia luar biasa, tetapi keyakinan nubuwwah. Pelajarannya: penderitaan tidak boleh menghentikan perjuangan selama berjalan di atas petunjuk iman; putus asa dan kemalasan dialami penganut ideologi yang bersandar pada kekuatan manusia yang terbatas.",
-    "hlm": "sekitar 121–122"
+    "hlm": "sekitar 121–122",
+    "tema": [
+     "akidah",
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2751,11 +3035,18 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Jawaban beliau kepada malaikat penjaga gunung dinilai penulis menampakkan kepribadian dan akhlak beliau yang agung dan sulit dicari bandingannya.",
-    "hlm": "144"
+    "hlm": "144",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Kehadiran jin dan ayat-ayat yang turun dipandang sebagai pertolongan Allah dari simpanan gaib-Nya serta kabar gembira bahwa tidak ada kekuatan yang dapat menghalangi keberhasilan dakwah.",
-    "hlm": "145"
+    "hlm": "145",
+    "tema": [
+     "akidah",
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2856,31 +3147,54 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Pertama: penjelasan tentang Rasul dan mukjizat. Banyak penulis menggambarkan hidup beliau tanpa hal luar biasa dengan berdalil al-An'am: 109; teori ini berasal dari orientalis dan penulis asing (Gustave Le Bon, Auguste Comte, Goldziher) dan disambut sebagian pemikir Muslim (Syekh Muhammad 'Abduh, Muhammad Farid Wajdi, Husain Haikal). Mereka menonjolkan sebutan jenius, panglima, atau pahlawan agar gambaran beliau sebagai Nabi dan Rasul hilang. Uraian lengkap tentang mukjizat dipindahkan ke Bab 88.",
-    "hlm": "sekitar 124–125"
+    "hlm": "sekitar 124–125",
+    "tema": [
+     "akidah",
+     "metode"
+    ]
    },
    {
     "teks": "Kedua: kedudukan Isra' Mi'raj di antara peristiwa saat itu. Setelah penderitaan Tha'if dan doa yang memuat kekhawatiran akan murka Allah, datang 'undangan' Isra' Mi'raj sebagai penghormatan dan penyegar semangat, sekaligus bukti bahwa derita itu bukan karena Allah murka atau meninggalkan beliau, melainkan sunnatullah bagi para kekasih-Nya.",
-    "hlm": "sekitar 128–129"
+    "hlm": "sekitar 128–129",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Ketiga: Isra' ke Baitul Maqdis lalu Mi'raj dalam waktu hampir bersamaan menunjukkan mulianya Baitul Maqdis dan eratnya ajaran 'Isa dan Muhammad ﷺ dalam satu agama. Ini isyarat bahwa kaum Muslimin di setiap tempat dan waktu wajib menjaganya dari musuh, termasuk kaum Yahudi yang kini merampasnya; penulis menduga peristiwa ini pula yang menggerakkan Shalahuddin al-Ayyubi melawan pasukan Salib.",
-    "hlm": "sekitar 129"
+    "hlm": "sekitar 129",
+    "tema": [
+     "akidah",
+     "politik"
+    ]
    },
    {
     "teks": "Keempat: pilihan beliau atas susu adalah simbol bahwa Islam agama fitrah, yang akidah dan hukumnya sesuai tabiat manusia; seandainya fitrah berwujud jasad, Islam adalah bajunya yang pas. Inilah rahasia cepatnya Islam tersebar.",
-    "hlm": "sekitar 129"
+    "hlm": "sekitar 129",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Kelima: jumhur ulama salaf dan khalaf sepakat Isra' dan Mi'raj dengan jasad dan ruh. An-Nawawi (Syarh Muslim): ini pendapat kebanyakan kaum Muslimin, salaf, fuqaha, ahli hadits, dan ahli tauhid, dan nash tidak boleh ditakwil tanpa dalil. Ibnu Hajar (Fathul Bari): terjadi dalam satu malam, dalam keadaan sadar, dengan jasad dan ruh.",
-    "hlm": "sekitar 129–130"
+    "hlm": "sekitar 129–130",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Dalil tegasnya: kerasnya penolakan Quraisy. Seandainya hanya mimpi, tidak akan mengundang keheranan seperti itu, karena mimpi tak terbatas dan bisa dialami siapa saja; seandainya dengan ruh saja, mereka tidak akan menanyakan gambaran Baitul Maqdis. Mukjizat ini tidak lebih sulit diterima akal daripada keajaiban alam semesta.",
-    "hlm": "130"
+    "hlm": "130",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Keenam: jauhi buku 'Mi'raj Ibnu 'Abbas'; isinya kumpulan cerita palsu tanpa sandaran, dusta besar atas nama Ibnu 'Abbas.",
-    "hlm": "130"
+    "hlm": "130",
+    "tema": [
+     "metode"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -3019,11 +3333,18 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Isra' Mi'raj dipandang sebagai cara Allah memperlihatkan tanda-tanda kebesaran-Nya agar ilmu para nabi ditopang penglihatan langsung, sehingga mereka sabar memikul beban di jalan Allah.",
-    "hlm": "162–163"
+    "hlm": "162–163",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Urutan ayat dalam surat Al-Isra' dibaca sebagai isyarat peralihan kepemimpinan spiritual umat manusia dan dekatnya periode dakwah yang baru (hijrah).",
-    "hlm": "163–164"
+    "hlm": "163–164",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -3091,7 +3412,11 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Orang-orang yang menyebut beliau jenius dan menolak mukjizat berpura-pura tidak mengetahui hadits mutawatir yang mencapai derajat pasti ini, tidak pernah menyinggungnya, seolah kitab hadits tidak memuatnya, padahal masing-masing diriwayatkan lewat lebih dari sepuluh jalur sanad.",
-    "hlm": "sekitar 126–127"
+    "hlm": "sekitar 126–127",
+    "tema": [
+     "akidah",
+     "metode"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -3250,39 +3575,73 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Kesabaran sebelas tahun mulai berbuah. Beliau tidak hanya berdakwah kepada Quraisy, tetapi mendatangi kabilah-kabilah di musim haji, memperkenalkan diri sebagai 'pemandu' yang membawa 'dagangan' agama dan tauhid, berulang kali tanpa sambutan. Jihad dan kesabaran inilah 'harga' bagi tersebarnya Islam yang kemudian meruntuhkan Romawi dan Persia.",
-    "hlm": "135"
+    "hlm": "135",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Allah mudah saja menegakkan masyarakat Islam tanpa jihad dan derita, tetapi perjuangan berat adalah sunnatullah agar ibadah tercapai dengan sukarela dan yang jujur terbedakan dari yang munafik; tidak adil memperoleh untung tanpa modal. Karena itu Allah mewajibkan dua hal: menegakkan syariat dan masyarakatnya, dan menempuh jalan berduri untuk mencapainya.",
-    "hlm": "135–sekitar 136"
+    "hlm": "135–sekitar 136",
+    "tema": [
+     "dakwah",
+     "jihad"
+    ]
    },
    {
     "teks": "Hasil pertama datang dari luar Quraisy. Sebagaimana Allah mengutus beliau dalam keadaan ummi di tengah umat yang ummi, Allah menghendaki pendukung pertama datang dari luar kaumnya agar tak muncul tuduhan dakwah nasionalis yang dibentuk ambisi kaumnya. Kitab menukil penulis asing (terbaca 'Dient') dalam Hadhirul 'Alamil Islami: orientalis Prancis, Inggris, Jerman, Belgia, dan Belanda selama tiga perempat abad mengkritik sirah dengan metode Eropa, tetapi gagal dan pendapat mereka saling bertentangan.",
-    "hlm": "sekitar 136–137"
+    "hlm": "sekitar 136–137",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Allah telah menyiapkan Madinah: perang panjang Aus–Khazraj membuat mereka mengharapkan agama yang mempersatukan, dan ancaman Yahudi tentang nabi yang akan datang menyiapkan jiwa mereka. Ibnul Qayyim (Zadul Ma'ad) menyebut ini termasuk yang Allah lakukan bagi Rasul-Nya, karena Madinah dikehendaki menjadi titik tolak penyebaran Islam.",
-    "hlm": "137"
+    "hlm": "137",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Keislaman peserta 'Aqabah pertama bukan sekadar syahadat, tetapi ketetapan hati, pengakuan lisan, dan bai'at untuk membina akhlak dengan prinsip Islam. Syahadat adalah kunci menegakkan masyarakat Islam dan kedaulatan Allah; maka penulis mengkritik orang yang 'tawar-menawar' dengan memilah aspek hidup, sebagian diserahkan kepada Islam dan sebagian diatur hawa nafsu (an-Nisa': 60).",
-    "hlm": "138–139"
+    "hlm": "138–139",
+    "tema": [
+     "akidah",
+     "politik"
+    ]
    },
    {
     "teks": "Bai'at pertama tidak memuat butir jihad karena jihad dan qital belum disyariatkan; inilah maksud para perawi sirah bahwa bai'at itu 'seperti bai'at kaum wanita'.",
-    "hlm": "139"
+    "hlm": "139",
+    "tema": [
+     "politik",
+     "jihad"
+    ]
    },
    {
     "teks": "Pengutusan Mush'ab menunjukkan dakwah adalah bagian tak terpisahkan dari hakikat Islam, bukan hanya tugas nabi, khalifah, dan ulama. Hakikatnya amar ma'ruf nahi munkar yang mencakup makna jihad, kewajiban setiap Muslim. Karena itu dalam masyarakat Islam tidak ada 'rijaluddin' (petugas agama) khusus; ini tidak menafikan spesialisasi ulama dalam kajian dan ijtihad.",
-    "hlm": "139–140"
+    "hlm": "139–140",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Bai'at 'Aqabah kedua secara prinsip sama dengan yang pertama: pernyataan masuk Islam, janji taat, dan ikhlas beragama. Perbedaannya dua. Pertama, jumlahnya: dua belas lelaki pada 'Aqabah pertama, lebih dari tujuh puluh orang dengan dua perempuan pada 'Aqabah kedua. Dua belas orang itu pulang bukan untuk bersembunyi tetapi menyebarkan Islam, dan itu kewajiban setiap Muslim.",
-    "hlm": "sekitar 144"
+    "hlm": "sekitar 144",
+    "tema": [
+     "politik",
+     "dakwah"
+    ]
    },
    {
     "teks": "Kedua: butir bai'at pertama tidak menyebut jihad dengan kekuatan, sedang bai'at kedua menyebut jelas kewajiban jihad dan membela beliau serta dakwahnya dengan segala sarana. Sebabnya, peserta pertama telah berjanji kembali tahun berikutnya, dan izin perang belum diberikan. Bai'at pertama bersifat sementara; bai'at kedua landasan hijrah, memuat prinsip yang akan disyariatkan setelah hijrah, terutama jihad (pembahasan waktu disyariatkannya qital: lihat Bab 54).",
-    "hlm": "sekitar 144–145"
+    "hlm": "sekitar 144–145",
+    "tema": [
+     "jihad",
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -3545,15 +3904,26 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Penulis menilai jawaban kaum Anshar kepada Al-'Abbas menunjukkan semangat, keberanian, iman, dan ketulusan memikul tanggung jawab beserta segala akibatnya.",
-    "hlm": "171"
+    "hlm": "171",
+    "tema": [
+     "akhlak",
+     "akidah"
+    ]
    },
    {
     "teks": "Baiat 'Aqabah Kubra dinilai mencerminkan cinta, loyalitas, tolong-menolong, kepercayaan, dan keteguhan sesama mukmin; rasa itu lahir dari iman kepada Allah, Rasul, dan Kitab-Nya, dan iman semacam inilah yang membuat kaum Muslim meninggalkan jejak abadi dalam sejarah.",
-    "hlm": "176"
+    "hlm": "176",
+    "tema": [
+     "akhlak",
+     "akidah"
+    ]
    },
    {
     "teks": "Pertemuan malam hari dengan kabilah-kabilah disebut penulis sebagai langkah bijaksana menghadapi penghalangan kaum musyrik Makkah.",
-    "hlm": "155"
+    "hlm": "155",
+    "tema": [
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -3781,11 +4151,17 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Penulis menjelaskan bahwa hijrah bukan sekadar menyelamatkan diri, melainkan pengorbanan harta dan kesediaan menghadapi kebinasaan serta masa depan yang tak diketahui; kaum Muslim tetap berangkat meski menyadarinya.",
-    "hlm": "177"
+    "hlm": "177",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Penulis menganalisis alasan ekonomi dan politik di balik kepanikan Quraisy: letak strategis Madinah di jalur dagang ke Syam dan bersatunya Aus-Khazraj di bawah dakwah.",
-    "hlm": "181"
+    "hlm": "181",
+    "tema": [
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -3940,79 +4316,145 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Cobaan sahabat di Makkah berupa gangguan, siksaan, dan hinaan; setelah izin hijrah cobaannya berupa meninggalkan tanah air, harta, rumah, dan keluarga. Mereka berangkat tanpa membawa harta karena harus sembunyi-sembunyi, demi menyelamatkan agama. Inilah gambaran Muslim yang mengikhlaskan agama kepada Allah.",
-    "hlm": "151"
+    "hlm": "151",
+    "tema": [
+     "dakwah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Penduduk Madinah yang melindungi dan menolong memberi teladan ukhuwah Islamiyah. Persaudaraan akidah lebih kuat daripada nasab; karena itu pewarisan di awal Islam didasarkan pada akidah, ukhuwah, dan hijrah, sedang waris berdasar kekerabatan baru ditetapkan setelah Islam sempurna di Madinah (al-Anfal: 72).",
-    "hlm": "151–sekitar 152"
+    "hlm": "151–sekitar 152",
+    "tema": [
+     "akhlak",
+     "keluarga"
+    ]
    },
    {
     "teks": "Hukum pertama dari syariat hijrah: wajib hijrah dari Darul Harbi ke Darul Islam. Al-Qurthubi menukil Ibnul 'Arabi: hijrah wajib di masa Rasulullah ﷺ dan tetap wajib sampai kiamat; yang terputus dengan Fathu Makkah hanyalah hijrah di masa Nabi ﷺ, sehingga orang yang tetap tinggal di Darul Harbi bermaksiat. Darul Harbi termasuk tempat Muslim tidak dapat menjalankan syiar zahir seperti shalat, puasa, jamaah, dan azan (an-Nisa': 97–98).",
-    "hlm": "sekitar 152"
+    "hlm": "sekitar 152",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    },
    {
     "teks": "Hukum kedua: selama mampu, kaum Muslimin wajib saling menolong walau berlainan negeri; para imam dan ulama sepakat wajib menyelamatkan Muslim yang tertindas atau ditawan di mana pun, dan berdosa besar bila tidak. Abu Bakar bin al-'Arabi: bila jumlah kita memadai, wajib keluar atau mengerahkan harta sampai habis untuk membebaskan mereka.",
-    "hlm": "sekitar 152–153"
+    "hlm": "sekitar 152–153",
+    "tema": [
+     "politik",
+     "jihad"
+    ]
    },
    {
     "teks": "Loyalitas dan saling tolong ini tidak boleh terjalin antara Muslim dan non-Muslim (al-Anfal: 73); Ibnul 'Arabi: Allah memutus walayah antara kafir dan mukmin dan menjadikan masing-masing saling melindungi menurut agamanya. Menjalankan ajaran ini pangkal kemenangan, mengabaikannya pangkal kelemahan kaum Muslimin kini.",
-    "hlm": "153"
+    "hlm": "153",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Allah menjadikan kesucian agama dan akidah di atas segalanya; tanah air, bangsa, harta, dan kehormatan tak bernilai bila akidah terancam. Sunnatullah: kekuatan moral melindungi kekuatan material. Berkorban harta dan tanah air demi agama justru memelihara semua itu.",
-    "hlm": "160"
+    "hlm": "160",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Buktinya hijrah Nabi ﷺ: lahiriahnya tampak kerugian karena kehilangan negeri, tetapi hakikatnya upaya melindunginya, karena memelihara sesuatu kadang dengan meninggalkannya untuk sementara. Beberapa tahun kemudian, berkat Islam, Makkah dapat diraih kembali dengan kemuliaan yang tak tergoyahkan oleh para pengejar beliau dahulu. (Pembahasan 'ibrah berlanjut sesudah hlm. 160, di luar rentang ini.)",
-    "hlm": "160"
+    "hlm": "160",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Allah menempatkan kesucian agama dan aqidah di atas segala sesuatu; tanah air, bangsa, harta, dan kehormatan tidak bernilai bila aqidah terancam punah, sehingga hamba diwajibkan mengorbankan semuanya bila perlu demi aqidah.",
-    "hlm": "160"
+    "hlm": "160",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Menurut sunnatullah, kekuatan moral (aqidah yang benar dan agama yang lurus) menjadi pelindung kekuatan material. Umat yang berakhlak luhur dan teguh beragama akan kokoh negara, harta, dan wibawanya; bila akhlaknya rusak dan aqidahnya menyimpang, kekuatan materialnya segera runtuh. Sejarah menjadi bukti.",
-    "hlm": "160"
+    "hlm": "160",
+    "tema": [
+     "akidah",
+     "politik"
+    ]
    },
    {
     "teks": "Secara lahiriah hijrah tampak sebagai kerugian karena Nabi ﷺ kehilangan negerinya, tetapi hakikatnya justru upaya memelihara negeri itu; meninggalkan sesuatu untuk sementara bisa menjadi cara menjaganya. Beberapa tahun kemudian, berkat agama yang beliau tegakkan, Makkah dapat direbut kembali.",
-    "hlm": "160"
+    "hlm": "160",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Dari pesan agar Abu Bakar menunda hijrahnya, para ulama menyimpulkan bahwa Abu Bakar adalah orang yang paling dicintai dan paling dekat dengan Rasulullah ﷺ serta paling berhak menjadi khalifah sesudahnya. Kesimpulan ini dikuatkan oleh perintah agar ia menggantikan beliau menjadi imam shalat ketika beliau sakit dan oleh hadits shahih tentang 'seandainya aku mengambil seorang khalil'.",
-    "hlm": "161"
+    "hlm": "161",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Abu Bakar adalah teladan sahabat yang jujur, setia, dan siap mengorbankan jiwa serta harta demi Rasulullah ﷺ; kepribadian seperti inilah yang harus dimiliki setiap Muslim, sesuai hadits bahwa iman belum sempurna sampai Nabi ﷺ lebih dicintai daripada ayah, anak, dan semua manusia.",
-    "hlm": "161"
+    "hlm": "161",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Mengapa 'Umar berhijrah terang-terangan menantang musyrikin, sedangkan Nabi ﷺ berhijrah sembunyi-sembunyi? Tindakan 'Umar dan Muslim lain bersifat pribadi dan bukan hujah syar'i; mereka boleh memilih cara sesuai kadar keberanian dan imannya. Nabi ﷺ bertugas menjelaskan syariat: perkataan, perbuatan, sifat, dan taqrir beliau menjadi sumber syariat kedua. Seandainya beliau bertindak seperti 'Umar, orang akan mengira wajib bersikap demikian dan tidak boleh berhati-hati saat bahaya.",
-    "hlm": "161–162"
+    "hlm": "161–162",
+    "tema": [
+     "metode",
+     "dakwah"
+    ]
    },
    {
     "teks": "Allah menegakkan syariat-Nya di dunia menurut hukum sebab-akibat, padahal hakikatnya segala sesuatu terjadi dengan kehendak-Nya. Karena itu Nabi ﷺ menggunakan semua sarana yang masuk akal (tipuan tempat tidur, penunjuk jalan, persembunyian tiga hari, dan lainnya) untuk menunjukkan bahwa iman kepada Allah tidak melarang memakai sebab-sebab yang Allah jadikan sebab.",
-    "hlm": "sekitar 162"
+    "hlm": "sekitar 162",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Kehati-hatian itu bukan karena takut tertangkap. Buktinya, beliau tetap tenang ketika para pengejar sudah di mulut gua dan ketika Suraqah mendekat. Kehati-hatian adalah tugas pensyariatan (wazhifah tasyri'iyah); setelah tugas itu ditunaikan, hati beliau tetap bergantung hanya kepada perlindungan Allah. Pelajarannya: Muslim wajib berusaha menempuh sebab, tetapi tidak boleh bergantung kecuali kepada Allah.",
-    "hlm": "sekitar 162–163"
+    "hlm": "sekitar 162–163",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Penugasan 'Ali mengembalikan titipan memperlihatkan sikap kontradiktif musyrikin: mereka mendustakan Nabi ﷺ dan menyebutnya penyihir atau penipu, tetapi tidak menemukan orang yang lebih amanah dan jujur daripada beliau. Penolakan mereka bukan karena meragukan kejujurannya, melainkan karena sombong dan takut kehilangan kepemimpinan.",
-    "hlm": "sekitar 163"
+    "hlm": "sekitar 163",
+    "tema": [
+     "akhlak",
+     "dakwah"
+    ]
    },
    {
     "teks": "Tugas 'Abdullah dan Asma' menggambarkan kepribadian pemuda Muslim pejuang: kegiatannya tidak terbatas pada ritus ibadah, tetapi mengerahkan seluruh potensinya bagi perjuangan Islam. Sebagian besar orang di sekitar Nabi ﷺ pada masa dakwah dan jihad adalah pemuda belia.",
-    "hlm": "sekitar 163"
+    "hlm": "sekitar 163",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Apa yang dialami Suraqah dan kudanya ketika mendekati Nabi ﷺ adalah mukjizat; para imam hadits, terutama al-Bukhari dan Muslim, menyepakati kebenaran riwayatnya.",
-    "hlm": "sekitar 163"
+    "hlm": "sekitar 163",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Keluarnya Nabi ﷺ dari rumah yang dikepung tanpa terlihat adalah mukjizat terbesar dalam kisah hijrah. Ia menjadi pengumuman Ilahi sepanjang masa bahwa penindasan yang dialami Nabi ﷺ dan sahabatnya untuk sementara waktu bukan berarti Allah membiarkan mereka atau kemenangan menjauh; musuh Islam tidak patut membanggakannya karena pertolongan Allah dekat.",
-    "hlm": "sekitar 163–164"
+    "hlm": "sekitar 163–164",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -4234,11 +4676,17 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-3"]=[
   "pelajaran": [
    {
     "teks": "Penulis menyebut kembalinya para pencari padahal tinggal beberapa langkah dari gua sebagai mukjizat yang Allah anugerahkan kepada Nabi-Nya.",
-    "hlm": "190"
+    "hlm": "190",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Penulis menjelaskan siasat rute: karena Quraisy memperkirakan jalur utara, beliau sengaja ke selatan dulu lalu memutar ke pesisir yang jarang dilalui.",
-    "hlm": "188, 191"
+    "hlm": "188, 191",
+    "tema": [
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [

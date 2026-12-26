@@ -22,11 +22,17 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
   "pelajaran": [
    {
     "teks": "Tampaknya Nabi ﷺ telah diberi isyarat bahwa tugasnya di bumi hampir selesai: amanah dakwah telah tersampaikan, Jazirah penuh dengan tauhid, dan Islam menyebar. Karena itu beliau ingin bertemu umatnya, terutama yang baru masuk Islam dari berbagai penjuru, dalam syiar haji di 'Arafah sebagai pertemuan nasihat (taushiyah) sekaligus perpisahan (wada').",
-    "hlm": "438"
+    "hlm": "438",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Dalam khutbah itu beliau mengisyaratkan perpisahan setelah 23 tahun bertugas, lalu merangkum prinsip-prinsip Islam dalam kalimat yang singkat tetapi padat.",
-    "hlm": "sekitar 439"
+    "hlm": "sekitar 439",
+    "tema": [
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -83,7 +89,11 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
   "pelajaran": [
    {
     "teks": "Kitab menyusun tanda-tanda perpisahan dari amalan (i'tikaf, pemeriksaan Al-Qur'an), ucapan (khutbah Haji Wada'), turunnya an-Nashr, dan kunjungan ke Uhud dan Baqi', lalu menyimpulkannya sebagai isyarat dekatnya wafat.",
-    "hlm": "568"
+    "hlm": "568",
+    "tema": [
+     "ibadah",
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -198,59 +208,105 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
   "pelajaran": [
    {
     "teks": "Pertama: para ulama berbeda pendapat apakah beliau pernah berhaji dalam Islam selain haji ini. Tirmidzi dan Ibnu Majah meriwayatkan bahwa beliau berhaji tiga kali sebelum hijrah; Ibnu Hajar menjelaskan pendapat ini didasarkan pada kedatangan utusan Anshar ke 'Aqabah di Mina setelah haji, pertama untuk membuat janji dan kedua untuk baiat kedua. Ada pula yang meriwayatkan beliau berhaji setiap tahun sebelum hijrah.",
-    "hlm": "436"
+    "hlm": "436",
+    "tema": [
+     "ibadah",
+     "metode"
+    ]
    },
    {
     "teks": "Bagaimanapun, menurut al-Buthy tidak diragukan bahwa kewajiban haji disyariatkan pada tahun 10 H dan sebelumnya beliau tidak berhaji selain haji ini; karena itu banyak sahabat menyebutnya Hijjatul Islam atau Hijjatu Rasulillah ﷺ, dan Imam Muslim memakai nama terakhir sebagai judul hadits-hadits haji beliau.",
-    "hlm": "436"
+    "hlm": "436",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Dalilnya, utusan 'Abdul Qais yang datang tahun 9 H diperintah beriman, shalat, zakat, puasa Ramadhan, dan menyerahkan seperlima ghanimah tanpa menyebut haji; seandainya haji sudah wajib saat itu, beliau tentu menyebutnya. Iman disebut sebagai penegasan bahwa ia asas bagi empat perkara sesudahnya.",
-    "hlm": "436–437"
+    "hlm": "436–437",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Kedua: makna agung haji beliau. Kaum Muslimin telah belajar shalat dan ibadah lain; kini beliau mengajarkan manasik setelah tradisi jahiliah di musim haji dihapus bersama penghancuran berhala di Baitullah. Haji adalah seruan Ibrahim atas perintah Allah yang telah dicampuri tradisi batil dan syirik; Islam datang membersihkannya, maka orang datang dari segala penjuru agar dapat berhaji dengan benar bersama beliau.",
-    "hlm": "437"
+    "hlm": "437",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Haji itu juga pertemuan yang dirindukan: kaum Muslimin yang telah banyak dan tersebar ingin bertemu beliau dan mendapat nasihat, dan beliau pun merindukan mereka, terutama yang baru masuk Islam dan belum sempat duduk bersama beliau. Beliau ingin bertemu rombongan hasil jihad selama 23 tahun, menyampaikan ajaran Islam dengan ringkas dan padat, dan dari wajah mereka melihat generasi mendatang.",
-    "hlm": "438"
+    "hlm": "438",
+    "tema": [
+     "ibadah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Ketiga: khutbah Wada' ditujukan bukan hanya kepada yang hadir di 'Arafah, tetapi kepada semua generasi. Ribuan mu'allaf yang mengelilingi beliau dengan taat padahal sebelumnya memusuhi menjadi bukti janji Allah menolong rasul-rasul-Nya (dikutip QS al-Mu'minun: 51, seperti tertulis di kitab).",
-    "hlm": "438–sekitar 439"
+    "hlm": "438–sekitar 439",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Tema pertama khutbah: kesucian darah dan harta sesama Muslim, seakan beliau terilhami oleh penyimpangan yang akan dilakukan sebagian umat; di akhir khutbah wasiat ini diulang dengan penegasan persaudaraan dan larangan mengambil harta saudara tanpa kerelaan.",
-    "hlm": "sekitar 439"
+    "hlm": "sekitar 439",
+    "tema": [
+     "akhlak",
+     "politik"
+    ]
    },
    {
     "teks": "Tema kedua: bukan sekadar nasihat, tetapi keputusan (qarar) yang diumumkan kepada semua orang dan generasi: segala praktik jahiliah, seperti fanatisme kabilah, pembedaan berdasarkan bahasa, keturunan, dan ras, penghambaan sesama manusia, dan pemerasan riba, dinyatakan tidak berlaku dan diletakkan di bawah telapak kaki. Orang yang mengaku maju tetapi membangkitkannya kembali sebenarnya mundur ke gua-gua sejarah yang gelap.",
-    "hlm": "sekitar 440"
+    "hlm": "sekitar 440",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Tema ketiga: penyesuaian zaman dengan nama-nama bulan. Menurut Mujahid dan lainnya, orang Arab jahiliah berhaji dua tahun pada satu bulan lalu dua tahun pada bulan berikutnya; sebagian ulama menyebut mereka mengira setahun dua belas bulan ditambah lima belas hari, sehingga haji jatuh di Ramadhan, Syawwal, Dzulqa'dah, atau bulan apa saja. Haji Abu Bakar tahun 9 H jatuh pada Dzulqa'dah karena perhitungan itu, sedangkan haji Wada' tepat pada 10 Dzulhijjah, dan beliau mengumumkan penghapusan hisab lama. Al-Qurthubi: maknanya waktu haji telah kembali ke asal yang ditetapkan Allah ketika menciptakan langit dan bumi.",
-    "hlm": "sekitar 441"
+    "hlm": "sekitar 441",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Tema keempat: wasiat berlaku baik kepada wanita, yang menghapus segala bentuk penganiayaan dan mengokohkan hak serta kehormatan mereka; penegasan ini perlu karena kaum Muslimin baru dekat dengan tradisi jahiliah yang mengabaikan wanita, dan agar umat selalu sadar beda kehormatan wanita dalam Islam dengan cara orang yang mempermainkan wanita.",
-    "hlm": "sekitar 441–sekitar 442"
+    "hlm": "sekitar 441–sekitar 442",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Tema kelima: beliau meletakkan semua persoalan manusia di hadapan dua sumber nilai, Kitabullah dan Sunnah Rasul-Nya; jaminan tidak tersesat berlaku untuk semua generasi, dan kemajuan peradaban apa pun tidak boleh mengalahkan atau menentang keduanya.",
-    "hlm": "sekitar 442"
+    "hlm": "sekitar 442",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Tema keenam: hubungan penguasa dan rakyat adalah ketaatan selama penguasa menjalankan hukum Allah dan Sunnah, apa pun keturunan, warna kulit, dan rupanya; bila menyimpang, tidak wajib taat. Penguasa tidak punya keistimewaan di hadapan hukum Kitab dan Sunnah; ia hanya orang yang dipercaya kaum Muslimin menjalankan hukum Allah, sehingga syariat tidak mengenal kekebalan hukum atau hak istimewa.",
-    "hlm": "sekitar 442–sekitar 443"
+    "hlm": "sekitar 442–sekitar 443",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Setelah tugas dakwah tuntas turun QS al-Ma'idah: 3, dan beliau ingin menenangkan hati dengan kesaksian umat di hadapan Allah, maka beliau bertanya dan mereka serempak bersaksi; lalu beliau menunjuk ke langit dan berkata tiga kali 'Ya Allah, saksikanlah'.",
-    "hlm": "sekitar 443–444"
+    "hlm": "sekitar 443–444",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Al-Buthy menutup dengan renungan: kesaksian itu juga kesaksian kaum Muslimin setiap generasi, tetapi tanggung jawab dakwah kini berpindah ke pundak umat yang belum menunaikannya sepenuhnya. Lalu beliau menyempurnakan haji, minum Zamzam, dan kembali ke Madinah melanjutkan jihad.",
-    "hlm": "444"
+    "hlm": "444",
+    "tema": [
+     "dakwah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -414,11 +470,19 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
   "pelajaran": [
    {
     "teks": "Kitab memaknai Haji Wada' sebagai saat Rasulullah ﷺ menyaksikan buah dakwah lebih dari dua puluh tahun, ketika kabilah-kabilah Arab berhimpun siap menjalankan syariat dan menjadi saksi atas penyampaian risalah.",
-    "hlm": "561"
+    "hlm": "561",
+    "tema": [
+     "dakwah",
+     "ibadah"
+    ]
    },
    {
     "teks": "Kitab menyebut kepulangan tanpa beristirahat sesudah manasik dimaksudkan agar perjuangan itu terasa murni karena Allah dan di jalan-Nya.",
-    "hlm": "566"
+    "hlm": "566",
+    "tema": [
+     "akhlak",
+     "ibadah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -584,59 +648,104 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
   "pelajaran": [
    {
     "teks": "Ruqyah (jampi-jampi) disyariatkan, yaitu membaca ta'awwudz dan doa perlindungan; dalilnya hadits 'Aisyah tentang beliau meniup diri dengan mu'awwidzat. Beliau juga meruqyah para sahabat, antara lain dengan doa: wahai Rabb manusia, hilangkan penyakit ini dan sembuhkanlah (Muslim dari 'Aisyah); dan QS al-Isra': 82 menyebut Al-Qur'an sebagai penawar.",
-    "hlm": "455"
+    "hlm": "455",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Beda doa dengan ruqyah: dalam ruqyah ditambah mengusap dengan tangan dan meniup dengan mulut, tanpa menyemburkan ludah.",
-    "hlm": "455"
+    "hlm": "455",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Imam Malik, Syafi'i, Ahmad, Ishaq, dan Abu Tsaur membolehkan mengambil upah dari ruqyah; Abu Hanifah merinci: mengajarkan Al-Qur'an tidak boleh dibayar, sedangkan ruqyah boleh. Dalilnya kisah dalam Bukhari dan Muslim: sejumlah sahabat yang ditolak singgah di sebuah kampung meruqyah kepala kampung yang tersengat dengan al-Fatihah hingga sembuh dan diberi kambing; setelah dilaporkan, beliau tersenyum, bertanya dari mana ia tahu al-Fatihah itu ruqyah, menyuruh mengambil kambing itu dan meminta bagian.",
-    "hlm": "455–456"
+    "hlm": "455–456",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "An-Nawawi, Ibnu Hajar, dan lainnya mengutip ijma' tentang kebolehan ruqyah dengan tiga syarat: dengan kalam Allah atau nama dan sifat-Nya; dengan bahasa Arab atau bacaan lain yang dimengerti maknanya; dan meyakini bahwa ruqyah itu sendiri tidak berpengaruh, hanya dengan izin dan kekuasaan Allah. Syarat ini dikuatkan hadits Muslim dari 'Auf bin Malik.",
-    "hlm": "456"
+    "hlm": "456",
+    "tema": [
+     "ibadah",
+     "akidah"
+    ]
    },
    {
     "teks": "Di antara ruqyah yang beliau bacakan untuk diri sendiri adalah mu'awwidzat setelah usaha sihir Labid bin al-A'sham (Bukhari dan Muslim). Jumhur kaum Muslimin mengakui sihir itu ada, berdasar hadits itu, penyebutannya dalam Al-Qur'an, dan kenyataan bahwa ia bisa dipelajari (QS al-Baqarah: 102).",
-    "hlm": "456–sekitar 457"
+    "hlm": "456–sekitar 457",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Dua kemusykilan dijawab. Pertama, mengakui adanya sihir tidak berarti mengakui ia berpengaruh dengan sendirinya; sama seperti mengatakan racun berbahaya atau obat bermanfaat, pengaruhnya milik Allah, sebagaimana QS al-Baqarah: 102 menafikan mudarat sihir kecuali dengan izin Allah. Kedua, sihir yang mengenai Nabi ﷺ hanya menyentuh jasad, seperti penyakit biasa; kemaksuman beliau tidak berarti bebas dari penyakit. Al-Qadhi 'Iyadh: hal itu tidak mengurangi kesucian tabligh karena ada dalil dan ijma' tentang kemaksuman beliau dalam tabligh; sihir itu termasuk perkara dunia yang boleh menimpa beliau.",
-    "hlm": "sekitar 457–458"
+    "hlm": "sekitar 457–458",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Menurut al-Buthy, orang yang tersihir seperti orang sakit yang mengalami khayalan tak berdasar akibat keadaan tubuhnya (sebagian kata rusak); dalam hal ini para nabi dan manusia biasa sama.",
-    "hlm": "458"
+    "hlm": "458",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Kisah sihir itu justru menjadi bukti pemuliaan dan penjagaan Allah: beliau terus berdoa sampai Allah memberitahukan perbuatan Labid secara rahasia. Hadits 'Aisyah (Bukhari dan Muslim): Labid bin al-A'sham dari Bani Zuraiq menyihir beliau sehingga terbayang seakan melakukan sesuatu padahal tidak; lalu dua orang datang, satu di dekat kepala dan satu di dekat kaki, menyebut beliau tersihir oleh Labid dengan sisir, rambut rontok, dan mayang kurma kering, di sumur Dzarwan. Beliau mendatangi sumur itu bersama beberapa sahabat; ketika 'Aisyah bertanya apakah sihir itu dikeluarkan, beliau menjawab Allah telah menyembuhkannya dan beliau tidak ingin membangkitkan keburukan di tengah manusia, lalu memerintahkan sumur itu ditimbun.",
-    "hlm": "458–459"
+    "hlm": "458–459",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Beda mukjizat dan sihir: mukjizat disertai pernyataan kenabian dan tantangan untuk menandinginya, sedangkan tukang sihir tidak mungkin mengaku nabi. Kekuatan sihir juga terbatas dan tidak mengubah hakikat sesuatu: tali dan tongkat para penyihir Fir'aun tidak berubah menjadi ular, yang terkena hanya pandangan orang (QS Thaha: 66; QS al-A'raf: 116).",
-    "hlm": "459"
+    "hlm": "459",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Keutamaan Abu Bakar, empat bukti: (1) hanya ia yang menangkap maksud sabda tentang hamba yang diberi pilihan, sehingga Abu Sa'id al-Khudri yang semula heran akhirnya mengakui Abu Bakar paling tahu di antara mereka; (2) pernyataan bahwa ia orang yang paling berjasa dengan harta dan persahabatan; (3) hadits permintaan menulis wasiat, yang menurut al-Buthy merupakan nash tegas tentang pengangkatan Abu Bakar sebagai khalifah; (4) penunjukannya sebagai pengganti imam shalat dan jawaban keras beliau atas keberatan 'Aisyah.",
-    "hlm": "460"
+    "hlm": "460",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Hikmah Ilahi menakdirkan beliau tidak mengambil sumpah dan tidak menuliskan pengangkatan itu, agar khilafah tidak menjadi sistem pewarisan yang merusak kaidah bahwa khalifah harus memenuhi syarat kelayakan.",
-    "hlm": "460"
+    "hlm": "460",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Keutamaan-keutamaan itu menguatkan baiat kepada Abu Bakar tetapi tidak meremehkan sahabat lain, terutama 'Ali, yang dalam Perang Khaibar disebut beliau sebagai orang yang dicintai Allah dan Rasul-Nya saat diberi panji. Urusan khilafah telah selesai tanpa perpecahan, dan Abu Bakar serta 'Ali saling mengakui keutamaan; menurut al-Buthy bodoh bila setelah 14 abad orang masih menyulut perpecahan karena soal siapa yang lebih berhak.",
-    "hlm": "sekitar 461"
+    "hlm": "sekitar 461",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Larangan menjadikan kubur sebagai masjid sangat keras, karena dikhawatirkan berlebihan dalam penghormatan hingga berujung kekafiran seperti umat terdahulu. Bentuknya antara lain membangun masjid di atas kubur atau menjadikan sekelilingnya tempat shalat. Sebagian ulama mengharamkan, sebagian memakruhkan; yang memakruhkan sangat memperketat bila kubur berada di antara orang shalat dan kiblat. Shalatnya tetap sah, sebab keharaman tidak mesti membatalkan, seperti shalat di tanah curian.",
-    "hlm": "sekitar 461"
+    "hlm": "sekitar 461",
+    "tema": [
+     "ibadah",
+     "akidah"
+    ]
    },
    {
     "teks": "An-Nawawi: ketika para sahabat dan tabi'in memperluas Masjid Nabawi hingga mencakup rumah para istri Nabi ﷺ, termasuk kamar 'Aisyah tempat beliau, Abu Bakar, dan 'Umar dikuburkan, mereka membangun dinding tinggi melingkari kubur agar tidak tampak dari dalam masjid dan orang awam tidak shalat menghadapnya, lalu membangun dua dinding di dua sudut utara dan mempertemukannya agar tidak ada yang shalat menghadap kubur.",
-    "hlm": "sekitar 461–462"
+    "hlm": "sekitar 461–462",
+    "tema": [
+     "ibadah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -946,27 +1055,46 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
   "pelajaran": [
    {
     "teks": "Bagian akhir sirah mengungkap hakikat terbesar kehidupan: hanya Allah yang kekal, tidak ada yang dapat menolak keputusan-Nya; kematian dan sakaratul maut adalah cara Allah menundukkan seluruh penghuni dunia, penguasa maupun rakyat, rasul maupun orang biasa.",
-    "hlm": "452"
+    "hlm": "452",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Banyak orang tertipu oleh kekuatan, ilmu, atau penemuan yang dicapainya, lalu tiba-tiba dihempaskan oleh kematian ke hadapan Allah sebagai hamba. Seluruh ilmu dan teknologi modern tidak akan mampu menolak kematian; bila tidak mampu, hendaknya mereka merenungkan kubur yang menanti.",
-    "hlm": "sekitar 453"
+    "hlm": "sekitar 453",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Mudah bagi Allah membebaskan Rasul-Nya dari sakaratul maut, tetapi hikmah-Nya menghendaki ketentuan itu berlaku bagi semua, betapapun tinggi kedudukannya, agar manusia hidup dalam tauhid dan sadar bahwa semuanya akan datang kepada Allah sebagai hamba. Tidak ada orang yang boleh merasa tidak perlu banyak mengingat kematian setelah kekasih Allah pun tidak luput darinya (QS az-Zumar: 30; QS al-Anbiya': 34–35).",
-    "hlm": "sekitar 453–454"
+    "hlm": "sekitar 453–454",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Dengan demikian, di akhir sirah kita berhadapan dengan dua hakikat penopang iman: tauhidullah dan ubudiyah yang menyeluruh, yang telah difitrahkan Allah pada semua manusia.",
-    "hlm": "454"
+    "hlm": "454",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Perasaan beliau menjelang sakaratul maut: ketika kaum Muslimin shalat subuh hari Senin dan beliau muncul dari balik tirai sambil tersenyum, pikiran beliau terpusat sepenuhnya pada umatnya dan nasib mereka sepeninggal beliau. Senyum itu ungkapan cinta, doa, dan perhatian; pemandangan sahabat yang khusyuk menenangkan hati beliau bahwa kebenaran yang disampaikan telah diterima, sampai pemandangan itu mengalahkan derita sakaratul maut yang mulai menjalar.",
-    "hlm": "462"
+    "hlm": "462",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Pandangan terakhir itu diharapkan menjadi saksi antara mereka dan Allah serta penyambung menuju pertemuan di telaga. Hikmah Allah menghendaki pandangan terakhir beliau adalah kepada orang yang shalat, sehingga shalat menjadi pesan terakhir beliau; al-Buthy menutup dengan seruan kepada pembaca: shalat, shalat.",
-    "hlm": "462–463"
+    "hlm": "462–463",
+    "tema": [
+     "akhlak",
+     "ibadah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1186,23 +1314,38 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
   "pelajaran": [
    {
     "teks": "Dalil pertama disyariatkannya ziarah: ziarah kubur disyariatkan secara umum; Nabi ﷺ biasa mendatangi al-Baqi' pada malam hari untuk memberi salam, mendoakan, dan memohonkan ampun bagi penghuninya. Kubur beliau termasuk dalam keumuman hukum itu.",
-    "hlm": "468–469"
+    "hlm": "468–469",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Dalil kedua: ijma' sahabat, tabi'in, dan generasi sesudahnya bahwa setiap melewati Raudhah mereka menziarahi kubur Nabi ﷺ; penulis menyebut hal ini diriwayatkan para imam dan jumhur ulama, termasuk Ibnu Taimiyah.",
-    "hlm": "469"
+    "hlm": "469",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Dalil ketiga: banyak sahabat menziarahi kubur Nabi ﷺ, di antaranya Bilal (riwayat Ibnu 'Asakir, sanad jayyid), Ibnu 'Umar (riwayat Malik dalam al-Muwaththa'), dan Abu Ayyub (riwayat Ahmad), dan tidak ada riwayat bahwa mereka mengingkarinya.",
-    "hlm": "469"
+    "hlm": "469",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Dalil keempat: riwayat Ahmad dengan sanad shahih tentang pesan Nabi ﷺ kepada Mu'adz bin Jabal ketika diutus ke Yaman, bahwa barangkali sesudah tahun itu Mu'adz akan melewati masjid dan kubur beliau. Penulis menjelaskan bahwa kata la'alla di sini mengandung harapan, sehingga isinya anjuran berziarah sekembali ke Madinah.",
-    "hlm": "469"
+    "hlm": "469",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Penulis mengingatkan bahwa meratap, bergelantungan di jendela kubur, atau mengusap-usapkan badan ke dindingnya adalah bid'ah yang diharamkan, seperti dilakukan orang-orang yang tidak berilmu.",
-    "hlm": "469"
+    "hlm": "469",
+    "tema": [
+     "ibadah"
+    ]
    }
   ],
   "rujukan_kitab": [],
@@ -1742,83 +1885,149 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
   "pelajaran": [
    {
     "teks": "Pelajaran masa Abu Bakar (1): khilafah Abu Bakar berlangsung melalui syura yang diikuti semua ahlul halli wal 'aqdi dari kalangan sahabat, termasuk 'Ali. Ini menunjukkan tidak ada nash al-Qur'an atau Sunnah yang menetapkan khilafah bagi orang tertentu; bila ada, tidak perlu syura dan para sahabat tidak akan berani melangkahinya.",
-    "hlm": "479"
+    "hlm": "479",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran masa Abu Bakar (2): perbedaan pendapat di Saqifah adalah hal wajar dalam membahas masalah, dan menjadi bukti bahwa syariat melindungi keragaman pendapat dalam perkara yang tidak ditegaskan nash. Kebenaran dalam perkara seperti itu dicapai dengan mengemukakan pandangan dan membahasnya secara objektif, bebas, dan jujur; justru syura dengan calon tunggal yang langsung disepakati adalah syura palsu. Penulis heran pada orang yang menuduh Islam diktator, tetapi ketika melihat syura sungguhan menyebutnya perpecahan.",
-    "hlm": "479"
+    "hlm": "479",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran masa Abu Bakar (3): nasihat 'Ali agar Abu Bakar tidak ikut turun memerangi kaum murtad membuktikan kecintaan 'Ali kepadanya, penerimaannya atas khilafah Abu Bakar, dan kerja sama yang tulus antara keduanya. Keterlambatan bai'at 'Ali, berapa pun lamanya, tidak bertentangan dengan hal itu; sebabnya menjaga perasaan Fathimah yang dengan ijtihadnya yakin berhak mewarisi ayahnya, bukan kedengkian atau ketidaksetujuan tersembunyi.",
-    "hlm": "479–480"
+    "hlm": "479–480",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran masa Abu Bakar (4): ketegasan Abu Bakar memerangi kabilah murtad, sampai meyakinkan sahabat yang semula enggan, memperlihatkan hikmah Allah yang mengangkat orang yang tepat untuk tugas yang tepat. Bahkan 'Umar yang terkenal tegar melemah tekadnya menghadapi badai itu.",
-    "hlm": "480"
+    "hlm": "480",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran masa Abu Bakar (5): wasiat atau penunjukan pengganti saja tidak mengesahkan imamah. Imamah baru sah setelah diajukan kepada kaum Muslimin dan mereka meridhainya; seandainya kaum Muslimin tidak meridhai 'Umar, wasiat Abu Bakar tidak bernilai. Karena itu khilafah 'Umar berdiri di atas syura tidak langsung (masyurah dhimniyyah) berupa persetujuan sahabat atas pilihan Abu Bakar.",
-    "hlm": "480"
+    "hlm": "480",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Penulis menjawab sangkaan bahwa pengangkatan 'Umar adalah calon tunggal yang jauh dari syura: Abu Bakar baru meminta orang menerima 'Umar setelah para tokoh sahabat bulat merekomendasikannya, pengangkatan itu dikukuhkan setelah orang banyak menyatakan dengar dan taat, dan kaum Muslimin sesudahnya sepakat atas keabsahannya. Inilah dalil ijma' bahwa imamah dapat terlaksana melalui istikhlaf dan 'ahd dengan syarat-syarat syar'i.",
-    "hlm": "478"
+    "hlm": "478",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Umar (1): banyak penulis kontemporer keliru menjadikan pemberhentian Khalid bahan untuk merendahkan kedudukannya. Tafsirnya terlihat dari ucapan dan pujian 'Umar sendiri. Ketika Khalid sakit, 'Umar menempuh dalam semalam perjalanan yang biasanya tiga hari, tetapi Khalid sudah wafat; ia duduk di pintu rumah Khalid sampai jenazah selesai diurus, membiarkan para perempuan menangisinya, dan memuji ibunya.",
-    "hlm": "sekitar 487"
+    "hlm": "sekitar 487",
+    "tema": [
+     "politik",
+     "metode"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Umar (2): kisah itu menyiratkan Khalid wafat dan dikubur di Madinah, dan ini pendapat sebagian sejarawan. Namun jumhur berpendapat Khalid wafat dan dikubur di Hamsh, dan inilah yang dikuatkan Ibnu Katsir dalam al-Bidayah: menurut riwayat yang kuat, setelah diberhentikan Khalid berumrah, kembali ke Syam, dan menetap di sana sampai wafat tahun 21 H. Ibnu Katsir juga meriwayatkan dari al-Waqidi pujian 'Umar ketika mendengar kabar wafatnya dari rombongan haji Hamsh.",
-    "hlm": "sekitar 487–488"
+    "hlm": "sekitar 487–488",
+    "tema": [
+     "metode"
+    ]
    },
    {
     "teks": "Pujian 'Umar kepada Khalid tidak bertentangan dengan perbedaan ijtihad di antara keduanya. Penulis meminta orang yang menggugat Khalid karena sikap 'Umar, atau menggugat 'Umar karena itu, membedakan antara sikap ijtihadi yang tetap berpahala apa pun hasilnya dengan penyimpangan pemikiran atau perilaku yang tidak mungkin dilakukan para sahabat.",
-    "hlm": "488"
+    "hlm": "488",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Umar (3): kerja sama 'Ali dan 'Umar sangat tulus. 'Ali menjadi penasihat utama 'Umar dan usulnya selalu dilaksanakan, sampai 'Umar berkata tanpa 'Ali ia akan celaka; 'Ali pun menasihatinya agar tidak berangkat sendiri ke Persia. Penulis bertanya: seandainya Rasulullah ﷺ telah menetapkan khilafah bagi 'Ali, mungkinkah 'Ali mendukung orang yang merampas haknya, dan mungkinkah seluruh sahabat sepakat mengabaikan perintah Nabi ﷺ?",
-    "hlm": "488–489"
+    "hlm": "488–489",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Umar (4): sebagaimana Abu Bakar tepat untuk zamannya, 'Umar adalah orang paling tepat pada zamannya. Jasa terbesar Abu Bakar ialah mengokohkan kembali Islam sebagai bangunan, negara, dan keyakinan setelah guncangan wafatnya Nabi ﷺ; jasa terbesar 'Umar ialah memperluas futuhat sampai Persia, Syam, dan Maghrib, membentuk diwan, dan mengokohkan negara Islam sebagai negara peradaban terkuat.",
-    "hlm": "489"
+    "hlm": "489",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Umar (5): cara pemilihan 'Utsman sama dengan pemilihan 'Umar, yaitu penunjukan pengganti, bedanya Abu Bakar menunjuk langsung sedangkan 'Umar menunjuk enam orang anggota syura lalu pemilihannya melalui musyawarah mereka dan bai'at kaum Muslimin. 'Ali termasuk enam orang itu dan menurut kitab yang pertama membai'at 'Utsman. Sampai masa itu umat masih satu jamaah; tidak ditemukan perdebatan apakah al-Qur'an atau Rasulullah ﷺ telah menunjuk khalifah, dan tidak ada yang menolak cara pengangkatan ketiga khalifah. Penulis menjanjikan pembahasan sebab perpecahan pada bagian 'Ali.",
-    "hlm": "489–490"
+    "hlm": "489–490",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Utsman (1): keutamaan masa 'Utsman ialah banyaknya penaklukan, seluruh Khurasan dan Afrika sampai Andalusia, penyatuan umat pada bacaan dan tulisan al-Qur'an yang terpercaya, dan perluasan Masjid Nabawi. Memakai 'Abdullah bin Sa'ad bin Abi Sarh dalam penaklukan tidak mengurangi kemuliaan 'Utsman, karena Islam menghapus dosa sebelumnya dan Ibnu Abi Sarh tetap lurus sesudahnya.",
-    "hlm": "498"
+    "hlm": "498",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Utsman (2): kebijakan 'Utsman mengangkat kerabatnya adalah ijtihad pribadinya yang ia pertahankan di hadapan banyak sahabat. Mengkritiknya harus tetap beradab dan tidak melupakan kedudukannya di sisi Nabi ﷺ, termasuk sabda beliau pada perang Tabuk bahwa apa pun yang dilakukan 'Utsman sesudah hari itu tidak membahayakannya. Kritik para sahabat ketika itu adalah upaya memperbaiki keadaan yang masih bisa diubah, sedangkan celaan sekarang terhadap peristiwa sejarah hanyalah kekurangajaran kepada sahabat. Rujukan yang dipegang hendaknya sejarawan tepercaya seperti ath-Thabari, Ibnu Katsir, dan Ibnul Atsir.",
-    "hlm": "498–499"
+    "hlm": "498–499",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Utsman (3): 'Abdullah bin Saba', seorang Yahudi dari Yaman yang datang ke Mesir pada masa 'Utsman, berperan besar menyulut fitnah dengan dalih mencintai 'Ali dan Ahlul Bait, antara lain dengan khurafat bahwa Muhammad ﷺ akan kembali dalam diri 'Ali. Gagal di Yaman, ia berhasil di Mesir, dan pengikutnya yang berangkat memberontak ke Madinah. Menurut penulis, perpecahan umat menjadi Sunni dan Syi'i bermula pada periode ini dan merupakan buah tangan Ibnu Saba', di samping penderitaan Ahlul Bait di tangan pemerintahan Umawiyah dan lainnya.",
-    "hlm": "499"
+    "hlm": "499",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Utsman (4): hubungan 'Ali dan 'Utsman sangat baik. 'Ali segera membai'atnya, bahkan menurut kebanyakan sejarawan seperti dikatakan Ibnu Katsir dialah yang pertama; ia menghalau para pemberontak di Juhfah, menasihati 'Utsman dengan tulus, dan mengerahkan al-Hasan dan al-Husain menjaganya. Kerasnya nasihat 'Ali di akhir masa itu lahir dari cinta, dan bukti cinta sejati adalah mengikuti dengan jujur dan istiqamah meneladani.",
-    "hlm": "499–500"
+    "hlm": "499–500",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Ali (1): tuntutan qishash bukan pokok perselisihan antara 'Ali dan pihak 'Aisyah, Thalhah, dan az-Zubair. Mereka hanya ingin qishash menjadi langkah pertama 'Ali, sedangkan 'Ali ingin menata keadaan dulu. Pandangan 'Ali akhirnya diterima semua pihak dan menjadi dasar ishlah, sehingga mereka sepakat menyerahkan urusan kepadanya dan pulang ke negeri masing-masing.",
-    "hlm": "510–sekitar 511"
+    "hlm": "510–sekitar 511",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Ali (2): yang menggagalkan kesepakatan itu adalah tipu daya para gembong fitnah, terutama Ibnu Saba', yang menyerang di kegelapan sehingga tiap pihak mengira pihak lain berkhianat. Para sahabat yang berhati bersih hanya bisa membela diri; buktinya mereka saling menahan diri bila berhadapan dengan orang yang dikenal. Jadi fitnah itu bukan karena kebodohan para sahabat, melainkan makar orang-orang susupan. Penulis mengkritik buku-buku tentang fitnah yang membahas korbannya panjang lebar tanpa menyebut para dalangnya, dan menilai cara penulisan seperti itu bagian dari makar itu sendiri.",
-    "hlm": "sekitar 511"
+    "hlm": "sekitar 511",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Ali (3): berdasarkan keikhlasan dan luasnya ilmu 'Ali, yang menjadi rujukan dan penasihat utama tiga khalifah sebelumnya, penulis mengikuti pendapat jumhur ulama bahwa 'Ali adalah khalifah yang sah sesudah 'Utsman dan Mu'awiyah dengan penolakannya termasuk pihak pemberontak (bughat). Namun Mu'awiyah melakukannya dalam rangka ijtihad, sehingga setelah menjadi sejarah kita tidak boleh terus mencaci dan memusuhinya; urusannya diserahkan kepada Allah.",
-    "hlm": "sekitar 511–512"
+    "hlm": "sekitar 511–512",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pelajaran masa 'Ali (4): Khawarij, yang semula membela 'Ali lalu memusuhinya, adalah korban ekstremisme. Akidah dan perilaku Islam berdiri di atas wasathiyah yang batasnya hanya dipahami melalui kaidah ilmu. Khawarij, menurut penulis seluruhnya orang Arab badui yang kasar dan emosional serta tidak mengenal kaidah ilmu, mengkafirkan 'Ali karena tahkim, lalu mengkafirkan pelaku dosa besar, bahkan sebagian mengkafirkan pelaku maksiat apa pun. Kegemaran mengkafirkan sesama Muslim karena sebab ringan hari ini adalah cermin pola pikir yang sama.",
-    "hlm": "sekitar 512–513"
+    "hlm": "sekitar 512–513",
+    "tema": [
+     "akidah",
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [

@@ -62,47 +62,80 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Disyariatkan pembagian ghanimah kepada yang ikut berperang setelah disisihkan seperlima dan salab (barang yang melekat pada musuh yang terbunuh). Salab boleh diambil oleh pembunuhnya, berdasarkan hadits bahwa siapa yang membunuh musuh berhak atas salabnya. Seperlima diserahkan kepada golongan yang disebut dalam al-Anfal: 41, dan sisanya dibagi kepada pasukan.",
-    "hlm": "sekitar 265–266"
+    "hlm": "sekitar 265–266",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Cara pembagian ini disepakati para imam mazhab untuk harta bergerak; untuk tanah mereka berselisih, sebagaimana dibahas pada rampasan Bani Nadhir.",
-    "hlm": "sekitar 266"
+    "hlm": "sekitar 266",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Hukum 'azl dan pembatasan kelahiran: termasuk di dalamnya menggugurkan nuthfah sebelum ditiupkan ruh dan apa yang kini disebut keluarga berencana. Hadits tentang perang ini jelas membolehkan 'azl, ditambah riwayat Muslim dan hadits Jabir (al-Bukhari dan Muslim) bahwa para sahabat ber'azl di masa Rasulullah ﷺ ketika al-Qur'an masih turun.",
-    "hlm": "sekitar 266"
+    "hlm": "sekitar 266",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Berdasarkan hadits itu jumhur imam membolehkan 'azl dengan syarat persetujuan istri, karena 'azl berkaitan dengan haknya dan bisa merugikannya. 'Azl juga dibenarkan karena alasan seperti khawatir banyaknya tanggungan nafkah dan sempitnya rezeki.",
-    "hlm": "267"
+    "hlm": "267",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Ibnu Hazm berbeda dari jumhur dan mengharamkan 'azl secara mutlak, berdalil hadits Muslim bahwa 'azl adalah pembunuhan tersembunyi, riwayat Nafi' dari Ibnu 'Umar yang mengancam hukuman berat bila tahu anaknya ber'azl, dan riwayat bahwa 'Ali membenci 'azl. Ia menganggap hadits Jabir telah mansukh (al-Muhalla). Ibnu Hajar dalam Fathul Bari membantahnya dengan hadits at-Tirmidzi dan an-Nasa'i dari Jabir: Yahudi menyebut 'azl sebagai pembunuhan kecil, lalu Nabi ﷺ mendustakan mereka dan bersabda bila Allah hendak menciptakannya, tidak ada yang dapat mencegahnya.",
-    "hlm": "sekitar 267–268"
+    "hlm": "sekitar 267–268",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Menurut penulis, sabda 'pembunuhan tersembunyi' tidak bermakna haram, melainkan larangan tanzih sebagaimana pendapat jumhur. Klaim nasakh Ibnu Hazm tertolak oleh hadits Jabir yang diriwayatkan para imam yang enam kecuali Abu Dawud, ditambah riwayat Muslim bahwa hal itu sampai kepada Nabi ﷺ dan beliau tidak melarang. Seandainya kebolehan itu tidak berlangsung sampai wafat beliau, Jabir tidak akan berkata demikian.",
-    "hlm": "sekitar 268"
+    "hlm": "sekitar 268",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Menggugurkan nuthfah yang belum ditiupkan ruh mengikuti hukum 'azl. Sebagian ulama yang membolehkan 'azl mengharamkan pengguguran, mungkin karena tidak mau berqiyas dan menganggap mudghah lebih dekat pada bentuk manusia. Penulis menilai keberatan itu tidak jelas alasannya, kecuali karena kekhawatiran terhadap kesehatan ibu yang mengandung.",
-    "hlm": "sekitar 268"
+    "hlm": "sekitar 268",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Dari sini diketahui hukum keluarga berencana dengan sarana pencegah kehamilan sebagai pengganti 'azl: boleh, asalkan dengan sarana yang dibolehkan jumhur, tidak membahayakan istri, dan dengan persetujuan suami-istri. Penulis tidak mengetahui fuqaha yang menentang, kecuali riwayat al-Hafizh Waliyyuddin al-'Iraqi dari dua syaikh (salah satunya 'Izzuddin bin 'Abdis Salam) yang mengharamkan wanita memakai obat pencegah kehamilan; Ibnu Yunus menambahkan, meskipun suami setuju. Menurut penulis pendapat ini tertolak oleh sunnah dan pendapat jumhur.",
-    "hlm": "sekitar 268"
+    "hlm": "sekitar 268",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Kebolehan itu disyaratkan kerelaan suami-istri tanpa paksaan atau pengarahan pihak luar, karena yang boleh bagi individu belum tentu boleh dipaksakan kepada masyarakat; ini kaidah fikih yang disepakati (penulis memberi contoh talak). Menurut penulis, KB sebagai urusan suami-istri tidak bermasalah, tetapi sebagai prinsip yang digalakkan umum atau falsafah hidup yang dijejalkan lewat media, ia berbahaya dan harus ditentang; ia menyebutnya rencana musuh Islam dan mengingatkan agar waspada terhadap isu kesulitan produksi dan resesi ekonomi.",
-    "hlm": "sekitar 269"
+    "hlm": "sekitar 269",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Cara Nabi ﷺ menghadapi ulah 'Abdullah bin Ubay menunjukkan kecerdasan yang Allah karuniakan dalam membina masyarakat. Ucapannya cukup menjadi alasan untuk membunuhnya, tetapi beliau menghadapinya dengan lapang dada, padahal di pasukan banyak munafik yang mencari kesempatan. Beliau memberangkatkan pasukan di luar kebiasaan sehari semalam agar tidak ada kesempatan membicarakannya, menolak tawaran putra Ibnu Ubay, dan menjelaskan alasannya kepada 'Umar. Hasilnya, Ibnu Ubay justru dikecam kaumnya sendiri.",
-    "hlm": "sekitar 269–270"
+    "hlm": "sekitar 269–270",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Orang munafik diperlakukan sama dengan Muslim dalam hukum peradilan dunia, meskipun tetap harus diwaspadai. Penulis mengingatkan bahwa semua sifat bijak itu bersumber dari kenabian; keliru besar menganalisisnya terlepas dari kenabian dan kerasulan, karena metode itu sengaja dipilih musuh Islam untuk menjauhkan kaum Muslimin dari merenungkan kenabian Muhammad ﷺ.",
-    "hlm": "270"
+    "hlm": "270",
+    "tema": [
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -299,15 +332,27 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Kitab menyatakan Perang Bani Mushthaliq secara militer singkat, tetapi peristiwa yang ditimbulkan munafik di dalamnya mengguncang masyarakat sekaligus memberi pelajaran berharga dan melahirkan beberapa ketetapan syariat.",
-    "hlm": "386"
+    "hlm": "386",
+    "tema": [
+     "politik",
+     "jihad"
+    ]
    },
    {
     "teks": "Kitab menganalisis pergeseran strategi musuh: setelah lima tahun gagal dengan senjata, mereka menyerang lewat akhlak dan kehormatan pribadi Rasulullah ﷺ.",
-    "hlm": "389"
+    "hlm": "389",
+    "tema": [
+     "politik",
+     "keluarga"
+    ]
    },
    {
     "teks": "Kitab menilai beliau menghadapi munafik dengan sabar dan lemah lembut, padahal kaum Muslimin sudah geram, sebagaimana QS at-Taubah: 126 menyebut munafik diuji setiap tahun tanpa bertobat.",
-    "hlm": "390–391"
+    "hlm": "390–391",
+    "tema": [
+     "akhlak",
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -470,55 +515,99 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Hudaibiyah adalah bentuk pengaturan Ilahi untuk menampakkan tindakan kenabian. Rahasia keberhasilannya terkait dengan hal gaib dalam ilmu Allah, sehingga para sahabat yang lebih banyak bersandar pada pertimbangan akal merasa heran. Karena itu kitab menilai perdamaian ini, dengan pendahuluan, isi, dan hasilnya, sebagai dasar penting untuk meluruskan dan mengukuhkan aqidah.",
-    "hlm": "309–310"
+    "hlm": "309–310",
+    "tema": [
+     "politik",
+     "akidah"
+    ]
    },
    {
     "teks": "Hikmah pertama: Hudaibiyah adalah pendahuluan bagi penaklukan Makkah; kitab mengutip Ibnul Qayyim bahwa perdamaian ini adalah pintu dan kunci penaklukan itu. Sudah menjadi kebiasaan Allah menampakkan pendahuluan sebelum peristiwa besar.",
-    "hlm": "sekitar 310"
+    "hlm": "sekitar 310",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Dengan perdamaian itu orang merasa aman, kaum Muslimin leluasa bergaul dengan orang kafir untuk berdakwah dan memperdengarkan al-Qur'an, dan orang yang menyembunyikan keislaman berani menampakkannya. Karena itu al-Qur'an menyebutnya fath (kemenangan), seperti dalam al-Fath: 27.",
-    "hlm": "sekitar 310–311"
+    "hlm": "sekitar 310–311",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    },
    {
     "teks": "Hikmah kedua: Allah hendak menampakkan perbedaan antara wahyu kenabian dan rekayasa pemikiran manusia. Para sahabat menilai tindakan Nabi ﷺ sebagai tindakan manusia biasa, sedangkan beliau bertindak di atas pijakan kenabian, seperti tampak dari jawaban beliau kepada 'Umar: beliau utusan Allah, tidak menyelisihi-Nya, dan Dia pasti menolongnya. Kitab mengaitkannya dengan al-Fath: 3.",
-    "hlm": "311"
+    "hlm": "311",
+    "tema": [
+     "akidah",
+     "politik"
+    ]
    },
    {
     "teks": "Penyesalan 'Umar atas ucapannya hari itu (riwayat Ahmad dan lainnya: ia terus berpuasa, shalat, bersedekah, dan memerdekakan budak sebagai penebus) serta keengganan para sahabat bercukur dijadikan bukti bahwa penilaian mereka terbatas pada ukuran akal dan pengalaman.",
-    "hlm": "311"
+    "hlm": "311",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Pesan Nabi ﷺ kepada 'Utsman agar menemui kaum mukmin di Makkah dan mengabarkan kemenangan yang akan datang menunjukkan keyakinan kenabian. Kekagetan para sahabat hilang setelah surat al-Fath dibacakan, dan mereka sadar bahwa penerimaan syarat itu adalah sumber kemenangan bagi mereka dan kekalahan bagi kaum musyrik. Kitab bertanya: adakah bukti kenabian yang lebih nyata dari ini?",
-    "hlm": "sekitar 312"
+    "hlm": "sekitar 312",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Hikmah ketiga: Allah menghendaki penaklukan Makkah terjadi secara damai dan penuh rahmat, bukan lewat tragedi, sehingga manusia berduyun-duyun masuk agama Allah. Hudaibiyah menjadi pendahuluan agar pikiran para sahabat matang dan siap menerima kebenaran itu.",
-    "hlm": "314"
+    "hlm": "314",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    },
    {
     "teks": "Hukum 1, meminta bantuan non-Muslim di luar keadaan perang: pencari kabar yang diutus, Basyar bin Sufyan, adalah seorang musyrik dari Khuza'ah. Kitab menegaskan bahwa hukumnya bergantung pada keadaan orang yang dimintai bantuan; bila tidak dapat dipercaya, tidak boleh. Menurut kitab, meminta bantuan mereka dalam urusan damai tampaknya juga boleh.",
-    "hlm": "314"
+    "hlm": "314",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Hukum 2, tabiat syura: syura disyariatkan tetapi menurut penulis tidak mengikat pemimpin; tujuannya mendapatkan pandangan dan kemaslahatan atau kerelaan hati. Pemimpin boleh mengambil pendapat lain selama tidak bertentangan dengan nash al-Qur'an, Sunnah, dan ijma'. Catatan penerjemah (catatan kaki 199) menyebut jumhur ulama berpendapat syura mengikat pemimpin.",
-    "hlm": "314–315"
+    "hlm": "314–315",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Contohnya: Nabi ﷺ semula menerima usul Abu Bakar untuk terus berangkat, tetapi setelah untanya berhenti beliau meninggalkan usul itu dan menerima syarat-syarat perdamaian tanpa meminta pendapat siapa pun, bahkan tanpa memedulikan keberatan sebagian sahabat. Artinya, syura tunduk pada wahyu dan hanya untuk mencari pandangan, bukan untuk pemungutan suara.",
-    "hlm": "315"
+    "hlm": "315",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Hukum 3, cinta dan tabarruk: gambaran 'Urwah tentang para sahabat menunjukkan bahwa iman kepada Rasulullah ﷺ tidak mungkin tanpa cinta yang membekas di hati, dan bahwa bertabarruk dengan bekas-bekas Nabi ﷺ disyariatkan; kitab menyebut hadits-hadits shahih tentang tabarruk dengan rambut, keringat, sisa air wudhu, dan ludah beliau.",
-    "hlm": "315–316"
+    "hlm": "315–316",
+    "tema": [
+     "akidah",
+     "akhlak"
+    ]
    },
    {
     "teks": "Hukum 4, berdiri di dekat orang yang duduk: pada dasarnya dilarang karena menyerupai penghormatan orang asing yang diingkari Islam. Namun dikecualikan keadaan khusus, seperti pengawal berdiri di sisi imam saat utusan musuh datang untuk menampakkan kemuliaan Islam dan menjaganya, sebagaimana al-Mughirah. Kitab menyamakannya dengan izin cara berjalan Abu Dujanah di Uhud yang hanya boleh di medan perang.",
-    "hlm": "316"
+    "hlm": "316",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Hukum 8, ihshar: tahallul, penyembelihan, dan bercukur yang dilakukan Nabi ﷺ menunjukkan bahwa orang yang terhalang menyelesaikan haji atau 'umrah boleh bertahallul dengan menyembelih kambing di tempat ia terhalang dan bercukur. Ia juga tidak wajib mengqadha bila haji atau 'umrahnya sunnah, sebab beliau tidak memerintahkan qadha dan tidak semua peserta Hudaibiyah ikut 'umrah tahun berikutnya.",
-    "hlm": "318"
+    "hlm": "318",
+    "tema": [
+     "ibadah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -782,19 +871,32 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Kitab menilai perjanjian ini kemenangan besar meski ada kelemahannya: Quraisy yang selama ini tidak mengakui Muslimin kini mengakui kekuatan mereka.",
-    "hlm": "412"
+    "hlm": "412",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Klausul ketiga menunjukkan Quraisy melepas peran kepemimpinan agama dan hanya memikirkan keselamatan sendiri. Tujuan perang Muslimin adalah kebebasan akidah (QS al-Kahfi: 29), dan dengan gencatan senjata jumlah Muslimin yang tidak lebih dari tiga ribu menjadi sepuluh ribu dua tahun kemudian pada Fathu Makkah.",
-    "hlm": "412–413"
+    "hlm": "412–413",
+    "tema": [
+     "politik",
+     "jihad"
+    ]
    },
    {
     "teks": "Klausul kedua menegaskan Quraisy pihak yang memulai perang (QS at-Taubah: 13); klausul pertama membatasi Quraisy menghalangi orang ke Masjidil Haram hanya untuk satu tahun.",
-    "hlm": "413"
+    "hlm": "413",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Klausul keempat, satu-satunya celah bagi Quraisy, menurut kitab tidak merugikan: Muslim sejati tidak akan lari, yang murtad tidak dibutuhkan, dan bagi yang masuk Islam di Makkah bumi Allah luas, seperti Habasyah dahulu. Klausul itu justru mencerminkan kecemasan Quraisy.",
-    "hlm": "413–414"
+    "hlm": "413–414",
+    "tema": [
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -935,63 +1037,112 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Tabiat perang Khaibar berbeda dari perang-perang sebelumnya. Sebelumnya peperangan terjadi karena faktor defensif: mempertahankan keberadaan kaum Muslimin dan membalas kebiadaban musuh. Khaibar menunjukkan bahwa dakwah Islam memasuki periode baru setelah Hudaibiyah: untuk pertama kalinya kaum Muslimin menjadi pihak yang memulai serangan.",
-    "hlm": "sekitar 323"
+    "hlm": "sekitar 323",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Menurut kitab, satu-satunya motif perang ini adalah dakwah: Yahudi Khaibar diperangi karena menolak kebenaran dan memusuhinya padahal sudah lama diseru dengan berbagai argumentasi. Buktinya, beliau menunggu subuh untuk mendengar adzan, dan pesan beliau kepada 'Ali agar mengajak mereka masuk Islam lebih dahulu.",
-    "hlm": "sekitar 323–324"
+    "hlm": "sekitar 323–324",
+    "tema": [
+     "jihad",
+     "dakwah"
+    ]
    },
    {
     "teks": "Hukum 1: boleh menyerang orang yang telah menerima dakwah Islam dan memahami hakikatnya tanpa peringatan atau dakwah baru. Ini madzhab asy-Syafi'i dan jumhur fuqaha; sampainya dakwah dan pemahaman yang benar tentang Islam adalah syarat yang disepakati.",
-    "hlm": "324"
+    "hlm": "324",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Hukum 2: empat perlima ghanimah dibagikan kepada yang berperang, satu saham bagi pejalan kaki dan tiga bagi penunggang kuda (satu untuk dirinya, dua untuk kudanya); seperlima (khumus) dibagikan kepada golongan yang disebut al-Anfal: 41. Abu Hanifah berpendapat penunggang mendapat dua saham, tetapi menurut kitab terbantah oleh pembagian Khaibar.",
-    "hlm": "324"
+    "hlm": "324",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Bagian Rasulullah ﷺ dari khumus, sepeninggal beliau, menurut Syafi'iyah dan Hanafiyah diserahkan untuk kemaslahatan kaum Muslimin; ada pula yang berpendapat diserahkan kepada khalifah untuk dimanfaatkan dan didistribusikan. Kitab menilai kedua pendapat hampir sama.",
-    "hlm": "324"
+    "hlm": "324",
+    "tema": [
+     "jihad",
+     "politik"
+    ]
    },
    {
     "teks": "Hukum 3: boleh memberi ghanimah kepada orang yang tidak ikut berperang tetapi hadir di tempat perang, setelah meminta izin pemilik hak. Riwayat Bukhari tidak menyebut izin, tetapi al-Baihaqi menambahkannya, dan tambahan riwayat shahih diterima. Al-Baihaqi juga meriwayatkan Aban bin Sa'id, yang pulang dari sariyah ke Najd setelah perang usai, tidak diberi bagian; kedua hadits dipadukan: yang pertama dengan izin jamaah, yang kedua tanpa izin.",
-    "hlm": "324–325"
+    "hlm": "324–325",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Tentang ghanimah di masa negara menggaji tentara: menurut Malik dan Abu Hanifah harta tidak bergerak tidak wajib dibagikan kepada prajurit, karena kemaslahatan dan darurat menuntutnya; harta bergerak wajib dibagikan dengan cara yang digariskan Rasulullah ﷺ sambil memperhatikan perkembangan sarana perang. Tidak mengapa membaginya menurut pangkat, asal negara tidak memonopolinya.",
-    "hlm": "325"
+    "hlm": "325",
+    "tema": [
+     "jihad",
+     "politik"
+    ]
    },
    {
     "teks": "Hukum 4: akad musaqah (penyerahan pengelolaan kebun dengan bagi hasil) disyariatkan menurut Malik, asy-Syafi'i, dan Ahmad berdasarkan muamalah Nabi ﷺ dengan penduduk Khaibar. Abu Hanifah tidak membolehkan karena menilai Khaibar ditaklukkan dengan kekerasan sehingga penduduknya menjadi milik beliau; kedua murid Abu Hanifah menyelisihinya. Para ulama berbeda apakah berlaku untuk semua pohon atau khusus kurma dan anggur; kebanyakan mencakup semua pohon.",
-    "hlm": "325"
+    "hlm": "325",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Tentang muzara'ah (menyerahkan tanah untuk ditanami dengan bagi hasil), jumhur Syafi'iyah melarangnya berdasarkan hadits Muslim yang melarang muzara'ah dan menyuruh sewa, kecuali bila mengikuti musaqah. Kitab menyimpulkan keduanya sah: larangan semula karena kebutuhan Muhajirin yang tak bertanah (hadits Jabir riwayat Muslim), lalu hilang setelah keadaan membaik, sebagaimana praktik di masa Nabi ﷺ dan para khalifah.",
-    "hlm": "325–326"
+    "hlm": "325–326",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Hukum 5: boleh mencium dan memeluk orang yang baru datang dari perjalanan jauh atau lama tidak bertemu, berdasarkan sambutan beliau kepada Ja'far (riwayat Abu Dawud, sanad shahih) dan kepada Zaid bin Haritsah (riwayat at-Tirmidzi dari 'Aisyah). Hadits Anas riwayat at-Tirmidzi yang melarang membungkuk, memeluk, dan mencium serta membolehkan berjabat tangan dipahami untuk pertemuan biasa yang berulang.",
-    "hlm": "326"
+    "hlm": "326",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Hukum 6: haram riba fadhl dalam pertukaran bahan makanan sejenis dengan takaran berbeda, berdasarkan hadits 'Ubadah bin ash-Shamit riwayat Muslim (emas, perak, tamar, gandum, tepung, garam) dan hadits Bukhari tentang larangan menukar kurma bagus dengan kurma buruk.",
-    "hlm": "326–327"
+    "hlm": "326–327",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Nabi ﷺ menunjukkan jalan yang halal: jual dulu kurma buruk, lalu dengan uangnya beli kurma bagus. Dari sini kitab menyimpulkan bolehnya 'bertawassul' memindahkan satu hukum ke hukum lain melalui perantara yang disyariatkan, misalnya pemberi piutang memberi zakat kepada orang yang berutang kepadanya yang tak mampu membayar, lalu menagihnya kembali sebagai pelunasan.",
-    "hlm": "327"
+    "hlm": "327",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Dua peristiwa luar biasa di Khaibar menjadi dukungan Allah bagi Nabi ﷺ: kesembuhan mata 'Ali seketika, dan wahyu tentang kambing beracun saat beliau hendak memakannya. Basyar menelannya sebelum beliau memberi tahu, dan itu menjadi qadha Allah; peristiwa ini memperjelas makna perlindungan Allah bagi Nabi-Nya.",
-    "hlm": "327–328"
+    "hlm": "327–328",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Kitab menilai riwayat yang lebih kuat, sejalan dengan az-Zuhri dan lainnya, adalah bahwa perempuan peracun itu masuk Islam; karena itu beliau tidak membunuhnya. Qishash tidak berlaku karena 'Islam menghapus yang sebelumnya': pembunuhan sebelum masuk Islam tergolong hirabah, dan hirabah berakhir dengan masuk Islam.",
-    "hlm": "328"
+    "hlm": "328",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pengusiran Yahudi Khaibar terjadi karena kejahatan dan kesombongan mereka sendiri; kitab menutup dengan menegaskan bahwa bumi diwariskan kepada hamba-hamba Allah yang shalih dan kemenangan akhir milik orang bertakwa.",
-    "hlm": "328"
+    "hlm": "328",
+    "tema": [
+     "politik",
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1339,11 +1490,19 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Kitab menjelaskan alasan urutan sasaran: Yahudi Khaibar ditunda karena Quraisy lebih besar dan terang-terangan menyerang; setelah Quraisy reda lewat gencatan senjata, tiba saatnya membuat perhitungan dengan Khaibar.",
-    "hlm": "440–441"
+    "hlm": "440–441",
+    "tema": [
+     "jihad",
+     "politik"
+    ]
    },
    {
     "teks": "Kisah al-Hubab menunjukkan beliau membedakan wahyu dan pendapat siasat, serta menerima usul sahabat.",
-    "hlm": "445"
+    "hlm": "445",
+    "tema": [
+     "politik",
+     "jihad"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -1582,135 +1741,247 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Setelah melihat kemenangan besar ini, tampaklah nilai dakwah dan peristiwa sebelumnya: hijrah, pengorbanan negeri, harta, keluarga, dan nyawa, jihad dan syahid; tak satu pun sia-sia. Itulah sunnatullah: tidak ada kemenangan tanpa Islam yang benar, tidak ada Islam tanpa 'ubudiyah, dan tidak ada 'ubudiyah tanpa pengorbanan.",
-    "hlm": "356"
+    "hlm": "356",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Kemenangan ini juga menjelaskan nilai Hudaibiyah yang semula mengejutkan 'Umar dan banyak sahabat, dan mengapa Allah menyebutnya fath. Kitab membandingkan: dulu Nabi ﷺ dan sahabat keluar dari Makkah sembunyi-sembunyi; kini kembali dengan jumlah lebih besar dan dihormati oleh yang dulu mengusir. Bilal yang dulu disiksa sambil berseru 'ahad', kini mengumandangkan adzan di atas Ka'bah.",
-    "hlm": "356–357"
+    "hlm": "356–357",
+    "tema": [
+     "politik",
+     "akidah"
+    ]
    },
    {
     "teks": "Pertama (perjanjian): pihak yang terikat perjanjian dengan kaum Muslimin, bila memerangi orang yang berada dalam perlindungan kaum Muslimin, boleh diperangi karena pengkhianatan itu dan perjanjiannya batal; ini disepakati ulama secara umum.",
-    "hlm": "357"
+    "hlm": "357",
+    "tema": [
+     "politik",
+     "jihad"
+    ]
    },
    {
     "teks": "Imam kaum Muslimin boleh menyerang secara mendadak musuh yang telah mengkhianati perjanjian tanpa pemberitahuan, sebagaimana doa Nabi ﷺ agar Quraisy tidak mengetahui kedatangannya. Namun bila pengkhianatan baru dikhawatirkan berdasarkan tanda-tanda kuat, imam tidak boleh langsung menyerbu; pembatalan perjanjian harus diberitahukan lebih dahulu (al-Anfal: 58).",
-    "hlm": "357–358"
+    "hlm": "357–358",
+    "tema": [
+     "jihad",
+     "politik"
+    ]
    },
    {
     "teks": "Pengkhianatan sebagian musuh dianggap pengkhianatan mereka semua selama tidak ada yang menolaknya secara jujur. Diamnya Quraisy dan persetujuan mereka atas serbuan sebagian orangnya dinilai sebagai pengkhianatan bersama, sebagaimana mereka masuk perjanjian karena mengikuti pemimpinnya. Contoh lain: sikap beliau terhadap Bani Quraizhah dan Bani Nadhir.",
-    "hlm": "358"
+    "hlm": "358",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Kedua (Hathib): perintah beliau mengejar perempuan pembawa surat di kebun Khakh adalah bukti kenabian, karena yang memberitahukannya adalah wahyu, sebagai dukungan Ilahi agar rencana kemenangan berjalan baik.",
-    "hlm": "358"
+    "hlm": "358",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Apakah boleh menyiksa tertuduh agar mengaku? Sebagian orang berdalil dengan ancaman 'Ali kepada perempuan itu dan dengan riwayat az-Zubair menyiksa paman Huyay bin Akhthab di Khaibar sampai harta yang disembunyikan ditemukan; sebagian pengkaji modern menisbatkan pendapat ini kepada Imam Malik.",
-    "hlm": "358–359"
+    "hlm": "358–359",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Pendapat yang benar menurut empat imam dan jumhur: tidak boleh menyiksa tertuduh yang kejahatannya belum terbukti dengan bukti sah demi mendapat pengakuan; ia tetap bebas sampai terbukti bersalah. Kisah perempuan itu bukan dalil karena kesalahannya sudah pasti melalui pemberitahuan Nabi ﷺ, dan ancaman melucuti pakaian untuk mengambil surat berbeda dengan penyiksaan; kasus paman Huyay terkait hakikat (bukan tuduhan) dan urusan perang dengan musuh.",
-    "hlm": "359"
+    "hlm": "359",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Penisbatan pendapat itu kepada Imam Malik dinilai batil dan bertentangan dengan madzhabnya: dalam al-Mudawwanah (riwayat Sahnun), Malik menyatakan pengakuan yang diberikan setelah diancam, diborgol, diteror, dipukul, atau dipenjara tidak boleh dijadikan dasar hukuman hadd, kecuali bila diakui dalam keadaan aman.",
-    "hlm": "359–360"
+    "hlm": "359–360",
+    "tema": [
+     "politik",
+     "metode"
+    ]
    },
    {
     "teks": "Teguran kepada Hathib dan ayat yang turun menunjukkan kaum Muslimin tidak boleh menjadikan musuh Allah sebagai teman setia yang diberi informasi perjuangan karena kasih sayang, walau Hathib dimaafkan. Wala' hanya kepada Allah. Penulis mengkritik banyak Muslim masa kini yang rajin beribadah tetapi menjalin hubungan atas dasar kerabat, harta, atau ambisi, dan menyebut mereka sumber kelemahan umat.",
-    "hlm": "360"
+    "hlm": "360",
+    "tema": [
+     "politik",
+     "akidah"
+    ]
    },
    {
     "teks": "Ketiga (Abu Sufyan): pemimpin utama setiap perang Makkah melawan Nabi ﷺ justru menjadi orang pertama yang mencegah perlawanan dan pelopor yang masuk Islam pada hari itu. Hikmahnya: Allah menghendaki Makkah ditaklukkan tanpa perang; Abu Sufyan masuk Islam di Marr azh-Zhahran agar kembali ke kaumnya dan mencabut gagasan perang dari benak mereka.",
-    "hlm": "sekitar 361"
+    "hlm": "sekitar 361",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Jaminan 'siapa masuk rumah Abu Sufyan selamat' juga untuk mengikat dan meneguhkan hatinya. Sebagian Anshar mengira beliau berbuat demikian karena cinta kampung halaman dan kerabat; turun wahyu, dan beliau menegaskan bahwa beliau hamba Allah dan Rasul-Nya, telah berhijrah kepada Allah dan kepada mereka, hidup dan mati di tengah mereka. Mereka menangis dan menjelaskan ucapan itu karena sangat ingin bersama Allah dan Rasul-Nya (riwayat Muslim dari Abu Hurairah).",
-    "hlm": "sekitar 361–362"
+    "hlm": "sekitar 361–362",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    },
    {
     "teks": "Islam berbeda dengan iman: yang dituntut dari orang kafir saat masuk Islam adalah penyerahan diri dan lisan kepada agama Allah, bukan kemantapan iman yang sempurna; iman tumbuh seiring konsistensi. Karena itu keislaman Abu Sufyan sah walau lahir setelah desakan, sebagaimana al-Hujurat: 14. Seorang Muslim juga tidak boleh menganggap Islamnya orang kafir di tengah perang sekadar takut pedang (an-Nisa': 94).",
-    "hlm": "sekitar 362–363"
+    "hlm": "sekitar 362–363",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Kebijakan menahan Abu Sufyan di mulut lembah agar melihat kekuatan Islam menjadi peneguh pertama keislamannya. Jawaban al-'Abbas, 'itu bukan kerajaan, melainkan kenabian', menurut kitab menjadi jawaban abadi atas setiap orang yang menuduh dakwah Nabi ﷺ untuk merebut kekuasaan atau menghidupkan nasionalisme, padahal beliau dulu menolak tawaran kerajaan di Makkah.",
-    "hlm": "363–sekitar 364"
+    "hlm": "363–sekitar 364",
+    "tema": [
+     "akidah",
+     "dakwah"
+    ]
    },
    {
     "teks": "Keempat (cara masuk Makkah): bacaan al-Fath berulang dan tunduknya beliau di Dzu Thuwa menunjukkan beliau memasuki Makkah dalam suasana khusyu' mengingat karunia Allah, bukan dengan kesombongan. Demikian seharusnya kaum Muslimin: ber-'ubudiyah dalam susah dan senang, kalah dan menang, tidak hanya merendah ketika ditimpa musibah.",
-    "hlm": "sekitar 364–365"
+    "hlm": "sekitar 364–365",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Hadits Bukhari itu juga menunjukkan disyariatkannya membaca al-Qur'an dengan suara merdu (tarannum) sesuai kaidah bacaan, disepakati Syafi'iyah, Hanafiyah, sebagian besar Malikiyah, dan lainnya. Riwayat larangan membaca dengan lagu dipahami sebagai lagu yang merusak pengucapan huruf dan kaidah tilawah.",
-    "hlm": "sekitar 365"
+    "hlm": "sekitar 365",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Perintah memasuki Makkah dari berbagai arah adalah strategi bijak: penduduk Makkah terpaksa memecah kekuatan sehingga perlawanan melemah. Tujuannya menghindari pertumpahan darah dan menjaga keamanan Tanah Haram, sejalan dengan larangan memerangi kecuali yang memulai dan jaminan keamanan bagi yang menutup pintu rumah.",
-    "hlm": "sekitar 365"
+    "hlm": "sekitar 365",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Kelima, 1 (larangan berperang di Tanah Haram): para ulama menyimpulkan tidak boleh berperang di Makkah. Orang musyrik dan ateis tidak boleh tinggal di sana, bahkan menurut Syafi'iyah dan kebanyakan mujtahid tidak boleh masuk (at-Taubah: 28). Pemberontak terhadap imam yang shalih, menurut jumhur, tetap diperangi bila tidak bisa disadarkan kecuali dengan perang; an-Nawawi menilai ini pendapat jumhur yang benar dan dinyatakan asy-Syafi'i.",
-    "hlm": "sekitar 365–367"
+    "hlm": "sekitar 365–367",
+    "tema": [
+     "jihad",
+     "ibadah"
+    ]
    },
    {
     "teks": "Asy-Syafi'i memahami larangan dalam hadits sebagai larangan memerangi dengan alat seperti manjaniq bila ada cara lain. Sebagian fuqaha berpendapat pemberontak tidak diperangi tetapi didesak sampai keluar dari Tanah Suci atau kembali taat. Tentang hukuman hadd, Malik dan asy-Syafi'i membolehkan pelaksanaannya di Makkah berdasarkan hadits Bukhari bahwa Tanah Haram tidak melindungi pelaku maksiat; Abu Hanifah (dan satu riwayat dari Ahmad) berpendapat pelaku aman di sana tetapi didesak keluar, lalu dihukum.",
-    "hlm": "sekitar 367"
+    "hlm": "sekitar 367",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Az-Zarkasyi menjelaskan kekhususan Makkah: orang kafir yang berlindung di tempat lain boleh diperangi secara menyeluruh, tetapi bila di Tanah Haram tidak boleh dengan cara itu. Penulis menambahkan: karena Allah menjanjikan Tanah Haram aman dan hanya dihuni kaum Muslimin, perang di sana hanya mungkin untuk melaksanakan hadd atau menghadapi pemberontak.",
-    "hlm": "sekitar 367"
+    "hlm": "sekitar 367",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Kelima, 2–3: berburu di Tanah Haram haram berdasarkan ijma'; buruan yang tertangkap wajib dilepas, dan bila mati wajib membayar ganti seperti orang berihram, kecuali lima binatang fawasiq (gagak, burung elang, kalajengking, tikus, dan anjing — kata sifat anjingnya rusak OCR) dan yang sejenis berbahaya. Haram menebang pohon yang tumbuh sendiri dan masih basah; tidak haram yang ditanam manusia, yang kering, menyembelih ternak, dan menggembalakan. Jumhur mengecualikan tumbuhan berbahaya dengan qiyas.",
-    "hlm": "368"
+    "hlm": "368",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Kelima, 4 (ihram saat memasuki Makkah): orang yang hendak masuk Makkah dan bukan orang yang sering bolak-balik (pedagang, pencari kayu, pekerja) tidak boleh masuk kecuali berihram. Pendapat masyhur tiga imam, fatwa Hanafiyah, dan riwayat Ibnu 'Abbas: wajib; jumhur Syafi'iyah: sunnah. Sebab perbedaannya, Nabi ﷺ memasuki Makkah pada hari penaklukan bersorban hitam tanpa ihram (riwayat Muslim); yang mewajibkan menjawab bahwa beliau saat itu bersiap perang karena khawatir dikhianati.",
-    "hlm": "368–369"
+    "hlm": "368–369",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Kelima, 5: haram mengizinkan non-Muslim tinggal di Makkah (dalilnya telah dijelaskan pada butir larangan berperang).",
-    "hlm": "369"
+    "hlm": "369",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Kelima, 6A (shalat di dalam Ka'bah): riwayat Bukhari dari Ibnu 'Abbas menafikan shalat, riwayat Muslim dan Bukhari dari Ibnu 'Umar dari Bilal menetapkannya (beliau masuk bersama Usamah, Bilal, dan 'Utsman bin Thalhah; shalat dengan dua tiang di kiri, satu di kanan, tiga di belakang, dari enam tiang). Riwayat Bilal diutamakan karena menetapkan dan memberi tambahan, serta berdasarkan penyaksian langsung, sedangkan Ibnu 'Abbas tidak ikut masuk; an-Nawawi menyebut ahli hadits sepakat mengambil riwayat Bilal.",
-    "hlm": "369–370"
+    "hlm": "369–370",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Asy-Syafi'i, Abu Hanifah, Ahmad, dan jumhur menyatakan shalat di dalam Ka'bah sah, sunnah maupun fardhu, bila menghadap salah satu dindingnya; Malik membedakan: sah untuk sunnah mutlak, tidak sah untuk fardhu dan rawatib.",
-    "hlm": "370"
+    "hlm": "370",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Kelima, 6B (gambar): beliau tidak masuk Ka'bah sebelum gambar dan patung dikeluarkan dan dihapus; riwayat Abu Dawud dari Jabir menyebut 'Umar diperintah menghapus semua gambar, dan riwayat Bukhari dari Usamah menyebut beliau meminta air untuk menghapus gambar yang tersisa. Kitab mengutip an-Nawawi: menggambar makhluk bernyawa haram dan termasuk dosa besar karena menyerupai ciptaan Allah; menggambar pohon dan benda tak bernyawa tidak haram; memasang gambar bernyawa di tempat mulia haram, di tempat yang diinjak tidak haram; tidak ada beda antara yang berbayang atau tidak, kecuali boneka mainan anak menurut al-Qadhi.",
-    "hlm": "370–371"
+    "hlm": "370–371",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Tentang fotografi, sebagian orang memandangnya berbeda dari lukisan tangan karena tidak tampak unsur menyerupai ciptaan Allah; penulis menyarankan kehati-hatian dengan berpegang pada lafaz hadits yang mutlak. Hukum memasang foto sama dengan gambar lain, dan obyek yang difoto berpengaruh: obyek haram tetap haram, sedangkan kebutuhan yang sangat demi kemaslahatan mungkin mendapat rukhshah. Penulis juga membantah keheranan orang modern atas larangan lukisan dan patung dengan menyatakan Islam punya landasan peradaban sendiri.",
-    "hlm": "371–372"
+    "hlm": "371–372",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Kelima, 6C (kunci Ka'bah): menurut umumnya ulama, hak memegang kunci dan mengurus Ka'bah tidak boleh dicabut dari keturunan Bani 'Abdud Dar dan Bani Syaibah sampai hari kiamat; an-Nawawi mengutip al-Qadhi 'Iyadh. Penulis menyatakan hak itu sampai kini masih di tangan mereka. 6D: penghancuran berhala adalah pemandangan pertolongan Allah; setiap berhala diremukkan bagian bawahnya lalu dipukul hingga roboh (Ibnu Ishaq dan lainnya).",
-    "hlm": "372–sekitar 373"
+    "hlm": "372–sekitar 373",
+    "tema": [
+     "ibadah",
+     "politik"
+    ]
    },
    {
     "teks": "Keenam (pidato): beliau membuka dengan pujian kepada Allah yang menepati janji, lalu mengumumkan masyarakat baru dengan al-Hujurat: 13, sehingga kebanggaan nenek moyang dan kabilah jahiliyah dikubur; tidak ada keutamaan Arab atas non-Arab kecuali takwa. Penulis mengkritik upaya masa kini menghidupkan kembali fanatisme jahiliyah yang telah dikubur empat belas abad lalu.",
-    "hlm": "sekitar 373"
+    "hlm": "sekitar 373",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Ketujuh, 1: perempuan ikut serta setara dengan laki-laki dalam tanggung jawab setiap Muslim, sehingga pemimpin harus mengambil bai'at dari mereka; karena itu mereka wajib mempelajari agama dan membekali diri dengan ilmu agar mampu menunaikan bai'atnya.",
-    "hlm": "374"
+    "hlm": "374",
+    "tema": [
+     "keluarga",
+     "politik"
+    ]
    },
    {
     "teks": "Ketujuh, 2: bai'at perempuan dengan ucapan, bukan jabat tangan, menunjukkan laki-laki tidak boleh menyentuh kulit perempuan ajnabi kecuali darurat seperti pengobatan atau mencabut gigi. Tradisi berjabat tangan yang meluas bukan darurat, karena tradisi tidak dapat mengubah hukum yang ditetapkan al-Qur'an atau Sunnah, kecuali hukum yang memang didasarkan pada tradisi.",
-    "hlm": "374"
+    "hlm": "374",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Ketujuh, 3: hadits bai'at menunjukkan laki-laki boleh mendengar perkataan perempuan ajnabi bila diperlukan, dan suara perempuan bukan aurat; ini pendapat jumhur termasuk Syafi'iyah. Sebagian Hanafiyah berpendapat suara perempuan aurat, tetapi menurut kitab terbantah oleh hadits-hadits shahih tentang bai'at ini.",
-    "hlm": "374"
+    "hlm": "374",
+    "tema": [
+     "keluarga"
+    ]
    },
    {
     "teks": "Kedelapan: asy-Syafi'i, Ahmad, dan lainnya berpendapat Makkah dimasuki secara damai, dengan Abu Sufyan sebagai wakil Quraisy dan syarat jaminan keamanan, kecuali enam orang. Abu Hanifah dan Malik berpendapat dengan kekuatan, berdalil masuknya pasukan bersenjata dan siap perang. Semuanya sepakat harta Makkah tidak dijarah sebagai ghanimah dan penduduknya tidak dijadikan tawanan; yang berpendapat 'kekuatan' beralasan Makkah punya kekhususan sebagai tanah suci, sehingga sebagian ulama, di antaranya Abu Hanifah, mengharamkan jual beli tanah dan rumah Makkah.",
-    "hlm": "374–sekitar 375"
+    "hlm": "374–sekitar 375",
+    "tema": [
+     "politik",
+     "jihad"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2163,27 +2434,49 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Kitab membuka bab dengan ucapan Ibnul Qayyim bahwa penaklukan Makkah adalah penaklukan terbesar, yang dengannya Allah memuliakan agama, Rasul, dan tentara-Nya, menyelamatkan Rumah-Nya dari kaum musyrik, dan membuat manusia masuk agama Allah berbondong-bondong.",
-    "hlm": "478"
+    "hlm": "478",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Penulis menilai tindakan Quraisy dan sekutunya sebagai pengkhianatan nyata terhadap perjanjian yang tidak mungkin ditoleransi lagi.",
-    "hlm": "480"
+    "hlm": "480",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Menurut penulis, penaklukan Makkah adalah perang penentu yang menumpas paganisme di Jazirah Arab. Kabilah-kabilah yakin tanah haram hanya dikuasai pihak yang benar, keyakinan yang menguat sejak hancurnya pasukan bergajah yang menyerang Ka'bah setengah abad sebelumnya.",
-    "hlm": "502"
+    "hlm": "502",
+    "tema": [
+     "jihad",
+     "akidah"
+    ]
    },
    {
     "teks": "Perjanjian Hudaibiyah disebut sebagai awal kemenangan: masa aman membuat orang leluasa membicarakan Islam, Muslim di Makkah berani berdakwah, dan jumlah pasukan yang sebelumnya tak lebih dari 3.000 menjadi tidak kurang dari 10.000 pada penaklukan Makkah.",
-    "hlm": "502"
+    "hlm": "502",
+    "tema": [
+     "politik",
+     "dakwah"
+    ]
    },
    {
     "teks": "Dengan penaklukan ini kaum Muslimin memegang kendali politik dan agama di Jazirah Arab sekaligus; bangsa Arab tidak punya pilihan selain mengirim utusan untuk masuk Islam, dan dakwah meluas dalam dua tahun sesudahnya.",
-    "hlm": "502–503"
+    "hlm": "502–503",
+    "tema": [
+     "politik",
+     "dakwah"
+    ]
    },
    {
     "teks": "Penaklukan Makkah disebut batas antara masa sebelum dan sesudahnya, karena Quraisy di mata bangsa Arab adalah pelindung agama, sehingga tunduknya Quraisy dipandang sebagai berakhirnya agama berhala di Jazirah Arab.",
-    "hlm": "504"
+    "hlm": "504",
+    "tema": [
+     "politik",
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2439,39 +2732,71 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Hunain melengkapi pelajaran Badar: Badar menunjukkan bahwa jumlah sedikit tidak merugikan selama kaum Muslimin sabar dan bertakwa; Hunain menunjukkan bahwa jumlah besar tidak bermanfaat bila tidak disertai keimanan yang kokoh.",
-    "hlm": "sekitar 382"
+    "hlm": "sekitar 382",
+    "tema": [
+     "jihad",
+     "akidah"
+    ]
    },
    {
     "teks": "Di Badar jumlah kaum Muslimin paling sedikit tetapi kualitas iman dan loyalitas mereka murni; di Hunain jumlahnya paling besar, tetapi banyak di antara mereka bergabung secara fisik sementara hatinya masih terikat dunia, sehingga mereka lari ketika diserang. Al-Buthy menduga rasa takut itu sesaat memengaruhi juga sebagian mukmin yang imannya matang.",
-    "hlm": "sekitar 382"
+    "hlm": "sekitar 382",
+    "tema": [
+     "jihad",
+     "akidah"
+    ]
    },
    {
     "teks": "Pertama: menyusupkan mata-mata ke barisan lawan untuk mengetahui keadaannya dibolehkan, bahkan wajib bila diperlukan; menurut al-Buthy tidak ada perbedaan pendapat para imam tentang hal ini.",
-    "hlm": "383"
+    "hlm": "383",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Kedua: imam boleh meminjam atau menyewa senjata kaum musyrik untuk memerangi musuh. Meminta bantuan orang kafir ada dua macam: (1) bantuan personel untuk ikut berperang, boleh bila diperlukan dan kesetiaan mereka terjamin (dibahas pada Perang Uhud); (2) bantuan senjata dan peralatan, yang kebolehannya tidak diperselisihkan, asalkan tidak menodai kehormatan kaum Muslimin, tidak menempatkan mereka di bawah kekuasaan orang kafir, dan tidak membuat mereka meninggalkan kewajiban agama. Saat itu Shafwan dalam posisi kalah dan lemah, sedangkan Nabi ﷺ kuat.",
-    "hlm": "383–384"
+    "hlm": "383–384",
+    "tema": [
+     "jihad",
+     "politik"
+    ]
    },
    {
     "teks": "Ketiga: keberanian Nabi ﷺ yang langka; ketegaran beliau di tengah kepungan membangkitkan kembali semangat para sahabat. Menurut Ibnu Katsir, semua itu lahir dari keyakinan, tawakal, dan kesadaran bahwa Allah pasti menolong dan memenangkan agama-Nya.",
-    "hlm": "384"
+    "hlm": "384",
+    "tema": [
+     "jihad",
+     "akhlak"
+    ]
    },
    {
     "teks": "Keempat: keikutsertaan wanita ke medan perang untuk mengobati yang luka dan memberi minum telah tetap dalam riwayat shahih, dan Imam Bukhari membuat bab tentangnya dalam Kitab Jihad. Syaratnya mereka benar-benar tertutup dan terjaga serta ada keperluan yang sangat mendesak; bila tidak mendesak dan dikhawatirkan fitnah, keberangkatan mereka haram.",
-    "hlm": "384–385"
+    "hlm": "384–385",
+    "tema": [
+     "jihad",
+     "keluarga"
+    ]
    },
    {
     "teks": "Hukum-hukum Islam saling terkait, sehingga tidak boleh mengambil sebagian dan meninggalkan sebagian. Al-Buthy mengecam orang yang sengaja mengambil sebagian hukum atau fatwa sambil membuang syarat dan ikatannya demi menyesuaikan dengan pesanan penguasa atau pihak tertentu.",
-    "hlm": "385–386"
+    "hlm": "385–386",
+    "tema": [
+     "metode"
+    ]
    },
    {
     "teks": "Kelima: haram membunuh wanita, anak-anak, dan budak dalam jihad, berdasarkan hadits ketika Nabi ﷺ melihat wanita yang terbunuh oleh pasukan Khalid; ulama sepakat. Dikecualikan bila mereka ikut menyerang secara langsung (boleh dibunuh selama aktif menyerang, dihindari bila lari), dan bila musuh menjadikan mereka tameng sementara musuh tidak dapat dikalahkan kecuali dengan itu; dalam hal ini imam mengikuti tuntutan maslahat.",
-    "hlm": "386"
+    "hlm": "386",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Keenam: hukum salab. Ibnu Sayyidin Nas menyebut pengumuman itu berlaku sepanjang masa, dan al-Buthy menyatakan ulama sepakat atas hukumnya; yang diperselisihkan adalah jenisnya. Imam Syafi'i: hukum yang ditetapkan sebagai penyampaian dari Allah (tabligh), sehingga mujahid di setiap zaman boleh langsung mengambil salab tanpa izin imam. Abu Hanifah dan Malik: hukum yang ditetapkan sebagai kebijakan imam (imamah), sehingga bergantung pada izin imam.",
-    "hlm": "386–387"
+    "hlm": "386–387",
+    "tema": [
+     "jihad"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -2669,19 +2994,34 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Kitab menggambarkan penaklukan Makkah sebagai tamparan keras bagi bangsa Arab, sehingga perlawanan sesudahnya hanya datang dari kabilah yang masih merasa kuat dan terhormat.",
-    "hlm": "505"
+    "hlm": "505",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Ucapan sebagian prajurit bahwa mereka tak mungkin kalah karena banyaknya jumlah disebut justru mendatangkan kesulitan bagi Rasulullah ﷺ.",
-    "hlm": "507"
+    "hlm": "507",
+    "tema": [
+     "jihad",
+     "akhlak"
+    ]
    },
    {
     "teks": "Penulis menonjolkan keberanian Rasulullah ﷺ yang tiada tandingan ketika hampir semua pasukan lari: beliau justru memacu bagalnya ke arah musuh.",
-    "hlm": "508"
+    "hlm": "508",
+    "tema": [
+     "jihad",
+     "akhlak"
+    ]
    },
    {
     "teks": "Kekalahan di awal lalu kemenangan disebut sebagai tahap-tahap yang diisyaratkan QS at-Taubah: 25–26 tentang kebanggaan pada jumlah dan turunnya ketenangan serta tentara yang tak terlihat.",
-    "hlm": "509–510"
+    "hlm": "509–510",
+    "tema": [
+     "jihad",
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [],
@@ -2839,23 +3179,40 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Ketujuh: jihad tidak berarti iri atau dendam. Doa Nabi ﷺ bagi Tsaqif menunjukkan bahwa jihad termasuk amar makruf nahi munkar; kaum Muslimin sepatutnya hanya mendoakan hidayah bagi orang lain, karena hidayah itulah hikmah disyariatkannya jihad.",
-    "hlm": "387"
+    "hlm": "387",
+    "tema": [
+     "jihad",
+     "akhlak"
+    ]
    },
    {
     "teks": "Kedelapan: prajurit baru memiliki ghanimah setelah dibagikan oleh imam; sebelum dibagi, ia belum menjadi milik prajurit. Itulah faedah penundaan pembagian, dan menunjukkan imam boleh mengembalikan ghanimah kepada pemiliknya bila mereka datang masuk Islam sebelum dibagikan.",
-    "hlm": "387"
+    "hlm": "387",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Ghanimah yang telah dibagikan tidak boleh ditarik kembali kecuali dengan kerelaan pemiliknya tanpa paksaan. Nabi ﷺ tidak puas dengan jawaban massal, tetapi ingin mendengar kesediaan tiap orang atau melalui wakil dan pemimpin mereka; artinya penguasa tidak boleh memakai wewenangnya untuk memaksa orang melepaskan hak sahnya, bahkan seorang Rasul pun tidak dibolehkan.",
-    "hlm": "387–388"
+    "hlm": "387–388",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Kesembilan: kebijakan terhadap mu'allaf. Para imam dan fuqaha menjadikan tindakan ini dalil bahwa imam boleh, bahkan wajib bila perlu, melebihkan pemberian kepada mu'allaf sesuai maslahat, dan boleh diambil dari ghanimah; karena pertimbangan yang sama mu'allaf punya bagian dalam zakat yang diberikan penguasa bila diperlukan.",
-    "hlm": "388"
+    "hlm": "388",
+    "tema": [
+     "politik",
+     "dakwah"
+    ]
    },
    {
     "teks": "Kesepuluh: keutamaan Anshar dan cinta Nabi ﷺ kepada mereka. Al-Buthy mengaitkan keluhan Anshar dengan hadits bahwa setan mengalir dalam darah manusia; khutbah beliau sarat kelembutan dan cinta, sekaligus rasa sakit karena dituduh melupakan orang yang paling beliau cintai. Harta tidak pernah menjadi ukuran cinta dalam pandangan beliau; beliau bahkan membagikan bagian seperlima (khumus) beliau kepada orang-orang Arab di sekitarnya.",
-    "hlm": "388–389"
+    "hlm": "388–389",
+    "tema": [
+     "akhlak"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -3044,15 +3401,26 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Penulis menilai pembagian ghanimah kepada orang yang baru masuk Islam didasarkan pada pertimbangan yang matang dan bijaksana: banyak orang lebih mudah dihela kepada kebenaran lewat perutnya daripada akalnya, sehingga dibutuhkan beragam bujukan untuk menanamkan iman.",
-    "hlm": "514"
+    "hlm": "514",
+    "tema": [
+     "dakwah",
+     "jihad"
+    ]
    },
    {
     "teks": "Kitab mengutip Muhammad al-Ghazali yang takjub akan panjangnya rentang antara kemenangan ini dan kedatangan pertama beliau ke Madinah delapan tahun sebelumnya: dahulu beliau datang terusir dan asing lalu dilindungi penduduknya, kini mereka menyambut beliau lagi setelah Makkah takluk.",
-    "hlm": "517"
+    "hlm": "517",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Penutup bagian ini dengan QS Yusuf: 90 menegaskan bahwa Allah tidak menyia-nyiakan pahala orang yang bertakwa dan bersabar.",
-    "hlm": "518"
+    "hlm": "518",
+    "tema": [
+     "akhlak",
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -3247,67 +3615,120 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Pertama, catatan sekitar perang: Islam telah berjaya di Jazirah Arab. Menurut al-Buthy, Romawi memeluk Nasrani bukan karena iman, tetapi sebagai alat menjajah, sehingga mereka mencampurnya dengan paganisme. Islam datang membebaskan manusia dari semua kekuasaan selain kekuasaan Allah, maka setelah Fathu Makkah mereka cemas dan menghimpun kekuatan dari Syam sampai Hijaz.",
-    "hlm": "398–399"
+    "hlm": "398–399",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Hikmah Allah mencukupkan jihad Tabuk dengan pengorbanan dan kesulitan perjalanan pulang-pergi Madinah–Tabuk tanpa pertempuran; Allah tidak butuh bantuan hamba untuk menghancurkan musuh. 'Jaisyul 'Usrah' telah membuktikan kemurnian iman, sehingga berhak atas kemenangan: dihindarkan dari pertempuran, rasa takut dimasukkan ke hati musuh, dan Romawi tunduk pada jizyah.",
-    "hlm": "399"
+    "hlm": "399",
+    "tema": [
+     "jihad",
+     "akidah"
+    ]
    },
    {
     "teks": "Urgensi jihad dengan harta: jihad tidak terbatas pada maju ke medan perang; karena perang bergantung pada dana, kaum Muslimin wajib bersama-sama menyumbang sesuai kemampuan. Para fuqaha menetapkan negara boleh menghimpun dana dari masyarakat bila sangat membutuhkan biaya jihad, dengan syarat kas negara tidak dialokasikan untuk keperluan sekunder atau yang tidak dibenarkan syariat.",
-    "hlm": "400"
+    "hlm": "400",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Keutamaan 'Utsman: ia menyerahkan 300 unta dengan pelana dan perbekalan serta 200 uqiyah perak. Sabda Nabi ﷺ tentangnya, menurut al-Buthy, adalah bantahan terhadap orang yang mengkritik politik 'Utsman di masa khilafahnya, yang ia nilai mengikuti para orientalis; setelah sabda itu tindakan 'Utsman tidak boleh disalahkan.",
-    "hlm": "400"
+    "hlm": "400",
+    "tema": [
+     "akhlak",
+     "politik"
+    ]
    },
    {
     "teks": "Hadits Abu Bakar dan tambahan bid'ah: sebagian orang menambahkan bahwa Nabi ﷺ menanyakan keridhaan Abu Bakar lalu Abu Bakar menari kegirangan, dan menjadikannya dalil menari berputar dalam halaqah dzikir seperti kelompok Maulawiyah. Menurut al-Buthy tambahan itu palsu, tidak terdapat dalam kumpulan hadits shahih maupun lemah; yang ada hanya teks Tirmidzi, Hakim, dan Abu Dawud, itu pun dengan beberapa kemungkinan lemah.",
-    "hlm": "401"
+    "hlm": "401",
+    "tema": [
+     "ibadah",
+     "metode"
+    ]
    },
    {
     "teks": "Para imam sepakat menari dengan gerakan meliuk-liuk haram, tanpa itu makruh; memasukkan tarian ke dalam dzikir berarti memasukkan yang makruh atau haram ke dalam ibadah dan mengubah ibadah tanpa dalil. Al-Buthy mengutip al-'Izz bin 'Abdus Salam yang mencela tarian dan tepuk tangan, serta menyebut Ibnu Hajar (Kaff ar-Ra'a') dan al-Qurthubi (tafsir Ali 'Imran: 191 dan al-Isra': 37) yang berpendapat serupa.",
-    "hlm": "401–402"
+    "hlm": "401–402",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Dikecualikan orang yang berdzikir sampai hilang kesadaran, karena saat itu ia tidak terbebani hukum; dikisahkan al-'Izz bin 'Abdus Salam sendiri pernah berdzikir sampai tak sadar lalu berdiri melompat-lompat di luar kehendaknya.",
-    "hlm": "402"
+    "hlm": "402",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Orang-orang munafik: ayat yang turun tentang Tabuk lebih banyak daripada perang lain. Surat at-Taubah menegaskan jihad dengan jiwa dan harta sebagai bukti kesejatian iman dan pembeda mukmin dari munafik, serta membongkar rencana jahat munafik. Tabuk adalah ujian Ilahi terbesar yang menyingkap kedok nifak di Madinah (at-Taubah: 81–83 dan 47).",
-    "hlm": "402–sekitar 404"
+    "hlm": "402–sekitar 404",
+    "tema": [
+     "politik",
+     "jihad"
+    ]
    },
    {
     "teks": "Hampir setiap musibah dan kekalahan kaum Muslimin terjadi karena ulah munafik; musuh hanya bisa menyusup lewat celah nifak. Mereka memerangi Islam atas nama Islam dan menghasilkan fatwa pesanan; maka munafik harus diwaspadai seribu kali lipat dari musuh luar, dan nifak harus dicabut begitu mulai tumbuh.",
-    "hlm": "403–sekitar 404"
+    "hlm": "403–sekitar 404",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Jizyah dan Ahli Kitab: perang ini menjadi dalil disyariatkannya jizyah dari Ahli Kitab, yang melindungi darah dan harta mereka. Jizyah berdasarkan perundang-undangan semata, sedangkan zakat berdasarkan agama dan perundang-undangan. Pembayar jizyah tunduk pada hukum umum masyarakat Islam tanpa harus meyakini akidahnya, kecuali hal yang dibolehkan agama mereka seperti minum khamar. Ahli Kitab masih dapat menyesuaikan diri dengan masyarakat Islam, sedangkan ateis dan penyembah berhala tidak, karena perbedaannya mendasar.",
-    "hlm": "sekitar 404–405"
+    "hlm": "sekitar 404–405",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Sabda Nabi ﷺ di bekas perkampungan Tsamud menunjukkan makruhnya memasuki atau melewati tempat umat terdahulu yang dibinasakan karena kekafiran, kecuali untuk mengambil pelajaran. Al-Buthy menyayangkan kebanyakan orang memandang tempat bersejarah semacam itu hanya sebagai benda antik bernilai seni.",
-    "hlm": "405"
+    "hlm": "405",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Mengapa Nabi ﷺ lunak kepada munafik tetapi keras kepada tiga sahabat yang jujur: ketegasan itu justru penghormatan yang tidak layak bagi munafik; munafik telah divonis kafir dan cukup diperlakukan sesuai lahiriahnya di dunia. Ibnul Qayyim: Allah menghukum hamba yang beriman dan dicintai-Nya karena ketergelinciran kecil agar ia selalu waspada, sedangkan orang yang hina di sisi-Nya dibiarkan.",
-    "hlm": "405–406"
+    "hlm": "405–406",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Dari kisah Ka'b, pertama: disyariatkan pengucilan (al-hajr) karena sebab agama. Ibnul Qayyim menyimpulkan bahwa menjawab salam orang yang patut dikucilkan tidak wajib, sebab Ka'b tidak yakin salamnya dibalas.",
-    "hlm": "406"
+    "hlm": "406",
+    "tema": [
+     "akhlak"
+    ]
    },
    {
     "teks": "Kedua: surat raja Ghassan adalah ujian lain yang justru menambah iman, keikhlasan, dan cinta Ka'b kepada Allah; cobaan seperti itu semestinya memperkokoh, bukan menggelincirkan.",
-    "hlm": "406–407"
+    "hlm": "406–407",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Ketiga: sujud syukur disyariatkan. Ibnul Qayyim menyebut Abu Bakar sujud syukur ketika mendengar Musailamah al-Kadzdzab terbunuh, 'Ali ketika Dzuts Tsadiyah didapati terbunuh di tengah Khawarij, dan Nabi ﷺ ketika Jibril mengabarkan bahwa yang bershalawat kepadanya sekali dibalas Allah sepuluh kali.",
-    "hlm": "407"
+    "hlm": "407",
+    "tema": [
+     "ibadah"
+    ]
    },
    {
     "teks": "Keempat: nadzar menyedekahkan seluruh harta. Hanafiyah (kecuali Zufar) berpendapat cukup ditunaikan dengan harta zakat saja, berdalil jawaban Nabi ﷺ kepada Ka'b. Pendapat lain menyatakan seluruh hartanya menjadi sedekah, dan ucapan Ka'b bukan nadzar melainkan meminta pendapat, lalu dijelaskan sebagian sudah cukup; al-Buthy menilai pendapat terakhir lebih dekat dengan konteks.",
-    "hlm": "407"
+    "hlm": "407",
+    "tema": [
+     "ibadah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -3633,27 +4054,50 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Kitab memandang penaklukan Makkah sebagai pemisah antara yang hak dan yang batil; sesudahnya tidak ada lagi ruang meragukan risalah Muhammad ﷺ di Jazirah Arab, ditandai banyaknya utusan dan jamaah haji wada', serta berakhirnya kendala internal dakwah.",
-    "hlm": "525"
+    "hlm": "525",
+    "tema": [
+     "dakwah",
+     "akidah"
+    ]
    },
    {
     "teks": "Pertempuran Mu'tah, meski tidak membawa hasil berarti, dinilai meninggalkan pengaruh besar dalam jiwa bangsa Arab yang dekat maupun jauh.",
-    "hlm": "525"
+    "hlm": "525",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Penulis menguraikan alasan keputusan berangkat: menghindar dari Romawi pada saat genting justru akan merugikan dakwah dan wibawa militer, sedangkan Romawi bisa menyerang dari depan dan munafik dari belakang.",
-    "hlm": "528"
+    "hlm": "528",
+    "tema": [
+     "jihad",
+     "dakwah"
+    ]
    },
    {
     "teks": "Mundurnya Romawi tanpa pertempuran dinilai mengangkat pamor militer Islam di Jazirah Arab dan mendatangkan keuntungan politik yang boleh jadi tidak diperoleh seandainya terjadi pertempuran.",
-    "hlm": "532–533"
+    "hlm": "532–533",
+    "tema": [
+     "jihad",
+     "politik"
+    ]
    },
    {
     "teks": "Perang ini disebut pelajaran berat dari Allah untuk memisahkan orang beriman dari yang tidak, sesuai kebiasaan Allah dalam keadaan seperti itu.",
-    "hlm": "535"
+    "hlm": "535",
+    "tema": [
+     "jihad",
+     "akidah"
+    ]
    },
    {
     "teks": "Pengaruh perang: orang mulai sadar tidak ada kekuatan selain kekuatan Islam, sisa harapan munafik dan jahiliyah sirna, dan pengiriman utusan kabilah kepada beliau menjadi jauh lebih intens.",
-    "hlm": "537"
+    "hlm": "537",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -3825,39 +4269,70 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Kedua tragedi menunjukkan keterlibatan seluruh kaum Muslimin dalam tanggung jawab dakwah (uraian butir ini berlanjut di hlm. 237, di luar rentang ini).",
-    "hlm": "236"
+    "hlm": "236",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Kedua tragedi menunjukkan bahwa tanggung jawab dakwah dipikul seluruh kaum Muslimin, bukan hanya para nabi, khalifah, atau ulama. Rasulullah ﷺ tetap mengutus 70 sahabat pilihan padahal belum lama sebelumnya beberapa sahabat terbunuh dalam misi yang sama. Beliau sendiri sudah mengkhawatirkan bahaya itu dan menyampaikannya kepada 'Amir bin Malik ketika ia mengusulkan pengiriman utusan; namun tugas tabligh dipandang lebih penting daripada segalanya, sehingga bila hanya bisa dilaksanakan dengan risiko sebesar itu, biarlah terjadi apa yang dikehendaki Allah.",
-    "hlm": "236–237"
+    "hlm": "236–237",
+    "tema": [
+     "dakwah"
+    ]
    },
    {
     "teks": "Pada bagian awal kitab disebutkan bahwa seorang Muslim tidak boleh tinggal di Darul Kufri atau Darul Harbi bila tidak dapat menjaga agamanya. Peristiwa ini menunjukkan pengecualiannya: boleh menetap di sana untuk menunaikan dakwah, karena dakwah termasuk jihad yang hukumnya fardhu kifayah. Bila sebagian orang telah menunaikannya dengan sempurna, gugurlah kewajiban dari yang lain; bila belum, seluruh kaum Muslimin menanggung dosa.",
-    "hlm": "237"
+    "hlm": "237",
+    "tema": [
+     "dakwah",
+     "politik"
+    ]
    },
    {
     "teks": "Kedua tragedi memperlihatkan dendam kaum musyrikin yang membuat mereka tega berkhianat, dan sebaliknya keindahan watak para korbannya. Khubaib, yang ditawan di rumah Bani al-Harits menunggu eksekusi, meminjam pisau cukur untuk bersiap menghadapi kematian. Seorang balita lalu mendatanginya dan ia dudukkan di pangkuan; ibunya ketakutan, tetapi Khubaib dengan tenang menyatakan tidak akan membunuh anak itu. Penulis menyebut ini bukti besarnya perubahan yang dibuat tarbiyah Islam: Khubaib dan pembunuhnya sama-sama orang Arab dari lingkungan yang sama, tetapi Islam membentuknya menjadi manusia yang sangat berbeda.",
-    "hlm": "237–238"
+    "hlm": "237–238",
+    "tema": [
+     "akhlak",
+     "jihad"
+    ]
    },
    {
     "teks": "Tragedi ini menjadi dalil bahwa tawanan boleh menolak tawaran keamanan dan tidak tunduk kepada musuh walaupun berisiko dibunuh, demi menolak berlakunya hukum kafir atas dirinya, seperti yang dilakukan 'Ashim. Ia juga boleh mengambil rukhshah menerima tawaran aman sambil menanti kesempatan bebas, seperti Khubaib dan Zaid. Namun bila ia dapat melarikan diri, menurut pendapat yang lebih shahih ia wajib melakukannya, meskipun dapat menampakkan agamanya di tengah mereka, karena tawanan di tangan orang kafir berada dalam kehinaan.",
-    "hlm": "238"
+    "hlm": "238",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Jawaban Zaid bin ad-Datsinah kepada Abu Sufyan beberapa saat sebelum dibunuh menunjukkan besarnya cinta para sahabat kepada Rasulullah ﷺ. Cinta inilah faktor terpenting yang menumbuhkan kesiapan berkorban di jalan Allah. Iman tanpa cinta seperti ini belum sempurna, sebagaimana hadits bahwa seseorang belum beriman sampai Nabi ﷺ lebih ia cintai daripada anak, orang tua, dan semua manusia (al-Bukhari dan Muslim).",
-    "hlm": "238–239"
+    "hlm": "238–239",
+    "tema": [
+     "akhlak",
+     "akidah"
+    ]
    },
    {
     "teks": "Apa yang dialami Khubaib selama ditawan di Makkah dijadikan dalil adanya karamah bagi wali sebagaimana mukjizat bagi nabi. Perbedaan utamanya: mukjizat disertai tantangan dan pernyataan kenabian, sedangkan karamah tidak; inilah pendapat Ahlus Sunnah wal Jama'ah. Menurut penulis, karamah terbesar yang Allah berikan kepada Khubaib adalah ketabahan dan keteguhannya menghadapi kematian, sebagaimana riwayat al-Bukhari dan lainnya.",
-    "hlm": "239"
+    "hlm": "239",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Mengapa Allah membiarkan pengkhianatan atas orang-orang yang keluar memenuhi seruan-Nya? Penulis menjawab: Allah menguji hamba-Nya lewat perjuangan menegakkan masyarakat Islam di jalan yang penuh duri, agar terwujud 'ubudiyah, terpisah orang beriman dari orang munafik, dan terlaksana 'mubaya'ah' antara Allah dan hamba-Nya sebagaimana at-Taubah: 111. Apa arti perjanjian itu bila isinya tidak pernah terlaksana?",
-    "hlm": "239"
+    "hlm": "239",
+    "tema": [
+     "akidah",
+     "dakwah"
+    ]
    },
    {
     "teks": "Keberatan atas hal itu hanya datang dari orang yang lebih mencintai dunia daripada akhirat, karena tiada atau lemahnya iman. Bagi mukmin sejati, mengorbankan nyawa hanyalah perpindahan dari penjara dunia menuju nikmat akhirat, puncak cita-cita setiap Muslim. Sikap ini tampak jelas dalam bait-bait Khubaib menjelang dibunuh, terutama bait terakhir: ia tidak akan tunduk dan takut kepada musuh, dan kepada Allah-lah tempat kembalinya.",
-    "hlm": "239–240"
+    "hlm": "239–240",
+    "tema": [
+     "akidah"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -4036,15 +4511,24 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Kitab menilai bahwa keadaan terkepung sesudah Uhud justru menjadi kesempatan bagi Rasulullah ﷺ untuk membalik keadaan dan memulihkan wibawa kaum Muslimin melalui serangkaian gerakan militer.",
-    "hlm": "343–344"
+    "hlm": "343–344",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Lewat ucapan 'Umar, kitab menunjukkan kisah lebah yang melindungi jasad 'Ashim sebagai bukti penjagaan Allah atas hamba mukmin setelah wafat.",
-    "hlm": "346"
+    "hlm": "346",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Kitab membandingkan Bi'r Ma'unah dengan Uhud: jumlah korban sama, tetapi Bi'r Ma'unah adalah pengkhianatan, bukan pertempuran.",
-    "hlm": "348"
+    "hlm": "348",
+    "tema": [
+     "jihad"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -4258,15 +4742,24 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Kitab menyimpulkan bahwa sariyyah-sariyyah sesudah Ahzab pada dasarnya gerakan intelijen dan unjuk kekuatan untuk memberi pelajaran dan menggentarkan, bukan pertempuran besar.",
-    "hlm": "399"
+    "hlm": "399",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Kitab menilai perjanjian Hudaibiyah sebagai pengakuan terhadap kekuatan Islam yang telah menguasai banyak wilayah Jazirah Arab.",
-    "hlm": "399"
+    "hlm": "399",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Kitab memakai isi riwayat untuk menentukan tanggal: penyebutan pengintaian kafilah Quraisy dalam kisah al-Khabth dijadikan alasan menempatkannya sebelum Hudaibiyah.",
-    "hlm": "385"
+    "hlm": "385",
+    "tema": [
+     "metode"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -4426,31 +4919,53 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Yang mengagumkan dalam perang ini adalah ketimpangan jumlah: menurut Ibnu Ishaq, Ibnu Sa'd, dan kebanyakan penulis sirah, pasukan musyrik mencapai 200.000, sedangkan kaum Muslimin tidak sampai tiga ribu, sehingga musuh tidak kurang dari 50 kali lipat; ditambah keunggulan senjata musuh dan keadaan kaum Muslimin yang kekurangan.",
-    "hlm": "343"
+    "hlm": "343",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Walau berangkat tanpa Nabi ﷺ dan tiga panglima gugur berturut-turut, mereka tetap tegar menerjang pintu syahadah, sehingga Allah memasukkan rasa takut ke hati musuh. Kekaguman itu sirna bila diingat apa yang dapat dilakukan iman, tawakal, dan keyakinan pada janji Allah; justru aneh bila kaum Muslimin menjadikan jumlah dan peralatan sebagai pertimbangan utama di samping janji kemenangan dan surga.",
-    "hlm": "343–344"
+    "hlm": "343–344",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Pertama: wasiat Nabi ﷺ menunjukkan khalifah atau pemimpin boleh mengangkat amir dengan syarat, atau beberapa amir secara berurutan. Menurut para ulama, pengangkatan semuanya sah sekaligus, tetapi dijalankan secara berurutan.",
-    "hlm": "344"
+    "hlm": "344",
+    "tema": [
+     "politik",
+     "jihad"
+    ]
    },
    {
     "teks": "Kedua: wasiat itu menunjukkan disyariatkannya ijtihad kaum Muslimin dalam memilih pemimpin bila amir tidak ada atau khalifah menyerahkan pemilihan kepada mereka. Ath-Thahawi menjadikannya dasar kewajiban kaum Muslimin mengangkat imam pengganti bila imam tidak ada; juga menunjukkan disyariatkannya ijtihad di masa hidup Rasulullah ﷺ.",
-    "hlm": "344"
+    "hlm": "344",
+    "tema": [
+     "politik"
+    ]
    },
    {
     "teks": "Ketiga: Nabi ﷺ mengabarkan gugurnya para panglima padahal jaraknya sangat jauh; menurut kitab Allah 'melipat bumi' bagi beliau sehingga beliau melihat keadaan pasukan di perbatasan Syam, sebuah mukjizat. Tangis beliau menunjukkan kasih sayangnya kepada sahabat dan tidak bertentangan dengan ridha kepada qadha dan qadar, sebab mata boleh menangis dan hati boleh bersedih.",
-    "hlm": "344–345"
+    "hlm": "344–345",
+    "tema": [
+     "akidah"
+    ]
    },
    {
     "teks": "Keempat: hadits itu mencatat keutamaan khusus Khalid bin al-Walid. Mu'tah adalah perang pertama yang ia ikuti di barisan Muslimin, tak lama setelah masuk Islam, dan dari sini diketahui Nabi ﷺ-lah yang memberinya gelar 'pedang Allah'. Menurut riwayat Bukhari dari Khalid, sembilan pedang patah di tangannya hingga tersisa sebilah pedang kecil dari Yaman; Ibnu Hajar menyimpulkan kaum Muslimin banyak membunuh musuh.",
-    "hlm": "345"
+    "hlm": "345",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Orang-orang menyebut pasukan 'lari' karena mereka tidak mengejar Romawi yang kalah dan meninggalkan daerah yang telah direbut, hal yang tidak lazim dalam perang-perang lain. Kitab menilai keputusan Khalid itu bijak untuk menjaga pasukan dan wibawanya di mata Romawi, sehingga Rasulullah ﷺ membantah tuduhan tersebut.",
-    "hlm": "345"
+    "hlm": "345",
+    "tema": [
+     "jihad"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -4669,19 +5184,34 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Kitab menilai pembunuhan utusan sebagai kejahatan keji yang setara dengan pernyataan perang, sehingga menjadi sebab langsung Mu'tah.",
-    "hlm": "469"
+    "hlm": "469",
+    "tema": [
+     "jihad",
+     "politik"
+    ]
    },
    {
     "teks": "Kitab menekankan peran kepiawaian Khalid bin al-Walid: siasat mengubah susunan pasukan dan mundur teratur menyelamatkan pasukan kecil dari kehancuran.",
-    "hlm": "474"
+    "hlm": "474",
+    "tema": [
+     "jihad"
+    ]
    },
    {
     "teks": "Kitab menganalisis dampak Mu'tah: naiknya pamor kaum Muslimin, keyakinan orang Arab bahwa mereka ditolong Allah, masuk Islamnya beberapa kabilah, dan permulaan penaklukan wilayah Romawi.",
-    "hlm": "475"
+    "hlm": "475",
+    "tema": [
+     "jihad",
+     "dakwah"
+    ]
    },
    {
     "teks": "Kitab menunjukkan bahwa Dzatus Salasil berupa langkah politik: memisahkan kabilah Arab perbatasan dari Romawi lewat hubungan kekerabatan 'Amr bin al-'Ash, dan menegaskan kesatuan komando ketika dua pasukan bergabung.",
-    "hlm": "475–476"
+    "hlm": "475–476",
+    "tema": [
+     "politik",
+     "jihad"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -4792,11 +5322,18 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Tidak ada pengutamaan dalam hukum Islam kecuali dengan amal saleh. Zaid bin Haritsah seorang budak dan Usamah anak mantan budak yang masih muda, tetapi hal itu tidak menghalangi beliau menjadikannya amir atas para sahabat dalam perang penting. Wajar bila munafik terkejut, karena syariat datang menghancurkan standar jahiliah dalam membedakan manusia.",
-    "hlm": "454"
+    "hlm": "454",
+    "tema": [
+     "politik",
+     "akhlak"
+    ]
    },
    {
     "teks": "Barangkali Usamah dipilih karena keistimewaan khusus yang dimilikinya; bagi kaum Muslimin tidak ada pilihan selain taat dan patuh, sekalipun dipimpin oleh seorang budak dari Habasyah.",
-    "hlm": "454"
+    "hlm": "454",
+    "tema": [
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
@@ -4927,11 +5464,19 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
   "pelajaran": [
    {
     "teks": "Kitab menilai pengiriman petugas sedekah sejak Muharram 9 H sebagai bukti keberhasilan gencatan senjata Hudaibiyah yang berujung pada masuk Islamnya manusia secara berbondong-bondong.",
-    "hlm": "520"
+    "hlm": "520",
+    "tema": [
+     "dakwah",
+     "ibadah"
+    ]
    },
    {
     "teks": "Kitab menyebut tujuan pasukan Usamah bukan hanya militer, tetapi juga psikologis: menggentarkan Romawi dan menenangkan orang Arab perbatasan yang takut dibunuh karena masuk Islam.",
-    "hlm": "567"
+    "hlm": "567",
+    "tema": [
+     "jihad",
+     "politik"
+    ]
    }
   ],
   "rujukan_kitab": [
