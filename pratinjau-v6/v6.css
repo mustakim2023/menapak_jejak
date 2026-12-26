@@ -105,3 +105,4 @@ article.kartu{border-radius:12px}
 .bab-v6[data-lapis=sekilas] .bab{max-width:none}
 .lapis-bar a,.chip,.tahap-bar a{flex:none}
 @media(max-width:900px){.toc{border:1px solid var(--garis);border-radius:12px;padding:2px 12px;margin-bottom:10px}}
+.tahap-bar li,.tn,.an,.pintu .ikn,.lanjut .ikn{flex:none}
