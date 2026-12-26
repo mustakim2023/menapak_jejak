@@ -1,9 +1,9 @@
 قُطُوفٌ مِنْ كُتُبِ السِّيرَةِ النَّبَوِيَّةِ
-Memetik Hikmah dari Kitab-Kitab Sirah, versi 5.1 (25 Desember 2026)
+Memetik Hikmah dari Kitab-Kitab Sirah, versi 5.2 (26 Desember 2026)
 Disusun oleh مُسْتَقِيمٌ الْبَرْبَاسِيُّ
 
 Cara membuka di laptop:
-1. Pastikan folder ini utuh: index.html, app.js, halaman.js, halaman.css, satu-layar.css, folder data, dan folder gambar.
+1. Pastikan folder ini utuh: index.html, app.js, halaman.js, halaman.css, satu-layar.css, tambahan.css, folder data, dan folder gambar.
 2. Klik dua kali index.html (buka dengan Chrome atau Edge).
 
 Isi versi ini:
@@ -12,6 +12,7 @@ Isi versi ini:
 - 8 jilid dan 89 bab bernomor 1 sampai 89.
 - Halaman bab menampilkan bahan dari kitab apa adanya, belum narasi.
 - Menu Rute, Garis Waktu, Tokoh, Tempat, Kutipan Arab, dan Perbedaan Riwayat, dengan kotak cari.
+- Baru di 5.2: di 63 bab ada bagian "Kitab Tambahan: Ar-Rahiq al-Makhtum" (ringkasan dengan halaman cetak terjemahan Pustaka Al-Kautsar, perbedaan dengan bahan lama, rujukan catatan kaki). Menu Lain > Kitab Rujukan Tambahan memuat edisi, pola penjelasan, dan daftar bab.
 - Simulasi Perang Badar (35 kejadian, denah skematis, atas = utara). Perang lain menunggu persetujuan.
 
 Font dimuat dari internet. Tanpa internet, huruf tetap tampil dengan font bawaan komputer.

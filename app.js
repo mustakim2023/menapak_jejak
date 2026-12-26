@@ -1,4 +1,4 @@
-/* Quthuf min Kutubis Sirah an-Nabawiyyah (dahulu Ngaji Sirah Nabawiyyah) v5: menu bab dan simulasi Badar.
+/* Quthuf min Kutubis Sirah an-Nabawiyyah (dahulu Ngaji Sirah Nabawiyyah) v5.2: menu bab, simulasi Badar, dan ringkasan kitab rujukan tambahan.
    Semua isi diambil dari berkas data/*.js (salinan apa adanya dari Kompilasi_Sirah_Lengkap.zip). */
 {
 const $ = i => document.getElementById(i);
@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js';
+  s.src = 'data/' + nama + '.js?v=5.2';
   s.onload = () => { S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); };
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
@@ -46,7 +46,8 @@ const MENU_LAIN = [
   ['tokoh', 'Tokoh', 'Nama, nasab, kabilah, dan peran', 'tokoh'],
   ['tempat', 'Tempat', 'Keterangan letak menurut kitab', 'tempat'],
   ['kutipan', 'Kutipan Arab dan Terjemahan', 'Kutipan per bab dengan rujukan', 'kutipan_arab'],
-  ['perbedaan', 'Perbedaan Riwayat', 'Semua versi riwayat per bab', 'perbedaan_riwayat']
+  ['perbedaan', 'Perbedaan Riwayat', 'Semua versi riwayat per bab', 'perbedaan_riwayat'],
+  ['kitab-tambahan', 'Kitab Rujukan Tambahan', 'Kitab terjemahan Indonesia: edisi, pola penjelasan, dan bab yang memuat ringkasannya', 'kitab_tambahan']
 ];
 
 // Penunjuk utara: letak dipilih di ruang kosong tiap peta (diuji tidak menumpuk unit, fitur, dan panah).
@@ -126,6 +127,11 @@ async function halamanBab(n) {
   if (!dimuat[berkas]) isi.innerHTML = `<div class="lebar"><p class="muat">Memuat ${E(j.nama)}…</p></div>`;
   try { await muat(berkas); } catch (e) { return gagalMuat(e); }
   if (location.hash !== '#bab-' + n) return;
+  // Ringkasan kitab rujukan tambahan (berkas terpisah; bila tidak terbaca, bab tetap tampil)
+  const bTambah = berkas.replace(/^bab_/, 'tambahan_');
+  let tambah = [];
+  try { await muat('kitab_tambahan'); await muat(bTambah); tambah = (S[bTambah] || []).filter(x => x.bab === n); } catch (e) { tambah = null; }
+  if (location.hash !== '#bab-' + n) return;
   const bab = (S[berkas] || []).find(b => b.bab === n);
   if (!bab) return tidakAda('Data Bab ' + n + ' tidak ditemukan di ' + j.berkas + '.');
   const urut = urutBab(), i = urut.indexOf(n), seb = urut[i - 1], ber = urut[i + 1];
@@ -137,12 +143,12 @@ async function halamanBab(n) {
     <header class="kepala-bab"><p class="lbl">${E(j.nama)} · Bab ${E(bab.bab)}</p><h1 class="h1">${T(JK(bab.judul))}</h1>
     <p class="status">Bahan dari kitab, belum narasi. Rujukan tercantum di setiap butir.</p>${sims ? `<div class="aksi">${sims}</div>` : ''}</header>
     <div class="bab-tata">
-      <nav class="toc" aria-label="Isi bab"><details open><summary>Isi Bab</summary><ol>${bg.map((g, k) => `<li class="l${g.level}"><button data-g="${k}">${g.kode ? `<b>${E(g.kode)}</b> ` : ''}${T(JK(g.judul))}</button></li>`).join('')}</ol></details></nav>
+      <nav class="toc" aria-label="Isi bab"><details open><summary>Isi Bab</summary><ol>${bg.map((g, k) => `<li class="l${g.level}"><button data-g="${k}">${g.kode ? `<b>${E(g.kode)}</b> ` : ''}${T(JK(g.judul))}</button></li>`).join('')}${(tambah || []).map(x => `<li class="l2 tmb"><button data-g="t-${E(x.kitab)}">Kitab Tambahan: ${E(infoKitab(x.kitab).pendek)}</button></li>`).join('')}</ol></details></nav>
       <article class="bab">${bg.map((g, k) => {
         const H = g.level >= 3 ? 'h3' : 'h2';
         const tag = g.jenis === 'tinjauan_pembanding' ? '<span class="tg">Tinjauan Pembanding</span>' : g.jenis === 'pelengkap' ? '<span class="tg">Pelengkap</span>' : '';
         return `<section id="g-${k}" class="bag l${g.level} j-${E(g.jenis)}"><${H}>${g.kode ? `<span class="kd">${E(g.kode)}</span>` : ''}${T(JK(g.judul))} ${tag}</${H}>${(g.blok || []).map(blok).join('')}${g.tahap && g.tahap.length ? `<ol class="tahap-l">${g.tahap.map(tahap).join('')}</ol>` : ''}</section>`;
-      }).join('')}</article>
+      }).join('')}${tambah ? tambah.map(bagTambahan).join('') : '<p class="janggal">Ringkasan kitab rujukan tambahan tidak terbaca.</p>'}</article>
     </div>
     <nav class="sebelah">${seb ? `<a href="#bab-${seb}">‹ Bab ${seb}. ${T(babIndex[seb].nama)}</a>` : '<span></span>'}${ber ? `<a href="#bab-${ber}">Bab ${ber}. ${T(babIndex[ber].nama)} ›</a>` : ''}</nav>
   </div>`;
@@ -151,6 +157,23 @@ async function halamanBab(n) {
     if (b) $('g-' + b.dataset.g).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   });
   scrollTo(0, 0);
+}
+
+/* ---------- Kitab rujukan tambahan (terjemahan Indonesia) ---------- */
+const PENDEK = { rahiq: 'Ar-Rahiq al-Makhtum', buthy: 'Fiqhus Sirah (al-Buthy)', ghadban: 'Manhaj Haraki (al-Ghadban)' };
+const infoKitab = id => ({ ...((S.kitab_tambahan || []).find(k => k.id === id) || { judul: id, edisi: '' }), pendek: PENDEK[id] || id });
+const hlm = h => h ? ` <span class="ruj">(hlm. ${E(h)})</span>` : '';
+function bagTambahan(x) {
+  const k = infoKitab(x.kitab), L = (a, f) => (a || []).length ? f(a) : '';
+  return `<section id="g-t-${E(x.kitab)}" class="bag l2 j-tambahan"><h2>Kitab Tambahan: ${E(k.pendek)} <span class="tg abu">Terjemahan Indonesia</span></h2>
+    <aside class="cat">Ringkasan penyusun dari ${E(k.judul)}, karya ${E(k.penulis || '')}. ${E(k.edisi)} Halaman cetak ${E(x.halaman)}. Isinya parafrase, bukan salinan teks kitab; nomor halaman di setiap butir.</aside>
+    ${L(x.judul_dalam_kitab, a => `<details class="tmb-d"><summary>Subjudul dalam kitab (${a.length})</summary><ul>${a.map(j => `<li>${T(j.judul)}${hlm(j.hlm)}</li>`).join('')}</ul></details>`)}
+    ${L(x.ringkasan, a => `<h3>Pokok isi menurut kitab</h3><ol class="tmb-l">${a.map(r => `<li>${T(r.teks)}${hlm(r.hlm)}</li>`).join('')}</ol>`)}
+    ${L(x.pelajaran, a => `<h3>Pelajaran dan analisis penulis</h3><ul class="tmb-l">${a.map(r => `<li>${T(r.teks)}${hlm(r.hlm)}</li>`).join('')}</ul>`)}
+    ${L(x.beda_dengan_data_lama, a => `<h3>Berbeda dengan bahan di atas</h3><p class="ruj">Kedua versi ditampilkan; tidak dipilih salah satu.</p><div class="scroll"><table><thead><tr><th>Tentang</th><th>Menurut ${E(k.pendek)}</th><th>Menurut bahan kitab di atas</th></tr></thead><tbody>${a.map(r => `<tr><td>${T(r.tentang)}</td><td>${T(r.kitab_baru)}</td><td>${T(r.data_lama)}</td></tr>`).join('')}</tbody></table></div>`)}
+    ${L(x.rujukan_kitab, a => `<details class="tmb-d"><summary>Rujukan yang dikutip penulis di catatan kaki (${a.length})</summary><ul>${a.map(r => `<li>${T(r.rujukan)}${hlm(r.hlm)}</li>`).join('')}</ul></details>`)}
+    ${(x.tak_terbaca || []).length + (x.dikecualikan || []).length ? `<details class="tmb-d"><summary>Catatan pembacaan teks</summary>${L(x.tak_terbaca, a => `<p class="lbl-k">Tidak terbaca jelas atau janggal (perlu dicek ke kitab cetak):</p><ul>${a.map(t => `<li>${T(t)}</li>`).join('')}</ul>`)}${L(x.dikecualikan, a => `<p class="lbl-k">Tidak dimuat (ciri fisik, atau dibahas di bab lain):</p><ul>${a.map(t => `<li>${T(t)}</li>`).join('')}</ul>`)}</details>` : ''}
+  </section>`;
 }
 
 /* ---------- Simulasi ---------- */
@@ -314,6 +337,10 @@ const RENDER = {
     return `<section class="grup"><h2>${babLink(b)}</h2><div class="scroll"><table><thead><tr>${kol.map(k => `<th>${E(k)}</th>`).join('')}</tr></thead>${blok.map(bl => `<tbody class="kartu">${bl.map(r => `<tr>${kol.map(k => `<td>${T(r[k] ?? '')}</td>`).join('')}</tr>`).join('')}</tbody>`).join('')}</table></div></section>`;
   }).join('')
 };
+RENDER.kitab_tambahan = d => d.map(k => kartu(`<h3>${T(k.judul)}</h3><p class="lbl">${T(k.penulis)}</p>
+  ${baris('Edisi', k.edisi)}${baris('Cara merujuk', k.cara_rujuk)}${baris('Keadaan bahan', k.status)}${baris('Latar', k.latar)}
+  <p class="lbl-k">Pola penjelasan kitab:</p><ul>${(k.pola || []).map(p => `<li>${T(p)}</li>`).join('')}</ul>
+  ${(k.peta_bab || []).length ? `<details class="tmb-d"><summary>Bab yang memuat ringkasannya (${k.peta_bab.length} bab)</summary><div class="scroll"><table><thead><tr><th>Bab aplikasi</th><th>Halaman kitab</th><th>Butir</th><th>Beda dengan bahan lama</th></tr></thead><tbody>${k.peta_bab.map(p => `<tr><td>${babLink(p.bab)}</td><td>${E(p.halaman)}</td><td>${E(p.butir)}</td><td>${E(p.beda)}</td></tr>`).join('')}</tbody></table></div></details>` : ''}`)).join('');
 const RINGKAS = s => String(s).toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g, '');
 async function halamanData(h) {
   const [, nama, ket, berkas] = MENU_LAIN.find(x => x[0] === h);
