@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=6.1.2';
+  s.src = 'data/' + nama + '.js?v=6.2';
   s.onload = () => { S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); };
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
@@ -106,7 +106,7 @@ function blok(b) {
   switch (b.tipe) {
     case 'paragraf': return `<p>${T(b.teks)}</p>`;
     case 'arab': return `<p class="arab" lang="ar" dir="rtl">${E(b.teks)}</p>`;
-    case 'catatan': return `<aside class="cat">${T(b.teks)}</aside>`;
+    case 'catatan': { const c = String(b.teks || '').replace(/^Kompilasi data dari Maktabah Syamilah\. Teks Arab disalin dari kitab; terjemahan oleh penyusun\.\s*/, ''); return c ? `<aside class="cat">${T(c)}</aside>` : ''; }
     case 'daftar': {
       const tg = b.bernomor ? 'ol' : 'ul';
       return `<${tg}>${(b.butir || []).map(x => `<li>${T(x)}</li>`).join('')}</${tg}>`;
@@ -152,7 +152,7 @@ function kisahPerang(p, info) {
   const sim = adaSim(p.id) ? `<a class="tombol utama" href="#simulasi-${E(p.id)}">Buka simulasi ${E(namaSim(p.id))}</a>` : '';
   const langkah = x => x.sumber === 'kajian' ? `<li class="t"><small>Tambahan Keterangan</small>${T(x.teks)}</li>` : `<li>${T(x.teks)}</li>`;
   return `<section id="g-kp-${E(p.id)}" class="bag l2 kisah-p"><h2>Jalannya Peristiwa: ${T(p.nama)}</h2>
-    <p class="lbl">${p.waktu ? T(p.waktu) + ' · ' : ''}${p.adegan.length} adegan dari bahan kompilasi. Langkah berlabel <b>Tambahan Keterangan</b> berasal dari transkrip kajian${p.seri ? ` (seri ${E(p.seri)})` : ''}; langkah lain berujukan kitab.</p>
+    <p class="lbl">${p.waktu ? T(p.waktu) + ' · ' : ''}${p.adegan.length} adegan.</p>
     ${sim ? `<div class="aksi">${sim}</div>` : ''}
     <ol class="adegan">${p.adegan.map((a, i) => `<li><details${i < 1 ? ' open' : ''}><summary><span class="an">${E(a.no)}</span><span>${T(a.judul)}</span></summary>
       <ol class="ks">${(a.kisah || []).map(langkah).join('')}</ol>
@@ -167,11 +167,10 @@ function kisahTambahan(x) {
   (x.ringkasan || []).forEach(r => { const p = pg(r.hlm); let s = null; subs.forEach(j => { if (j.p && j.p <= p) s = j; }); (s || awal).it.push(r); });
   const grup = [awal, ...subs].filter(g => g.it.length);
   return `<section id="g-t-${E(x.kitab)}" class="bag l2 j-tambahan"><h2>Menurut ${E(k.pendek)} <span class="tg abu">Kitab Terjemahan</span></h2>
-    <aside class="cat">Ringkasan penyusun dari ${E(k.judul)}, karya ${E(k.penulis || '')}. ${E(k.edisi)} Halaman cetak ${E(x.halaman)}. Isinya parafrase, bukan salinan teks kitab; nomor halaman di setiap butir.</aside>
-    ${grup.map(g => `${g.judul ? `<h3>${T(g.judul)}${hlm(g.hlm)}</h3>` : ''}<ol class="tmb-l">${g.it.map(r => `<li>${T(r.teks)}${hlm(r.hlm)}</li>`).join('')}</ol>`).join('')}
+    ${grup.map(g => `${g.judul ? `<h3>${T(g.judul)}</h3>` : ''}<ol class="tmb-l">${g.it.map(r => `<li>${T(r.teks)}</li>`).join('')}</ol>`).join('')}
   </section>`;
 }
-const butirPelajaran = (r, kitab, bab, tanpaLabel) => `<li class="plj" data-tema="${E((r.tema || [])[0] || 'metode')}">${tanpaLabel ? '' : labelKitab(kitab) + ' '}${T(r.teks)}${hlm(r.hlm)}${bab ? ` <span class="ruj">· ${babLink(bab)}</span>` : ''}<span class="tm">${(r.tema || []).map(t => E(TEMA[t] || t)).join(' · ')}</span></li>`;
+const butirPelajaran = (r, kitab, bab, tanpaLabel) => `<li class="plj" data-tema="${E((r.tema || [])[0] || 'metode')}">${tanpaLabel ? '' : labelKitab(kitab) + ' '}${T(r.teks)}${bab ? ` <span class="ruj">· ${babLink(bab)}</span>` : ''}<span class="tm">${(r.tema || []).map(t => E(TEMA[t] || t)).join(' · ')}</span></li>`;
 function saringTema(wadah) {
   const ada = [...new Set([...wadah.querySelectorAll('.plj')].map(li => li.dataset.tema))];
   if (ada.length < 2) return '';
@@ -189,26 +188,26 @@ function pasangSaring(root) {
 function lapisPelajaran(tambah) {
   const xs = tambah.filter(x => (x.pelajaran || []).length);
   if (!xs.length) return kosong('Belum ada butir pelajaran untuk bab ini dari kitab tambahan. Ar-Rahiq dan al-Buthy tidak memuat pelajaran khusus di bagian ini.');
-  return `<section id="g-plj" class="bag l2"><h2>Pelajaran dan Fiqh dari Kitab</h2><p class="lbl">Butir pelajaran yang ditulis para penulis kitab, dikelompokkan per tema oleh penyusun. Pendapat pribadi penulis ditampilkan sebagai pendapatnya.</p>
+  return `<section id="g-plj" class="bag l2"><h2>Pelajaran dan Fiqh dari Kitab</h2>
     <div class="plj-w">@@SARING@@${xs.map(x => `<div class="plj-g"><h3>${E(infoKitab(x.kitab).pendek)}</h3><ul class="plj-l">${x.pelajaran.map(r => butirPelajaran(r, x.kitab, 0, true)).join('')}</ul></div>`).join('')}</div></section>`;
 }
 function lapisBedaTambahan(x) {
   const k = infoKitab(x.kitab), a = x.beda_dengan_data_lama || [];
   if (!a.length) return '';
-  return `<section id="g-tb-${E(x.kitab)}" class="bag l2"><h2>Berbeda Menurut ${E(k.pendek)}</h2><p class="ruj">Versi kitab terjemahan dan versi bahan kitab Arab klasik ditampilkan berdampingan; tidak dipilih salah satu.</p>
+  return `<section id="g-tb-${E(x.kitab)}" class="bag l2"><h2>Berbeda Menurut ${E(k.pendek)}</h2>
     <div class="scroll"><table><thead><tr><th>Tentang</th><th>Menurut ${E(k.pendek)}</th><th>Menurut bahan kitab Arab klasik</th></tr></thead><tbody>${a.map(r => `<tr><td>${T(r.tentang)}</td><td>${T(r.kitab_baru)}</td><td>${T(r.data_lama)}</td></tr>`).join('')}</tbody></table></div></section>`;
 }
 function lapisRujukanTambahan(x) {
   const k = infoKitab(x.kitab), L = (a, f) => (a || []).length ? f(a) : '';
   const isi = L(x.rujukan_kitab, a => `<details class="tmb-d"><summary>Rujukan yang dikutip penulis di catatan kaki (${a.length})</summary><ul>${a.map(r => `<li>${T(r.rujukan)}${hlm(r.hlm)}</li>`).join('')}</ul></details>`)
-    + ((x.tak_terbaca || []).length + (x.dikecualikan || []).length ? `<details class="tmb-d"><summary>Catatan pembacaan teks</summary>${L(x.tak_terbaca, a => `<p class="lbl-k">Tidak terbaca jelas atau janggal (perlu dicek ke kitab cetak):</p><ul>${a.map(t => `<li>${T(t)}</li>`).join('')}</ul>`)}${L(x.dikecualikan, a => `<p class="lbl-k">Tidak dimuat (ciri fisik, atau dibahas di bab lain):</p><ul>${a.map(t => `<li>${T(t)}</li>`).join('')}</ul>`)}</details>` : '');
+;
   return isi ? `<section id="g-tr-${E(x.kitab)}" class="bag l2"><h2>Rujukan ${E(k.pendek)}</h2>${isi}</section>` : '';
 }
 function lapisKitabTambahan(x) {
   const k = infoKitab(x.kitab), a = x.judul_dalam_kitab || [];
   return `<section id="g-tk-${E(x.kitab)}" class="bag l2 kartu-kitab"><h2>${E(k.pendek)} <span class="tg abu">Kitab Terjemahan</span></h2>
-    <p class="lbl">${E(k.penulis || '')}. Halaman cetak ${E(x.halaman)}. ${(x.ringkasan || []).length} butir pokok isi${(x.pelajaran || []).length ? ` dan ${x.pelajaran.length} butir pelajaran` : ''}.</p>
-    ${a.length ? `<p class="lbl-k">Subjudul dalam kitab:</p><ul class="sj-l">${a.map(j => `<li>${T(j.judul)}${hlm(j.hlm)}</li>`).join('')}</ul>` : ''}
+    <p class="lbl">${E(k.penulis || '')}. ${(x.ringkasan || []).length} butir pokok isi${(x.pelajaran || []).length ? ` dan ${x.pelajaran.length} butir pelajaran` : ''}.</p>
+    ${a.length ? `<p class="lbl-k">Subjudul dalam kitab:</p><ul class="sj-l">${a.map(j => `<li>${T(j.judul)}</li>`).join('')}</ul>` : ''}
     <div class="aksi"><a class="tombol" href="#bab-${E(x.bab)}/kisah" data-lapis="kisah">Baca pokok isinya</a>${(x.pelajaran || []).length ? `<a class="tombol" href="#bab-${E(x.bab)}/pelajaran" data-lapis="pelajaran">Lihat pelajarannya</a>` : ''}</div></section>`;
 }
 function lapisSekilas(n, bab, info, tambah, kp, L) {
@@ -230,13 +229,13 @@ function lapisSekilas(n, bab, info, tambah, kp, L) {
   return `<div class="sekilas">
     <dl class="fakta">${fakta.map(([a, b]) => `<div><dt>${E(a)}</dt><dd>${b}</dd></div>`).join('')}</dl>
     ${angka.length ? `<ul class="angka">${angka.map(([a, v]) => `<li><b>${E(v)}</b><span>${E(a)}</span></li>`).join('')}</ul>` : ''}
-    ${cuplik && (cuplik.ringkasan || []).length ? `<section class="cuplik"><h2>Cuplikan Kisah</h2><p class="lbl">Tiga butir pertama menurut ${E(infoKitab(cuplik.kitab).pendek)}; lengkapnya di lapisan Kisah Bertahap.</p><ol class="tmb-l">${cuplik.ringkasan.slice(0, 3).map(r => `<li>${T(r.teks)}${hlm(r.hlm)}</li>`).join('')}</ol></section>` : ''}
+    ${cuplik && (cuplik.ringkasan || []).length ? `<section class="cuplik"><h2>Cuplikan Kisah</h2><p class="lbl">Tiga butir pertama menurut ${E(infoKitab(cuplik.kitab).pendek)}; lengkapnya di lapisan Kisah Bertahap.</p><ol class="tmb-l">${cuplik.ringkasan.slice(0, 3).map(r => `<li>${T(r.teks)}</li>`).join('')}</ol></section>` : ''}
     <p class="status">Ringkasan naratif penyusun untuk ${E(j.nama)} belum ditulis; menunggu naskah induk jilid ini disetujui.</p>
     <nav class="pintu-l" aria-label="Pilih lapisan">${LAPIS.filter(([id]) => !['sekilas', 'semua'].includes(id)).map(([id, nm]) => `<a href="#bab-${n}/${id}" data-lapis="${id}"><b>${E(nm)}</b><small>${E(KET_LAPIS[id])}</small></a>`).join('')}</nav>
     ${(L.sekilas || []).join('')}
   </div>`;
 }
-const KET_LAPIS = { kisah: 'Adegan dan pokok kisah berurutan', data: 'Kronologi, kutipan Arab, ayat, hadits', kitab: 'Apa kata tiap kitab tentang bab ini', pelajaran: 'Pelajaran per tema dengan halaman', beda: 'Semua versi riwayat berdampingan', rujukan: 'Nama, tempat, dan catatan kaki' };
+const KET_LAPIS = { kisah: 'Adegan dan pokok kisah berurutan', data: 'Kronologi, kutipan Arab, ayat, hadits', kitab: 'Apa kata tiap kitab tentang bab ini', pelajaran: 'Pelajaran per tema', beda: 'Semua versi riwayat berdampingan', rujukan: 'Nama, tempat, dan catatan kaki' };
 
 let babKini = null;
 async function halamanBab(n, lapis) {
@@ -265,7 +264,7 @@ async function halamanBab(n, lapis) {
     kisah: (kp.map(p => kisahPerang(p, info)).join('') + T0.filter(x => (x.ringkasan || []).length).map(kisahTambahan).join(''))
       || kosong('Bab ini belum punya kisah bertahap. Ar-Rahiq dan al-Buthy tidak membahasnya; bahan kitab Arab klasik ada di lapisan Data dari Kitab dan Kata Kitab-kitab.'),
     data: (L.data || []).join('') || kosong('Tidak ada bagian data untuk bab ini.'),
-    kitab: `${(L.kitab || []).length ? `<div class="sub-l"><p class="lbl-k">Kitab Arab klasik (bahan kompilasi Maktabah Syamilah)</p></div>${L.kitab.join('')}` : ''}${T0.map(lapisKitabTambahan).join('')}` || kosong('Belum ada narasi per kitab untuk bab ini.'),
+    kitab: `${(L.kitab || []).length ? `<div class="sub-l"><p class="lbl-k">Kitab Arab klasik</p></div>${L.kitab.join('')}` : ''}${T0.map(lapisKitabTambahan).join('')}` || kosong('Belum ada narasi per kitab untuk bab ini.'),
     pelajaran: lapisPelajaran(T0),
     beda: ((L.beda || []).join('') + T0.map(lapisBedaTambahan).join('')) || kosong('Tidak ada perbedaan riwayat yang dicatat untuk bab ini.'),
     rujukan: ((L.rujukan || []).join('') + T0.map(lapisRujukanTambahan).join('')) || kosong('Tidak ada daftar tokoh dan tempat untuk bab ini.')
@@ -420,7 +419,7 @@ async function halamanSim(id) {
       + (T0.ringkasan ? `<dl class="rk">${T0.ringkasan.map(x => `<dt>${E(x.label)}</dt><dd>${T(x.isi)}</dd>`).join('')}</dl>` : '')
       + `<h3>Kisahnya</h3><ol class="ks">${T0.kisah.map(x => `<li${x.sumber == 'kitab' ? '' : ' class="t"'}>${x.sumber == 'kitab' ? '' : '<small>Tambahan Keterangan</small>'}${RJ(T(x.teks))}</li>`).join('')}</ol>`
       + (T0.penjelasan && T0.penjelasan.length ? `<details><summary>Catatan ringkas dan perbedaan riwayat</summary>${T0.penjelasan.map(x => x.sumber == 'kitab' ? `<p>${RJ(T(x.teks))}</p>` : `<div class="kj"><span>Tambahan Keterangan</span>${T(x.teks)}</div>`).join('')}</details>` : '')
-      + `<div class="cttn"><b>Denah skematis, bukan peta berskala.</b> ${E(arahPeta(A().peta))} ${E(m.catatan_tampil ?? m.catatan)} Pohon, batu, dan gundukan pasir hanya hiasan.${kajianSeri}</div>`;
+      + `<div class="cttn"><b>Denah skematis, bukan peta berskala.</b> Atas = utara. Pohon, batu, dan gundukan pasir hanya hiasan.</div>`;
     let k = '', o = '';
     p.adegan.forEach((a, i) => { if (a.peta != k) { o += `${k ? '</ol>' : ''}<h3>${E(p.peta[a.peta].judul)}</h3><ol start="${E(a.no)}">`; k = a.peta; } o += `<li><button data-t="${i}" aria-current="${i == t}">${E(a.judul)}</button></li>`; });
     $('s-dk').innerHTML = o + '</ol>';
@@ -444,7 +443,7 @@ async function halamanSim(id) {
 /* ---------- Pintu masuk (v6.0) ---------- */
 const PINTU = [
   ['baca', 'Baca per Jilid', 'Delapan jilid, 89 bab, dan halaman Pembukaan. Setiap bab punya tujuh lapisan.', 'buku'],
-  ['jalur', 'Jalur Tahapan', 'Sirah per periode dan tahapan dakwah menurut Ar-Rahiq al-Makhtum.', 'jalur'],
+  ['jalur', 'Jalur Tahapan', 'Sirah per periode dan tahapan dakwah.', 'jalur'],
   ['peristiwa', 'Peristiwa dan Peta', 'Garis waktu per tahun, peperangan, rute perjalanan, dan simulasi.', 'peta'],
   ['tokoh', 'Tokoh dan Tempat', 'Kartu tokoh dan tempat dengan nama Arab berharakat dan rujukan.', 'orang'],
   ['pelajaran', 'Pelajaran dan Fiqh', 'Butir pelajaran dari Ar-Rahiq dan al-Buthy, dikelompokkan per tema.', 'lampu'],
@@ -468,7 +467,7 @@ const JILID_BARU = { 'Jilid 1': 'Jilid 1', 'Jilid 2': 'Jilid 2', 'Jilid 3': 'Jil
 
 function halamanJelajah() {
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Jelajah']])}
-    <h1 class="h1">Jelajah Sirah</h1><p class="lbl">Enam pintu masuk. Semua isi dari kitab, dengan rujukan di setiap butir.</p>
+    <h1 class="h1">Jelajah Sirah</h1><p class="lbl">Enam pintu masuk.</p>
     <div class="pintu-grid">${PINTU.map(kartuPintu).join('')}</div>
     <h2 class="judul-bagian">Daftar Data</h2>
     <ul class="daftar-bab">${MENU_LAIN.map(([h, n, k]) => `<li><a href="#${h}"><span class="nm"><b>${E(n)}</b><br><small>${E(k)}</small></span></a></li>`).join('')}</ul></div>`;
@@ -495,18 +494,17 @@ async function halamanJalur(pilih) {
   const D = S.jalur, J = D.tahap;
   const per = kelompok(J, x => x.periode);
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Jalur Tahapan']])}
-    <h1 class="h1">Jalur Tahapan</h1><p class="lbl">${T(D.sumber)}</p>
+    <h1 class="h1">Jalur Tahapan</h1>
     <ol class="tahap-bar">${J.map((t, i) => `<li><a href="#jalur/${E(t.id)}" data-t="${E(t.id)}"><span class="tn">${i + 1}</span><span>${E(t.nama.replace(/^Tahapan \d+: /, ''))}</span></a></li>`).join('')}</ol>
     ${per.map(([p, ts]) => `<section class="periode"><h2 class="judul-bagian">${E(p)}</h2>${ts.map(t => {
       const sims = t.daftar_bab.flatMap(b => (babIndex[b] && babIndex[b].simulasi) || []);
       const perang = (S.kisah_perang || []).filter(k => t.daftar_bab.includes(k.bab));
       return `<article class="tahap-k" id="t-${E(t.id)}"><header><p class="lbl">${E(t.waktu)}</p><h3>${E(t.nama)}</h3></header>
-        ${t.ciri.length ? `<ul class="ciri">${t.ciri.map(c => `<li>${T(c.teks)} <span class="ruj">(${E(c.rujukan)})</span></li>`).join('')}</ul>` : ''}
-        ${t.catatan ? `<p class="cat"><b>Catatan Penyusun:</b> ${T(t.catatan)}</p>` : ''}
+        ${t.ciri.length ? `<ul class="ciri">${t.ciri.map(c => `<li>${T(c.teks)}</li>`).join('')}</ul>` : ''}
         <p class="lbl-k">${t.daftar_bab.length} bab${perang.length ? ` · ${perang.length} peperangan dengan kisah per adegan` : ''}${sims.length ? ` · ${sims.length} simulasi` : ''}</p>
         <ol class="daftar-bab rapat">${t.daftar_bab.map(b => babIndex[b] ? `<li><a href="#bab-${b}"><span class="no">Bab ${b}</span><span class="nm">${T(babIndex[b].nama)}</span>${babIndex[b].ada_simulasi ? '<span class="tg">Simulasi</span>' : ''}</a></li>` : '').join('')}</ol></article>`;
     }).join('')}</section>`).join('')}
-    <p class="cat">${T(D.menunggu)}</p></div>`;
+    </div>`;
   const el = pilih && $('t-' + pilih);
   isi.querySelectorAll('.tahap-bar a').forEach(a => a.setAttribute('aria-current', String(a.dataset.t === pilih)));
   if (el) el.scrollIntoView({ block: 'start' }); else scrollTo(0, 0);
@@ -532,10 +530,10 @@ async function halamanPeristiwa(tab) {
   let badan = '';
   if (tab === 'waktu') badan = `<div class="chip-l" id="masa">${['semua', ...masa].map(m => `<button class="chip" aria-pressed="${m === 'semua'}" data-m="${m}">${m === 'semua' ? 'Semua' : E(NAMA_MASA(m))}</button>`).join('')}</div>
     <ol class="garis">${P.map(x => { const m = masaPeristiwa(x); return `<li data-m="${m}"><span class="titik"></span><article class="kartu"><p class="lbl">${E(NAMA_MASA(m))}${x.tanggal_hijriah || x.tanggal_masehi ? ' · ' + T([x.tanggal_hijriah, x.tanggal_masehi].filter(Boolean).join(' / ')) : ''}${x.tempat ? ' · ' + T(x.tempat) : ''} · ${E(JILID_BARU[x.jilid] || x.jilid || '')}</p><h3>${T(x.judul)}</h3>${baris('Perbedaan riwayat', x.catatan_perbedaan)}${x.rujukan ? `<p class="ruj">Rujukan: ${T(x.rujukan)}</p>` : ''}</article></li>`; }).join('')}</ol>`;
-  if (tab === 'perang') badan = `<p class="lbl">${S.kisah_perang.length} peperangan dan pengiriman pasukan yang punya kisah per adegan dari bahan kompilasi, termasuk Tambahan Keterangan dari transkrip kajian.</p>
+  if (tab === 'perang') badan = `<p class="lbl">${S.kisah_perang.length} peperangan dan pengiriman pasukan yang punya kisah per adegan.</p>
     <div class="perang-grid">${[...S.kisah_perang].sort((a, b) => a.bab - b.bab).map(p => `<a class="kartu-p" href="#bab-${p.bab}/kisah"><small>Bab ${p.bab}${p.waktu ? ' · ' + T(p.waktu) : ''}</small><b>${T(p.nama)}</b><span>${p.adegan.length} adegan · ${p.adegan.reduce((s, a) => s + (a.kisah || []).filter(k => k.sumber === 'kajian').length + (a.penjelasan || []).filter(k => k.sumber === 'kajian').length, 0)} Tambahan Keterangan</span>${p.id === 'badar' ? '<em class="tg">Simulasi</em>' : ''}</a>`).join('')}</div>`;
   if (tab === 'rute') badan = `<div class="data-l">${RENDER.rute(S.rute)}</div>`;
-  if (tab === 'simulasi') badan = `<p class="lbl">Denah bergerak skematis, atas = utara. Dasar arah tiap peta ditulis di bawah kisahnya.</p>
+  if (tab === 'simulasi') badan = `<p class="lbl">Denah bergerak skematis, atas = utara.</p>
     <ol class="daftar-bab">${simMenu.map(liSim).join('')}</ol>`;
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Peristiwa dan Peta']])}
     <h1 class="h1">Peristiwa dan Peta</h1>
@@ -560,7 +558,7 @@ async function halamanPelajaran() {
   const hit = {}; butir.forEach(({ r }) => { const t = (r.tema || [])[0] || 'metode'; hit[t] = (hit[t] || 0) + 1; });
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Pelajaran dan Fiqh']])}
     <h1 class="h1">Pelajaran dan Fiqh</h1>
-    <p class="lbl">${butir.length} butir pelajaran yang ditulis para penulis kitab terjemahan, masing-masing dengan halaman dan bab asalnya. Pengelompokan tema oleh penyusun; pendapat pribadi penulis ditampilkan sebagai pendapatnya.</p>
+    <p class="lbl">${butir.length} butir pelajaran dari kitab-kitab sirah.</p>
     <div class="tema-grid">${Object.keys(TEMA).filter(t => hit[t]).map(t => `<button class="tema-k" data-tema="${t}" aria-pressed="false"><b>${E(TEMA[t])}</b><span>${hit[t]} butir</span></button>`).join('')}</div>
     <div class="cari"><label for="cari">Cari</label><input id="cari" type="search" autocomplete="off" placeholder="Ketik kata, misalnya ghanimah, musyawarah, sabar"><select id="kt" aria-label="Kitab"><option value="">Semua kitab</option><option value="rahiq">${E(PENDEK.rahiq)}</option><option value="buthy">${E(PENDEK.buthy)}</option></select><span id="jml"></span></div>
     <ul class="plj-l besar">${butir.map(({ r, kitab, bab }) => butirPelajaran(r, kitab, bab).replace('<li class="plj"', `<li class="plj" data-kitab="${kitab}"`)).join('')}</ul></div>`;
@@ -638,8 +636,8 @@ async function bangunIndeks() {
     b.bagian.forEach(g => { if (g.level <= 2) kini = LAPIS_JENIS[g.jenis] || 'data'; I.push({ j: 'Bab', h: `#bab-${b.bab}/${kini}`, t: `Bab ${b.bab}. ${JK(b.judul)} · ${JK(g.judul)}`, s: [g.judul, ...(g.blok || []).map(teksBlok), ...((g.tahap || []).flatMap(t => [t.judul, ...(t.isi || []).map(teksBlok)]))].join(' ') }); });
   }));
   xs.forEach(x => {
-    (x.ringkasan || []).forEach(r => I.push({ j: PENDEK[x.kitab], h: `#bab-${x.bab}/kisah`, t: `Bab ${x.bab} · hlm. ${r.hlm}`, s: r.teks }));
-    (x.pelajaran || []).forEach(r => I.push({ j: 'Pelajaran', h: `#bab-${x.bab}/pelajaran`, t: `${PENDEK[x.kitab]} · Bab ${x.bab} · hlm. ${r.hlm}`, s: r.teks }));
+    (x.ringkasan || []).forEach(r => I.push({ j: PENDEK[x.kitab], h: `#bab-${x.bab}/kisah`, t: `Bab ${x.bab}`, s: r.teks }));
+    (x.pelajaran || []).forEach(r => I.push({ j: 'Pelajaran', h: `#bab-${x.bab}/pelajaran`, t: `${PENDEK[x.kitab]} · Bab ${x.bab}`, s: r.teks }));
   });
   (S.kisah_perang || []).forEach(p => p.adegan.forEach(a => I.push({ j: 'Kisah perang', h: `#bab-${p.bab}/kisah`, t: `${p.nama} · Adegan ${a.no}. ${a.judul}`, s: [a.judul, ...(a.kisah || []).map(k => k.teks), ...(a.penjelasan || []).map(k => k.teks)].join(' ') })));
   S.tokoh.forEach(t => I.push({ j: 'Tokoh', h: '#tokoh', t: t.nama, s: [t.nama, t.nama_arab_berharakat, ...(t.entri || []).flatMap(e => [e.nasab, e.kabilah, e.peran_singkat])].filter(Boolean).join(' ') }));
@@ -719,7 +717,7 @@ async function halamanData(h) {
   const d = S[berkas] || [];
   const induk = { rute: ['peristiwa', 'Peristiwa dan Peta'], linimasa: ['peristiwa', 'Peristiwa dan Peta'], tokoh: ['tokoh', 'Tokoh dan Tempat'], tempat: ['tokoh', 'Tokoh dan Tempat'] }[h] || ['sumber', 'Perbandingan Sumber'];
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], induk, [null, nama]])}${h === 'tokoh' || h === 'tempat' ? `<div class="lapis-bar" role="tablist"><a role="tab" href="#tokoh" aria-selected="${h === 'tokoh'}">Tokoh</a><a role="tab" href="#tempat" aria-selected="${h === 'tempat'}">Tempat</a></div>` : ''}
-    <h1 class="h1">${E(nama)}</h1><p class="lbl">${E(ket)}. ${d.length} entri dari bahan, ditampilkan apa adanya.</p>
+    <h1 class="h1">${E(nama)}</h1><p class="lbl">${E(ket)}. ${d.length} entri.</p>
     <div class="cari"><label for="cari">Cari</label><input id="cari" type="search" autocomplete="off" placeholder="Ketik nama, tempat, atau kata"><span id="jml"></span></div>
     <div class="data-l">${RENDER[berkas](d)}</div></div>`;
   const kartuL = [...isi.querySelectorAll('.kartu')].map(el => [el, RINGKAS(el.textContent)]);
