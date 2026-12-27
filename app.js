@@ -420,7 +420,7 @@ async function halamanSim(id) {
       + (T0.ringkasan ? `<dl class="rk">${T0.ringkasan.map(x => `<dt>${E(x.label)}</dt><dd>${T(x.isi)}</dd>`).join('')}</dl>` : '')
       + `<h3>Kisahnya</h3><ol class="ks">${T0.kisah.map(x => `<li${x.sumber == 'kitab' ? '' : ' class="t"'}>${x.sumber == 'kitab' ? '' : '<small>Tambahan Keterangan</small>'}${RJ(T(x.teks))}</li>`).join('')}</ol>`
       + (T0.penjelasan && T0.penjelasan.length ? `<details><summary>Catatan ringkas dan perbedaan riwayat</summary>${T0.penjelasan.map(x => x.sumber == 'kitab' ? `<p>${RJ(T(x.teks))}</p>` : `<div class="kj"><span>Tambahan Keterangan</span>${T(x.teks)}</div>`).join('')}</details>` : '')
-      + `<div class="cttn"><b>Denah skematis, bukan peta berskala.</b> ${E(arahPeta(A().peta))} ${E(m.catatan)} Pohon, batu, dan gundukan pasir hanya hiasan.${kajianSeri}</div>`;
+      + `<div class="cttn"><b>Denah skematis, bukan peta berskala.</b> ${E(arahPeta(A().peta))} ${E(m.catatan_tampil ?? m.catatan)} Pohon, batu, dan gundukan pasir hanya hiasan.${kajianSeri}</div>`;
     let k = '', o = '';
     p.adegan.forEach((a, i) => { if (a.peta != k) { o += `${k ? '</ol>' : ''}<h3>${E(p.peta[a.peta].judul)}</h3><ol start="${E(a.no)}">`; k = a.peta; } o += `<li><button data-t="${i}" aria-current="${i == t}">${E(a.judul)}</button></li>`; });
     $('s-dk').innerHTML = o + '</ol>';
