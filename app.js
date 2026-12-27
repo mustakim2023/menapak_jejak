@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=6.2';
+  s.src = 'data/' + nama + '.js?v=6.3';
   s.onload = () => { S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); };
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
@@ -96,7 +96,7 @@ function halamanJilid(id) {
   const j = jilidList.find(x => x.id === id);
   if (!j) return tidakAda();
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, j.nama]])}
-    <h1 class="h1">${E(j.nama)}</h1>
+    <h1 class="h1">${E(j.nama)}</h1>${NARASI[j.id] ? '<p class="lbl">Setiap bab di jilid ini sudah punya lapisan Narasi.</p>' : ''}
     <ol class="daftar-bab">${j.anak.map(b => `<li><a href="#bab-${b.bab}"><span class="no">Bab ${b.bab}</span><span class="nm">${T(b.nama)}</span>${b.ada_simulasi ? `<span class="tg">Simulasi</span>` : ''}</a></li>`).join('')}</ol>
   </div>`;
 }
@@ -124,7 +124,7 @@ function tahap(t) {
 /* ---------- Halaman bab: tujuh lapisan (v6.0) ---------- */
 // Lapisan bab. Isi bab dari kompilasi tidak diubah; setiap bagian hanya ditempatkan di satu lapisan menurut jenisnya.
 const LAPIS = [
-  ['sekilas', 'Sekilas'], ['kisah', 'Kisah Bertahap'], ['data', 'Data dari Kitab'], ['kitab', 'Kata Kitab-kitab'],
+  ['sekilas', 'Sekilas'], ['narasi', 'Narasi'], ['kisah', 'Kisah Bertahap'], ['data', 'Data dari Kitab'], ['kitab', 'Kata Kitab-kitab'],
   ['pelajaran', 'Pelajaran dan Fiqh'], ['beda', 'Perbedaan Riwayat'], ['rujukan', 'Tokoh, Tempat, Rujukan'], ['semua', 'Semua']
 ];
 const LAPIS_JENIS = { pengantar: 'sekilas', judul: 'sekilas', kronologi: 'data', kutipan_arab: 'data', ayat: 'data', hadits: 'data', lain: 'data', tahap_perang: 'data', narasi: 'kitab', perbedaan_riwayat: 'beda', tokoh: 'rujukan', tempat: 'rujukan' };
@@ -210,7 +210,7 @@ function lapisKitabTambahan(x) {
     ${a.length ? `<p class="lbl-k">Subjudul dalam kitab:</p><ul class="sj-l">${a.map(j => `<li>${T(j.judul)}</li>`).join('')}</ul>` : ''}
     <div class="aksi"><a class="tombol" href="#bab-${E(x.bab)}/kisah" data-lapis="kisah">Baca pokok isinya</a>${(x.pelajaran || []).length ? `<a class="tombol" href="#bab-${E(x.bab)}/pelajaran" data-lapis="pelajaran">Lihat pelajarannya</a>` : ''}</div></section>`;
 }
-function lapisSekilas(n, bab, info, tambah, kp, L) {
+function lapisSekilas(n, bab, info, tambah, kp, L, nar) {
   const t = tahapBab(n), j = info.jilid;
   const hitung = jenis => bab.bagian.filter(g => g.jenis === jenis).reduce((s, g) => s + (g.blok || []).reduce((a, b) => a + (b.tipe === 'daftar' ? (b.butir || []).length : b.tipe === 'tabel' ? (b.baris || []).length : b.tipe === 'arab' ? 1 : 0), 0), 0);
   const fakta = [
@@ -230,12 +230,14 @@ function lapisSekilas(n, bab, info, tambah, kp, L) {
     <dl class="fakta">${fakta.map(([a, b]) => `<div><dt>${E(a)}</dt><dd>${b}</dd></div>`).join('')}</dl>
     ${angka.length ? `<ul class="angka">${angka.map(([a, v]) => `<li><b>${E(v)}</b><span>${E(a)}</span></li>`).join('')}</ul>` : ''}
     ${cuplik && (cuplik.ringkasan || []).length ? `<section class="cuplik"><h2>Cuplikan Kisah</h2><p class="lbl">Tiga butir pertama menurut ${E(infoKitab(cuplik.kitab).pendek)}; lengkapnya di lapisan Kisah Bertahap.</p><ol class="tmb-l">${cuplik.ringkasan.slice(0, 3).map(r => `<li>${T(r.teks)}</li>`).join('')}</ol></section>` : ''}
-    <p class="status">Ringkasan naratif penyusun untuk ${E(j.nama)} belum ditulis; menunggu naskah induk jilid ini disetujui.</p>
-    <nav class="pintu-l" aria-label="Pilih lapisan">${LAPIS.filter(([id]) => !['sekilas', 'semua'].includes(id)).map(([id, nm]) => `<a href="#bab-${n}/${id}" data-lapis="${id}"><b>${E(nm)}</b><small>${E(KET_LAPIS[id])}</small></a>`).join('')}</nav>
+    ${nar ? `<p class="status"><a href="#bab-${n}/narasi">Baca narasi lengkap bab ini</a></p>` : `<p class="status">Narasi untuk ${E(j.nama)} belum ditulis.</p>`}
+    <nav class="pintu-l" aria-label="Pilih lapisan">${LAPIS.filter(([id]) => !['sekilas', 'semua'].includes(id) && (nar || id !== 'narasi')).map(([id, nm]) => `<a href="#bab-${n}/${id}" data-lapis="${id}"><b>${E(nm)}</b><small>${E(KET_LAPIS[id])}</small></a>`).join('')}</nav>
     ${(L.sekilas || []).join('')}
   </div>`;
 }
-const KET_LAPIS = { kisah: 'Adegan dan pokok kisah berurutan', data: 'Kronologi, kutipan Arab, ayat, hadits', kitab: 'Apa kata tiap kitab tentang bab ini', pelajaran: 'Pelajaran per tema', beda: 'Semua versi riwayat berdampingan', rujukan: 'Nama, tempat, dan catatan kaki' };
+// Narasi penyusun per jilid (naskah induk yang sudah disetujui).
+const NARASI = { 'jilid-1': 'narasi_jilid-1' };
+const KET_LAPIS = { narasi: 'Kisah bab ini sebagai bacaan utuh', kisah: 'Adegan dan pokok kisah berurutan', data: 'Kronologi, kutipan Arab, ayat, hadits', kitab: 'Apa kata tiap kitab tentang bab ini', pelajaran: 'Pelajaran per tema', beda: 'Semua versi riwayat berdampingan', rujukan: 'Nama, tempat, dan catatan kaki' };
 
 let babKini = null;
 async function halamanBab(n, lapis) {
@@ -252,6 +254,8 @@ async function halamanBab(n, lapis) {
   let tambah = [], kp = [];
   try { await Promise.all([muat('kitab_tambahan'), muat(bTambah)]); tambah = (S[bTambah] || []).filter(x => x.bab === n); } catch (e) { tambah = null; }
   try { await Promise.all([muat('kisah_perang'), muat('jalur')]); kp = (S.kisah_perang || []).filter(p => p.bab === n); } catch (e) { kp = []; }
+  let nar = null;
+  if (NARASI[j.id]) { try { await muat(NARASI[j.id]); nar = ((S[NARASI[j.id]] || {}).bab || {})[n] || null; } catch (e) { nar = null; } }
   if (!masih()) return;
   const bab = (S[berkas] || []).find(b => b.bab === n);
   if (!bab) return tidakAda('Data Bab ' + n + ' tidak ditemukan di ' + j.berkas + '.');
@@ -260,7 +264,8 @@ async function halamanBab(n, lapis) {
   const urut = urutBab(), i = urut.indexOf(n), seb = urut[i - 1], ber = urut[i + 1];
   const L = bagiLapis(bab.bagian);
   const panel = {
-    sekilas: lapisSekilas(n, bab, info, T0, kp, L),
+    sekilas: lapisSekilas(n, bab, info, T0, kp, L, nar),
+    narasi: nar ? `<div class="narasi-w">${nar.html}</div>` : kosong('Narasi bab ini belum ditulis.'),
     kisah: (kp.map(p => kisahPerang(p, info)).join('') + T0.filter(x => (x.ringkasan || []).length).map(kisahTambahan).join(''))
       || kosong('Bab ini belum punya kisah bertahap. Ar-Rahiq dan al-Buthy tidak membahasnya; bahan kitab Arab klasik ada di lapisan Data dari Kitab dan Kata Kitab-kitab.'),
     data: (L.data || []).join('') || kosong('Tidak ada bagian data untuk bab ini.'),
@@ -274,11 +279,11 @@ async function halamanBab(n, lapis) {
   const t = tahapBab(n);
   isi.innerHTML = `<div class="lebar bab-v6" data-bab="${n}">${jejak([['beranda', 'Beranda'], ['baca', 'Baca'], [j.id, j.nama], [null, 'Bab ' + n]])}
     <header class="kepala-bab"><p class="lbl">${E(j.nama)} · Bab ${E(bab.bab)}${t ? ` · <a href="#jalur/${E(t.id)}">${E(t.nama)}</a>` : ''}</p><h1 class="h1">${T(JK(bab.judul))}</h1>
-    <p class="status">Bahan dari kitab, belum narasi. Rujukan tercantum di setiap butir.</p>${sims ? `<div class="aksi">${sims}</div>` : ''}</header>
-    <div class="lapis-bar" role="tablist" aria-label="Lapisan bab">${LAPIS.map(([id, nm]) => `<a role="tab" href="#bab-${n}/${id}" data-lapis="${id}" aria-selected="false">${E(nm)}${id === 'pelajaran' && T0.some(x => (x.pelajaran || []).length) ? ` <span class="bdg">${T0.reduce((s, x) => s + (x.pelajaran || []).length, 0)}</span>` : ''}</a>`).join('')}</div>
+    <p class="status">${nar ? `<a href="#bab-${n}/narasi">Baca narasi bab ini</a>` : 'Bahan dari kitab, belum narasi.'}</p>${sims ? `<div class="aksi">${sims}</div>` : ''}</header>
+    <div class="lapis-bar" role="tablist" aria-label="Lapisan bab">${LAPIS.filter(l => nar || l[0] !== 'narasi').map(([id, nm]) => `<a role="tab" href="#bab-${n}/${id}" data-lapis="${id}" aria-selected="false">${E(nm)}${id === 'pelajaran' && T0.some(x => (x.pelajaran || []).length) ? ` <span class="bdg">${T0.reduce((s, x) => s + (x.pelajaran || []).length, 0)}</span>` : ''}</a>`).join('')}</div>
     <div class="bab-tata">
       <nav class="toc" aria-label="Isi lapisan"><details${matchMedia('(min-width: 901px)').matches ? ' open' : ''}><summary>Isi Lapisan</summary><ol></ol></details></nav>
-      <article class="bab">${LAPIS.filter(l => l[0] !== 'semua').map(([id, nm]) => `<div class="panel" id="L-${id}" data-lapis="${id}" role="tabpanel"><h2 class="panel-j">${E(nm)}</h2>${panel[id]}</div>`).join('')}</article>
+      <article class="bab">${LAPIS.filter(l => l[0] !== 'semua' && (nar || l[0] !== 'narasi')).map(([id, nm]) => `<div class="panel" id="L-${id}" data-lapis="${id}" role="tabpanel"><h2 class="panel-j">${E(nm)}</h2>${panel[id]}</div>`).join('')}</article>
     </div>
     <nav class="sebelah">${seb ? `<a href="#bab-${seb}">‹ Bab ${seb}. ${T(babIndex[seb].nama)}</a>` : '<span></span>'}${ber ? `<a href="#bab-${ber}">Bab ${ber}. ${T(babIndex[ber].nama)} ›</a>` : ''}</nav>
   </div>`;
@@ -290,12 +295,14 @@ async function halamanBab(n, lapis) {
     if (b) document.getElementById(b.dataset.ke).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   });
   babKini = n;
+  if (lapis === 'narasi' && !nar) lapis = 'sekilas';
   pilihLapis(lapis, false);
   scrollTo(0, 0);
 }
 function pilihLapis(lapis, gulir) {
   const root = isi.querySelector('.bab-v6'); if (!root) return;
   const n = +root.dataset.bab;
+  if (lapis !== 'semua' && !root.querySelector(`.panel[data-lapis="${lapis}"]`)) lapis = 'sekilas';
   root.dataset.lapis = lapis;
   root.querySelectorAll('.lapis-bar a').forEach(a => a.setAttribute('aria-selected', String(a.dataset.lapis === lapis)));
   root.querySelectorAll('.panel').forEach(p => { p.hidden = lapis !== 'semua' && p.dataset.lapis !== lapis; });
@@ -628,12 +635,16 @@ const teksBlok = b => [b.teks, ...(b.butir || []), ...(b.kolom || []), ...((b.ba
 async function bangunIndeks() {
   if (INDEKS) return INDEKS;
   const berkas = jilidList.map(j => j.berkas.replace(/\.json$/, ''));
-  await Promise.all([...berkas, 'tokoh', 'tempat', 'peristiwa', 'kutipan_arab', 'kisah_perang', 'kitab_tambahan'].map(muat));
+  await Promise.all([...berkas, ...Object.values(NARASI), 'tokoh', 'tempat', 'peristiwa', 'kutipan_arab', 'kisah_perang', 'kitab_tambahan'].map(muat));
   const xs = await semuaTambahan();
   const I = [];
   berkas.forEach(f => (S[f] || []).forEach(b => {
     const L = {}; let kini = 'data';
     b.bagian.forEach(g => { if (g.level <= 2) kini = LAPIS_JENIS[g.jenis] || 'data'; I.push({ j: 'Bab', h: `#bab-${b.bab}/${kini}`, t: `Bab ${b.bab}. ${JK(b.judul)} · ${JK(g.judul)}`, s: [g.judul, ...(g.blok || []).map(teksBlok), ...((g.tahap || []).flatMap(t => [t.judul, ...(t.isi || []).map(teksBlok)]))].join(' ') }); });
+  }));
+  Object.values(NARASI).forEach(f => Object.entries((S[f] || {}).bab || {}).forEach(([n, b]) => {
+    const d = document.createElement('div'); d.innerHTML = b.html;
+    d.querySelectorAll('section').forEach(sec => { const h = sec.querySelector('h2'); I.push({ j: 'Narasi', h: `#bab-${n}/narasi`, t: `Bab ${n}. ${b.judul}${h ? ' · ' + h.textContent : ''}`, s: sec.textContent }); });
   }));
   xs.forEach(x => {
     (x.ringkasan || []).forEach(r => I.push({ j: PENDEK[x.kitab], h: `#bab-${x.bab}/kisah`, t: `Bab ${x.bab}`, s: r.teks }));
@@ -654,7 +665,7 @@ async function halamanCari(awal) {
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Cari']])}
     <h1 class="h1">Cari di Seluruh Isi</h1>
     <div class="cari besar">${ikon('cari')}<input id="cari" type="search" autocomplete="off" placeholder="Nama tokoh, tempat, peristiwa, atau kata" value="${E(awal || '')}" aria-label="Kata yang dicari"><span id="jml"></span></div>
-    <div id="hasil"><p class="lbl">Ketik paling sedikit dua huruf. Pencarian mencakup 89 bab, ringkasan kitab terjemahan, kisah perang, tokoh, tempat, peristiwa, dan kutipan Arab beserta terjemahannya.</p></div></div>`;
+    <div id="hasil"><p class="lbl">Ketik paling sedikit dua huruf. Pencarian mencakup 89 bab, narasi Jilid 1, ringkasan kitab terjemahan, kisah perang, tokoh, tempat, peristiwa, dan kutipan Arab beserta terjemahannya.</p></div></div>`;
   const inp = $('cari'); inp.focus();
   $('jml').textContent = 'Menyiapkan…';
   let I; try { I = await bangunIndeks(); } catch (e) { return gagalMuat(e); }

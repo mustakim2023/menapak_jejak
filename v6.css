@@ -118,3 +118,11 @@ body:not([data-halaman=khusus]) main :is(.arab,.arab-k,[dir=rtl],[lang=ar]){text
 body:not([data-halaman=khusus]) main :is(nav,.lapis-bar,.daftar-bab,.chip-w,.tahap-bar,.kendali,.lgd,.panah,.jejak) :is(p,li){text-align:start}
 body:not([data-halaman=khusus]) main :is(p.lbl,.lbl p,.kepala-sim p,.kepala-bab p.lbl,figcaption,.angka p,.fakta p){text-align:start}
 body:is([data-khusus=pembukaan],[data-khusus=pustaka]) #isi main section :is(p,li):not([dir=rtl]):not([lang=ar]){text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}
+/* v6.3 lapisan Narasi */
+.narasi-w{max-width:72ch}
+.narasi-w .narasi{margin:0 0 26px}
+.narasi-w .narasi h2{margin:28px 0 10px}
+.narasi-w .n-awal p{font-size:1.06em;color:var(--ink)}
+.narasi-w p{line-height:1.75}
+.narasi-w p.arab{margin:14px 0 6px;padding:12px 16px;border-right:3px solid var(--emas,#c9902c);background:var(--kartu)}
+.narasi-w table{font-size:.95em}
