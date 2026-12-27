@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=6.1.1';
+  s.src = 'data/' + nama + '.js?v=6.1.2';
   s.onload = () => { S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); };
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
@@ -382,7 +382,7 @@ async function halamanSim(id) {
       + m.area.map(lab).join('')
       + T0.panah.map(a => `<g>${['#fdf3d6', 'c'].map(c => `<path d="M${a.titik.map(q => q.join(' ')).join('L')}" fill="none" stroke="${c == 'c' ? C[a.pihak] : c}" stroke-width="${c == 'c' ? .8 : 1.7}" stroke-linejoin="round" ${c == 'c' ? `stroke-dasharray="2.2 1.1" marker-end="url(#m${a.pihak})"` : 'opacity=".7"'}/>`).join('')}<circle cx="${a.nomor[0]}" cy="${a.nomor[1]}" r="1.9" fill="${C[a.pihak]}" stroke="#fdf3d6" stroke-width=".4"/><text x="${a.nomor[0]}" y="${a.nomor[1] + .95}" font-size="2.6" font-weight="700" text-anchor="middle" fill="#fff">${E(a.no)}</text></g>`).join('')
       + '<g id="s-us"></g><rect x=".7" y=".7" width="178.6" height="118.6" rx="1.5" fill="none" stroke="#7d5f30" stroke-width=".7"/><rect x="1.7" y="1.7" width="176.6" height="116.6" rx="1" fill="none" stroke="#7d5f30" stroke-width=".22"/>'
-      + '<text x="176" y="116" text-anchor="end" font-size="2.6" font-style="italic" fill="#6d5a37">denah skematis</text>'
+      + (([tx, ty, ta]) => `<text x="${tx}" y="${ty}" text-anchor="${ta}" font-size="2.6" font-style="italic" fill="#6d5a37">denah skematis</text>`)(m.teks_denah || [176, 116, 'end'])
       + kompas(kompasPeta(A().peta));
   }
   function unit() {
