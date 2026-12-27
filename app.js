@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=6.0';
+  s.src = 'data/' + nama + '.js?v=6.1';
   s.onload = () => { S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); };
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
@@ -87,6 +87,7 @@ function halamanKhusus(nama, ke) {
   }
   khususKini = nama;
   document.body.dataset.halaman = 'khusus';
+  document.body.dataset.khusus = nama;
   const el = ke && $(ke);
   if (el) el.scrollIntoView({ block: 'start' }); else scrollTo(0, 0);
 }
@@ -148,8 +149,7 @@ const tahapBab = n => ((S.jalur || {}).tahap || []).find(t => t.daftar_bab.inclu
 const kosong = t => `<p class="kosong">${t}</p>`;
 
 function kisahPerang(p, info) {
-  const sim = p.id === 'badar' ? `<a class="tombol utama" href="#simulasi-badar">Buka simulasi ${E(namaSim('badar'))}</a>`
-    : (info.simulasi || []).includes(p.id) ? `<span class="tombol mati">Simulasi ${E(namaSim(p.id))}: menunggu persetujuan</span>` : '';
+  const sim = adaSim(p.id) ? `<a class="tombol utama" href="#simulasi-${E(p.id)}">Buka simulasi ${E(namaSim(p.id))}</a>` : '';
   const langkah = x => x.sumber === 'kajian' ? `<li class="t"><small>Tambahan Keterangan</small>${T(x.teks)}</li>` : `<li>${T(x.teks)}</li>`;
   return `<section id="g-kp-${E(p.id)}" class="bag l2 kisah-p"><h2>Jalannya Peristiwa: ${T(p.nama)}</h2>
     <p class="lbl">${p.waktu ? T(p.waktu) + ' · ' : ''}${p.adegan.length} adegan dari bahan kompilasi. Langkah berlabel <b>Tambahan Keterangan</b> berasal dari transkrip kajian${p.seri ? ` (seri ${E(p.seri)})` : ''}; langkah lain berujukan kitab.</p>
@@ -271,9 +271,7 @@ async function halamanBab(n, lapis) {
     rujukan: ((L.rujukan || []).join('') + T0.map(lapisRujukanTambahan).join('')) || kosong('Tidak ada daftar tokoh dan tempat untuk bab ini.')
   };
   if (tambah === null) panel.kitab += '<p class="janggal">Ringkasan kitab rujukan tambahan tidak terbaca.</p>';
-  const sims = (info.simulasi || []).map(id => id === 'badar'
-    ? `<a class="tombol utama" href="#simulasi-badar">Buka simulasi ${E(namaSim(id))}</a>`
-    : `<span class="tombol mati" title="Menunggu persetujuan">Simulasi ${E(namaSim(id))}: menunggu persetujuan</span>`).join('');
+  const sims = (info.simulasi || []).filter(adaSim).map(id => `<a class="tombol utama" href="#simulasi-${E(id)}">Buka simulasi ${E(namaSim(id))}</a>`).join('');
   const t = tahapBab(n);
   isi.innerHTML = `<div class="lebar bab-v6" data-bab="${n}">${jejak([['beranda', 'Beranda'], ['baca', 'Baca'], [j.id, j.nama], [null, 'Bab ' + n]])}
     <header class="kepala-bab"><p class="lbl">${E(j.nama)} · Bab ${E(bab.bab)}${t ? ` · <a href="#jalur/${E(t.id)}">${E(t.nama)}</a>` : ''}</p><h1 class="h1">${T(JK(bab.judul))}</h1>
@@ -316,20 +314,26 @@ function pilihLapis(lapis, gulir) {
 function halamanSimulasi() {
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Simulasi Peperangan']])}
     <h1 class="h1">Simulasi Peperangan</h1>
-    <p class="status">Perang Badar dipasang sebagai contoh. Perang lain dipasang setelah Badar disetujui.</p>
-    <ol class="daftar-bab">${simMenu.map(s => s.id === 'badar'
-      ? `<li><a href="#simulasi-badar"><span class="no">Bab ${E(s.bab)}</span><span class="nm">${E(s.nama)}</span><span class="tg">${E(s.jumlah_kejadian)} kejadian</span></a></li>`
-      : `<li><div class="mati"><span class="no">Bab ${E(s.bab)}</span><span class="nm">${E(s.nama)}</span><span class="tg abu">Menunggu</span></div></li>`).join('')}</ol>
+    <p class="status">Enam belas simulasi peperangan dan ekspedisi. Semua denah skematis dengan atas = utara; dasar arah tiap peta ditulis di bawah kisahnya.</p>
+    <ol class="daftar-bab">${simMenu.map(liSim).join('')}</ol>
   </div>`;
 }
 
 let simTimer = null;
 const simStop = () => { clearTimeout(simTimer); simTimer = null; const c = $('s-c'); if (c) c.textContent = 'Putar'; };
-async function halamanBadar() {
+const SIM_ADA = ['badar', 'qainuqa-sawiq', 'uhud', 'raji-maunah', 'bani-nadhir', 'khandaq', 'quraizhah', 'muraisi', 'hudaibiyah', 'khaibar', 'mutah', 'fathu-makkah', 'hunain', 'thaif', 'tabuk', 'salasil-usamah'];
+const adaSim = id => SIM_ADA.includes(id);
+const liSim = s => adaSim(s.id)
+  ? `<li><a href="#simulasi-${E(s.id)}"><span class="no">Bab ${E(s.bab)}</span><span class="nm">${E(s.nama)}</span><span class="tg">${E(s.jumlah_kejadian)} kejadian</span></a></li>`
+  : `<li><div class="mati"><span class="no">Bab ${E(s.bab)}</span><span class="nm">${E(s.nama)}</span><span class="tg abu">Belum ada</span></div></li>`;
+async function halamanSim(id) {
+  const hash = '#simulasi-' + id, kunci = 'sim_' + id;
   isi.innerHTML = `<div class="lebar"><p class="muat">Memuat simulasi…</p></div>`;
-  try { await muat('sim_badar'); } catch (e) { return gagalMuat(e); }
-  if (location.hash !== '#simulasi-badar') return;
-  const D = S.sim_badar, p = D.perang, K = D.skala_ikon_unit;
+  try { await muat(kunci); } catch (e) { return gagalMuat(e); }
+  if (location.hash !== hash) return;
+  const D = S[kunci], p = D.perang, K = D.skala_ikon_unit;
+  const kompasPeta = k => (p.peta[k].kompas || (p.id === 'badar' && KOMPAS[k]) || [170, 12]).slice(0, 2);
+  const arahPeta = k => p.peta[k].arah_penyusun || (p.id === 'badar' && ARAH[k]) || 'Atas = utara.';
   const UK = {};
   document.querySelectorAll('#ikon symbol').forEach(s => { const v = s.getAttribute('viewBox').split(/\s+/).map(Number); UK[s.id] = [v[2], v[3]]; });
   const C = { muslim: '#0f5a40', kafir: '#8f2f1b', netral: '#4b5080' };
@@ -379,7 +383,7 @@ async function halamanBadar() {
       + T0.panah.map(a => `<g>${['#fdf3d6', 'c'].map(c => `<path d="M${a.titik.map(q => q.join(' ')).join('L')}" fill="none" stroke="${c == 'c' ? C[a.pihak] : c}" stroke-width="${c == 'c' ? .8 : 1.7}" stroke-linejoin="round" ${c == 'c' ? `stroke-dasharray="2.2 1.1" marker-end="url(#m${a.pihak})"` : 'opacity=".7"'}/>`).join('')}<circle cx="${a.nomor[0]}" cy="${a.nomor[1]}" r="1.9" fill="${C[a.pihak]}" stroke="#fdf3d6" stroke-width=".4"/><text x="${a.nomor[0]}" y="${a.nomor[1] + .95}" font-size="2.6" font-weight="700" text-anchor="middle" fill="#fff">${E(a.no)}</text></g>`).join('')
       + '<g id="s-us"></g><rect x=".7" y=".7" width="178.6" height="118.6" rx="1.5" fill="none" stroke="#7d5f30" stroke-width=".7"/><rect x="1.7" y="1.7" width="176.6" height="116.6" rx="1" fill="none" stroke="#7d5f30" stroke-width=".22"/>'
       + '<text x="176" y="116" text-anchor="end" font-size="2.6" font-style="italic" fill="#6d5a37">denah skematis</text>'
-      + kompas(KOMPAS[A().peta] || [170, 12]);
+      + kompas(kompasPeta(A().peta));
   }
   function unit() {
     const g = $('s-us'), T0 = A(), q0 = t && p.adegan[t - 1], l = q0 && q0.peta == T0.peta ? q0.unit : {};
@@ -416,7 +420,7 @@ async function halamanBadar() {
       + (T0.ringkasan ? `<dl class="rk">${T0.ringkasan.map(x => `<dt>${E(x.label)}</dt><dd>${T(x.isi)}</dd>`).join('')}</dl>` : '')
       + `<h3>Kisahnya</h3><ol class="ks">${T0.kisah.map(x => `<li${x.sumber == 'kitab' ? '' : ' class="t"'}>${x.sumber == 'kitab' ? '' : '<small>Tambahan Keterangan</small>'}${RJ(T(x.teks))}</li>`).join('')}</ol>`
       + (T0.penjelasan && T0.penjelasan.length ? `<details><summary>Catatan ringkas dan perbedaan riwayat</summary>${T0.penjelasan.map(x => x.sumber == 'kitab' ? `<p>${RJ(T(x.teks))}</p>` : `<div class="kj"><span>Tambahan Keterangan</span>${T(x.teks)}</div>`).join('')}</details>` : '')
-      + `<div class="cttn"><b>Denah skematis, bukan peta berskala.</b> ${E(ARAH[A().peta] || 'Atas = utara.')} ${E(m.catatan)} Pohon, batu, dan gundukan pasir hanya hiasan.${kajianSeri}</div>`;
+      + `<div class="cttn"><b>Denah skematis, bukan peta berskala.</b> ${E(arahPeta(A().peta))} ${E(m.catatan)} Pohon, batu, dan gundukan pasir hanya hiasan.${kajianSeri}</div>`;
     let k = '', o = '';
     p.adegan.forEach((a, i) => { if (a.peta != k) { o += `${k ? '</ol>' : ''}<h3>${E(p.peta[a.peta].judul)}</h3><ol start="${E(a.no)}">`; k = a.peta; } o += `<li><button data-t="${i}" aria-current="${i == t}">${E(a.judul)}</button></li>`; });
     $('s-dk').innerHTML = o + '</ol>';
@@ -432,7 +436,7 @@ async function halamanBadar() {
     const J = () => { simTimer = setTimeout(() => { if (t < p.adegan.length - 1) { ke(t + 1); J(); } else simStop(); }, Math.min(40, Math.max(10, A().kisah.map(x => x.teks).join(' ').split(' ').length / 3.5)) * 1000); };
     J();
   };
-  document.onkeydown = e => { if (location.hash !== '#simulasi-badar' || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return; if (e.key === 'ArrowRight') { simStop(); ke(t + 1); } if (e.key === 'ArrowLeft') { simStop(); ke(t - 1); } };
+  document.onkeydown = e => { if (location.hash !== hash || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return; if (e.key === 'ArrowRight') { simStop(); ke(t + 1); } if (e.key === 'ArrowLeft') { simStop(); ke(t - 1); } };
   g();
   scrollTo(0, 0);
 }
@@ -531,10 +535,8 @@ async function halamanPeristiwa(tab) {
   if (tab === 'perang') badan = `<p class="lbl">${S.kisah_perang.length} peperangan dan pengiriman pasukan yang punya kisah per adegan dari bahan kompilasi, termasuk Tambahan Keterangan dari transkrip kajian.</p>
     <div class="perang-grid">${[...S.kisah_perang].sort((a, b) => a.bab - b.bab).map(p => `<a class="kartu-p" href="#bab-${p.bab}/kisah"><small>Bab ${p.bab}${p.waktu ? ' · ' + T(p.waktu) : ''}</small><b>${T(p.nama)}</b><span>${p.adegan.length} adegan · ${p.adegan.reduce((s, a) => s + (a.kisah || []).filter(k => k.sumber === 'kajian').length + (a.penjelasan || []).filter(k => k.sumber === 'kajian').length, 0)} Tambahan Keterangan</span>${p.id === 'badar' ? '<em class="tg">Simulasi</em>' : ''}</a>`).join('')}</div>`;
   if (tab === 'rute') badan = `<div class="data-l">${RENDER.rute(S.rute)}</div>`;
-  if (tab === 'simulasi') badan = `<p class="lbl">Denah bergerak skematis, atas = utara. Perang Badar dipasang sebagai contoh; perang lain dipasang setelah Badar disetujui.</p>
-    <ol class="daftar-bab">${simMenu.map(s => s.id === 'badar'
-      ? `<li><a href="#simulasi-badar"><span class="no">Bab ${E(s.bab)}</span><span class="nm">${E(s.nama)}</span><span class="tg">${E(s.jumlah_kejadian)} kejadian</span></a></li>`
-      : `<li><div class="mati"><span class="no">Bab ${E(s.bab)}</span><span class="nm">${E(s.nama)}</span><span class="tg abu">Menunggu</span></div></li>`).join('')}</ol>`;
+  if (tab === 'simulasi') badan = `<p class="lbl">Denah bergerak skematis, atas = utara. Dasar arah tiap peta ditulis di bawah kisahnya.</p>
+    <ol class="daftar-bab">${simMenu.map(liSim).join('')}</ol>`;
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Peristiwa dan Peta']])}
     <h1 class="h1">Peristiwa dan Peta</h1>
     <div class="lapis-bar" role="tablist">${TABS.map(([id, nm]) => `<a role="tab" href="#peristiwa/${id}" aria-selected="${id === tab}">${E(nm)}</a>`).join('')}</div>
@@ -757,7 +759,7 @@ function rute() {
   if ((m = h.match(/^pembukaan(?:\/(\w+))?$/))) return halamanKhusus('pembukaan', m[1] && 'pb-' + m[1]);
   if (h === 'pustaka') return halamanKhusus('pustaka');
   khususKini = null;
-  delete document.body.dataset.halaman;
+  delete document.body.dataset.halaman; delete document.body.dataset.khusus;
   if (/^jilid-/.test(h)) halamanJilid(h);
   else if ((m = h.match(/^bab-(\d+)(?:\/(\w+))?$/))) return halamanBab(+m[1], m[2]);
   else if (h === 'baca') halamanBaca();
@@ -768,11 +770,11 @@ function rute() {
   else if ((m = h.match(/^kitab-(rahiq|buthy)$/))) halamanKitab(m[1]);
   else if ((m = h.match(/^cari(?:\/(.*))?$/))) halamanCari(m[1]);
   else if (h === 'simulasi') halamanSimulasi();
-  else if (h === 'simulasi-badar') halamanBadar();
+  else if (h.startsWith('simulasi-') && adaSim(h.slice(9))) halamanSim(h.slice(9));
   else if (h === 'lainnya') halamanJelajah();
   else if (lain) halamanData(h);
   else tidakAda();
-  if (h !== 'simulasi-badar') scrollTo(0, 0);
+  if (!h.startsWith('simulasi-')) scrollTo(0, 0);
 }
 // Garis kemajuan baca di halaman bab
 addEventListener('scroll', () => { const g = $('kemajuan'); if (!g) return; const d = document.documentElement; g.style.transform = `scaleX(${document.body.dataset.rute === 'baca' && /^#bab-/.test(location.hash) ? Math.min(1, d.scrollTop / Math.max(1, d.scrollHeight - d.clientHeight)) : 0})`; }, { passive: true });

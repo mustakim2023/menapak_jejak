@@ -1,5 +1,5 @@
 قُطُوفٌ مِنْ كُتُبِ السِّيرَةِ النَّبَوِيَّةِ
-Memetik Hikmah dari Kitab-Kitab Sirah, versi 6.0 (26 Desember 2026)
+Memetik Hikmah dari Kitab-Kitab Sirah, versi 6.1 (27 Desember 2026)
 Disusun oleh مُسْتَقِيمٌ الْبَرْبَاسِيُّ
 
 Cara membuka di laptop:
@@ -14,7 +14,7 @@ Isi versi ini:
 - Menu Rute, Garis Waktu, Tokoh, Tempat, Kutipan Arab, dan Perbedaan Riwayat, dengan kotak cari.
 - Baru di 5.2: di 63 bab ada bagian "Kitab Tambahan: Ar-Rahiq al-Makhtum" (ringkasan dengan halaman cetak terjemahan Pustaka Al-Kautsar, perbedaan dengan bahan lama, rujukan catatan kaki). Menu Lain > Kitab Rujukan Tambahan memuat edisi, pola penjelasan, dan daftar bab.
 - Baru di 5.3: ringkasan al-Buthy, Fiqhus Sirah (terj. Robbani Press 2002) di 68 bab, dengan bagian pelajaran ('ibrah) per peristiwa. Manhaj Haraki al-Ghadban belum terbaca (teks PDF rusak).
-- Simulasi Perang Badar (35 kejadian, denah skematis, atas = utara). Perang lain menunggu persetujuan.
+- Simulasi 16 peperangan dan ekspedisi (275 kejadian), denah skematis dengan atas = utara. Dasar arah tiap peta ditulis di bawah kisahnya.
 
 Font dimuat dari internet. Tanpa internet, huruf tetap tampil dengan font bawaan komputer.
 - Baru di 6.0: susunan baru dengan enam pintu masuk di menu atas (Baca, Jalur Tahapan, Peristiwa dan Peta, Tokoh dan Tempat, Pelajaran, Sumber) dan pencarian seluruh isi.
@@ -24,3 +24,4 @@ Font dimuat dari internet. Tanpa internet, huruf tetap tampil dengan font bawaan
 - Jalur Tahapan menurut pembagian Ar-Rahiq al-Makhtum (hlm. 72, 200, 418, 504).
 - Baca Ar-Rahiq dan al-Buthy dari awal menurut urutan halaman kitab.
 - Halaman awal tidak diubah dan tetap pas satu layar.
+- Baru di 6.1: simulasi 15 perang lain dipasang. Tiga denah (Bani Qainuqa', Bani Nadhir, persiapan Tabuk) dibalik atas-bawah agar sesuai arah di Ar-Rahiq. Paragraf bahasa Indonesia rata kanan-kiri; teks Arab tetap rata kanan.

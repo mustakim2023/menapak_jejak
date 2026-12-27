@@ -1931,7 +1931,7 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-5b"]=[
     ]
    },
    {
-    "teks": "Tentang fotografi, sebagian orang memandangnya berbeda dari lukisan tangan karena tidak tampak unsur menyerupai ciptaan Allah; penulis menyarankan kehati-hatian dengan berpegang pada lafaz hadits yang mutlak. Hukum memasang foto sama dengan gambar lain, dan obyek yang difoto berpengaruh: obyek haram tetap haram, sedangkan kebutuhan yang sangat demi kemaslahatan mungkin mendapat rukhshah. Penulis juga membantah keheranan orang modern atas larangan lukisan dan patung dengan menyatakan Islam punya landasan peradaban sendiri.",
+    "teks": "Tentang fotografi, sebagian orang memandangnya berbeda dari lukisan tangan karena tidak tampak unsur menyerupai ciptaan Allah; penulis menyarankan kehati-hatian dengan berpegang pada lafaz hadits yang mutlak. Hukum memasang foto sama dengan gambar lain, dan objek yang difoto berpengaruh: objek haram tetap haram, sedangkan kebutuhan yang sangat demi kemaslahatan mungkin mendapat rukhshah. Penulis juga membantah keheranan orang modern atas larangan lukisan dan patung dengan menyatakan Islam punya landasan peradaban sendiri.",
     "hlm": "371–372",
     "tema": [
      "akidah"

@@ -112,3 +112,8 @@ article.kartu{border-radius:12px}
 body[data-halaman=khusus] #jelajah-apung{display:inline-flex;position:fixed;z-index:20;left:max(10px,env(safe-area-inset-left));top:max(10px,env(safe-area-inset-top));align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:#062e23e6;color:#fdeebc;border:1.5px solid #f2cc66;font:700 15px/1 'Source Sans 3',system-ui,sans-serif;text-decoration:none;box-shadow:0 3px 10px #0005}
 #jelajah-apung svg{width:17px;height:17px}
 @media(max-width:620px){body[data-halaman=khusus] #jelajah-apung{left:8px;top:8px;width:44px;height:44px;padding:0;justify-content:center}#jelajah-apung span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+/* v6.1 (27 Des 2026): paragraf bahasa Indonesia rata kanan-kiri; teks Arab tetap rata kanan */
+body:not([data-halaman=khusus]) main :is(p,li,dd,blockquote,.cttn,.kj){text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}
+body:not([data-halaman=khusus]) main :is(.arab,.arab-k,[dir=rtl],[lang=ar]){text-align:right;-webkit-hyphens:manual;hyphens:manual}
+body:not([data-halaman=khusus]) main :is(nav,.lapis-bar,.daftar-bab,.chip-w,.tahap-bar,.kendali,.lgd,.panah,.jejak) :is(p,li){text-align:start}
+body:is([data-khusus=pembukaan],[data-khusus=pustaka]) #isi main section :is(p,li):not([dir=rtl]):not([lang=ar]){text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}
