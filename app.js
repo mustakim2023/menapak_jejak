@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=6.6';
+  s.src = 'data/' + nama + '.js?v=6.7';
   s.onload = () => { if (!/^narasi_/.test(nama)) S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); }; // narasi sudah bernomor baru
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
@@ -236,7 +236,7 @@ function lapisSekilas(n, bab, info, tambah, kp, L, nar) {
   </div>`;
 }
 // Narasi penyusun per jilid (naskah induk yang sudah disetujui).
-const NARASI = { 'jilid-1': 'narasi_jilid-1', 'jilid-2': 'narasi_jilid-2', 'jilid-3': 'narasi_jilid-3', 'jilid-4': 'narasi_jilid-4', 'jilid-5': 'narasi_jilid-5', 'jilid-6': 'narasi_jilid-6', 'jilid-7': 'narasi_jilid-7' };
+const NARASI = { 'jilid-1': 'narasi_jilid-1', 'jilid-2': 'narasi_jilid-2', 'jilid-3': 'narasi_jilid-3', 'jilid-4': 'narasi_jilid-4', 'jilid-5': 'narasi_jilid-5', 'jilid-6': 'narasi_jilid-6', 'jilid-7': 'narasi_jilid-7', 'jilid-8': 'narasi_jilid-8' };
 const KET_LAPIS = { narasi: 'Kisah bab ini sebagai bacaan utuh', kisah: 'Adegan dan pokok kisah berurutan', data: 'Kronologi, kutipan Arab, ayat, hadits', kitab: 'Apa kata tiap kitab tentang bab ini', pelajaran: 'Pelajaran per tema', beda: 'Semua versi riwayat berdampingan', rujukan: 'Nama, tempat, dan catatan kaki' };
 
 let babKini = null;
@@ -665,7 +665,7 @@ async function halamanCari(awal) {
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Cari']])}
     <h1 class="h1">Cari di Seluruh Isi</h1>
     <div class="cari besar">${ikon('cari')}<input id="cari" type="search" autocomplete="off" placeholder="Nama tokoh, tempat, peristiwa, atau kata" value="${E(awal || '')}" aria-label="Kata yang dicari"><span id="jml"></span></div>
-    <div id="hasil"><p class="lbl">Ketik paling sedikit dua huruf. Pencarian mencakup 89 bab, narasi Jilid 1–7, ringkasan kitab terjemahan, kisah perang, tokoh, tempat, peristiwa, dan kutipan Arab beserta terjemahannya.</p></div></div>`;
+    <div id="hasil"><p class="lbl">Ketik paling sedikit dua huruf. Pencarian mencakup 89 bab, narasi Jilid 1–8, ringkasan kitab terjemahan, kisah perang, tokoh, tempat, peristiwa, dan kutipan Arab beserta terjemahannya.</p></div></div>`;
   const inp = $('cari'); inp.focus();
   $('jml').textContent = 'Menyiapkan…';
   let I; try { I = await bangunIndeks(); } catch (e) { return gagalMuat(e); }
