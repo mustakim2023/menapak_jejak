@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=6.7';
+  s.src = 'data/' + nama + '.js?v=6.8';
   s.onload = () => { if (!/^narasi_/.test(nama)) S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); }; // narasi sudah bernomor baru
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
