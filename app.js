@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=6.9';
+  s.src = 'data/' + nama + '.js?v=7.0';
   s.onload = () => { if (!/^narasi_/.test(nama)) S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); }; // narasi sudah bernomor baru
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
@@ -97,7 +97,21 @@ function halamanJilid(id) {
   if (!j) return tidakAda();
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, j.nama]])}
     <h1 class="h1">${E(j.nama)}</h1>${NARASI[j.id] ? '<p class="lbl">Setiap bab di jilid ini sudah punya lapisan Narasi.</p>' : ''}
-    <ol class="daftar-bab">${j.anak.map(b => `<li><a href="#bab-${b.bab}"><span class="no">Bab ${b.bab}</span><span class="nm">${T(b.nama)}</span>${b.ada_simulasi ? `<span class="tg">Simulasi</span>` : ''}</a></li>`).join('')}</ol>
+    <ol class="daftar-bab">${j.anak.map(b => `<li><a href="#bab-${b.bab}"><span class="no">Bab ${b.bab}</span><span class="nm">${T(b.nama)}</span>${b.ada_simulasi ? `<span class="tg">Simulasi</span>` : ''}</a></li>` + (j.id === 'jilid-1' && b.bab === 2 ? `<li><a href="#metodologi"><span class="no">Metode</span><span class="nm">Metodologi Mengkaji Sirah</span></a></li>` : '')).join('')}</ol>
+  </div>`;
+}
+
+// Bab 3 lama (metodologi): bab tanpa nomor sesudah Bab 2, supaya nomor bab lain tidak bergeser.
+async function halamanMetodologi() {
+  isi.innerHTML = '<p class="lbl">Memuat…</p>';
+  try { await muat('narasi_metodologi'); } catch (e) { return tidakAda(); }
+  const b = ((S.narasi_metodologi || {}).bab || {})[0];
+  if (!b) return tidakAda();
+  isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], ['baca', 'Baca'], ['jilid-1', 'Jilid 1'], [null, 'Metodologi']])}
+    <p class="lbl">Jilid 1 · sesudah Bab 2 · bab tanpa nomor</p>
+    <h1 class="h1">${E(b.judul)}</h1>
+    <div class="narasi-w">${b.html}</div>
+    <p><a href="#bab-2">‹ Bab 2</a> · <a href="#bab-3">Bab 3 ›</a></p>
   </div>`;
 }
 
@@ -486,6 +500,7 @@ function halamanBaca() {
     <h1 class="h1">Baca per Jilid</h1>
     ${t && babIndex[t.bab] ? `<a class="lanjut" href="#bab-${t.bab}/${E(t.lapis)}">${ikon('buku')}<span><small>Lanjutkan membaca</small><b>Bab ${t.bab}. ${T(babIndex[t.bab].nama)}</b><small>Lapisan ${E(NAMA_LAPIS(t.lapis))}</small></span><i>›</i></a>` : ''}
     <div class="jilid-grid v6"><a class="jilid" href="#pembukaan"><b>Pembukaan</b><span>Muqaddimah, doa, makna, dan metode</span><small>Halaman pengantar penyusun</small></a>
+    <a class="jilid" href="#metodologi"><b>Metodologi Mengkaji Sirah</b><span>Tujuan, sumber, cara menyaring riwayat, dan tahapan sirah</span><small>Menurut al-Buthy, Ar-Rahiq, dan al-Ghadban</small></a>
     ${jilidList.map(j => { const a = j.anak[0], z = j.anak[j.anak.length - 1]; return `<a class="jilid" href="#${j.id}"><b>${E(j.nama)}</b><span>${T(a.nama)}${j.anak.length > 1 ? ' … ' + T(z.nama) : ''}</span><small>Bab ${a.bab}–${z.bab} · ${j.anak.length} bab${j.anak.some(b => b.ada_simulasi) ? ' · ada simulasi' : ''}</small></a>`; }).join('')}</div>
     <h2 class="judul-bagian">Baca Kitab Terjemahan dari Awal</h2>
     <p class="lbl">Pokok isi kitab terjemahan disusun menurut urutan halaman kitabnya, dengan tautan ke bab aplikasi.</p>
@@ -750,7 +765,7 @@ function gagalMuat(e) {
 
 /* ---------- Rute ---------- */
 // Menu atas: pintu mana yang menyala untuk tiap alamat
-const NAV_GRUP = h => /^(bab-|jilid-|baca|pembukaan|kitab-(rahiq|buthy))/.test(h) ? 'baca' : /^jalur/.test(h) ? 'jalur' : /^(peristiwa|simulasi|rute|linimasa)/.test(h) ? 'peristiwa'
+const NAV_GRUP = h => /^(bab-|jilid-|baca|pembukaan|metodologi|kitab-(rahiq|buthy))/.test(h) ? 'baca' : /^jalur/.test(h) ? 'jalur' : /^(peristiwa|simulasi|rute|linimasa)/.test(h) ? 'peristiwa'
   : /^(tokoh|tempat)$/.test(h) ? 'tokoh' : /^pelajaran/.test(h) ? 'pelajaran' : /^(sumber|pustaka|kutipan|perbedaan|kitab-tambahan)/.test(h) ? 'sumber' : /^cari/.test(h) ? 'cari' : h;
 function rute() {
   simStop();
@@ -771,6 +786,7 @@ function rute() {
   delete document.body.dataset.halaman; delete document.body.dataset.khusus;
   if (/^jilid-/.test(h)) halamanJilid(h);
   else if ((m = h.match(/^bab-(\d+)(?:\/(\w+))?$/))) return halamanBab(+m[1], m[2]);
+  else if (h === 'metodologi') halamanMetodologi();
   else if (h === 'baca') halamanBaca();
   else if ((m = h.match(/^jalur(?:\/(\w+))?$/))) return halamanJalur(m[1]);
   else if ((m = h.match(/^peristiwa(?:\/(\w+))?$/))) halamanPeristiwa(m[1]);
