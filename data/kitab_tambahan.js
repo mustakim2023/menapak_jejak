@@ -831,17 +831,301 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["kitab_tambahan"]=[
  },
  {
   "id": "ghadban",
-  "judul": "Manhaj Haraki: Strategi Pergerakan dan Perjuangan Politik dalam Sirah Nabi saw (judul asli: al-Manhaj al-Haraki lis-Siratin Nabawiyah)",
+  "judul": "al-Manhaj al-Haraki lis-Sirah an-Nabawiyyah (terjemahan Indonesia: Manhaj Haraki, Strategi Pergerakan dan Perjuangan Politik dalam Sirah Nabi saw)",
   "penulis": "Syaikh Munir Muhammad al-Ghadban",
-  "edisi": "Penerjemah Aunur Rafiq Shalih Tamhid, Asfuri B., Anshori Umar S.; penyunting Dadi M.H. Basri, Dendi Irfan, Abu Firhat. Robbani Press, Jakarta; cetakan pertama 1992. KDT: xxiv + 654 halaman (ISBN jilid lengkap dan jilid I). Edisi asli: Maktabah al-Manar, cetakan pertama 1404 H/1984 M. Nomor cetakan berkas ini belum terbaca jelas.",
-  "cara_rujuk": "Al-Ghadban, hlm. N = halaman cetak edisi di atas.",
-  "status": "Belum bisa dibaca. Teks berkas yang Anda lampirkan memuat sekitar 27 ribu kata untuk 651 halaman (kira-kira sepersepuluh isi buku), sebagian besar hanya kepala halaman dan potongan catatan kaki; catatan di berkas itu sendiri menyebut puluhan halaman tidak terbaca. Lapisan teks PDF-nya rusak, jadi isinya perlu dibaca ulang dari gambar halaman (OCR) dengan PDF yang dipecah di bawah 10 MB.",
+  "edisi": "Dibaca dari teks Arab aslinya di Maktabah Syamilah (kitab no. 14761): Maktabah al-Manar, az-Zarqa', Yordania, cetakan keenam 1411 H/1990 M, tiga juz. Terjemahan Indonesia Robbani Press (PDF 17 MB) tidak dipakai karena lapisan teksnya rusak dan berkasnya melebihi batas unduh.",
+  "cara_rujuk": "Al-Ghadban, hlm. J/N = juz dan halaman cetak teks Arab edisi di atas.",
+  "status": "Dibaca utuh dari teks Arab di Maktabah Syamilah (646 halaman, tiga juz), lalu diringkas dengan kata-kata penyusun ke 47 bab. Perbandingan penulis dengan gerakan Islam masa kini tidak dimuat; yang dimuat hanya pelajaran yang ia tarik dari sirah.",
   "latar": "",
   "pola": [
-   "Dari pengantar yang terbaca: penulis berangkat dari gagasan Sayyid Quthb tentang manhaj haraki dalam Al-Qur'an (Fi Zhilalil Qur'an, Ma'alim fith Thariq) dan ingin menggali manhaj haraki dalam sirah.",
-   "Sirah dibaca per tahapan (fase) perjuangan, dengan ciri dan rambu tiap tahapan, supaya setiap bagian sirah dipahami sesuai proporsinya pada periode itu.",
-   "Kesimpulan ini sementara; dilengkapi setelah seluruh kitab terbaca."
+   "Sirah dibagi menjadi periode Makkah dan periode Madinah, lalu tahap-tahap (misalnya dakwah dan organisasi yang rahasia, dakwah terbuka dengan organisasi rahasia, dan seterusnya). Tiap tahap diberi ciri-ciri bernomor (sumat) yang ditarik dari peristiwanya.",
+   "Peristiwa disusun menurut tema ciri, bukan menurut urutan waktu, sehingga satu ciri bisa menyentuh beberapa bab aplikasi.",
+   "Banyak menukil Ibnu Hisyam, Imta' al-Asma' al-Maqrizi, Mukhtashar Sirah Ibnu 'Abdil Wahhab, Ar-Rahiq al-Makhtum, dan Fi Zhilal al-Qur'an karya Sayyid Quthb.",
+   "Penulis sering membandingkan sirah dengan pengalaman gerakan Islam masa kini. Bagian perbandingan itu tidak dimuat di aplikasi."
   ],
-  "peta_bab": []
+  "peta_bab": [
+   {
+    "bab": 1,
+    "halaman": "1/7–1/16; 3/208–3/209",
+    "butir": 15,
+    "beda": 0
+   },
+   {
+    "bab": 13,
+    "halaman": "3/11–3/15",
+    "butir": 17,
+    "beda": 1
+   },
+   {
+    "bab": 23,
+    "halaman": "1/17–1/35",
+    "butir": 33,
+    "beda": 1
+   },
+   {
+    "bab": 24,
+    "halaman": "1/37–1/56; 1/68–1/71; 1/76; 1/125–1/129",
+    "butir": 48,
+    "beda": 0
+   },
+   {
+    "bab": 25,
+    "halaman": "1/56–1/63; 1/71–1/78; 1/122–1/125",
+    "butir": 43,
+    "beda": 0
+   },
+   {
+    "bab": 26,
+    "halaman": "1/63–1/68; 1/89–1/90; 1/91–1/100",
+    "butir": 44,
+    "beda": 3
+   },
+   {
+    "bab": 27,
+    "halaman": "1/78–1/88; 1/101–1/110; 1/122",
+    "butir": 50,
+    "beda": 3
+   },
+   {
+    "bab": 28,
+    "halaman": "1/110–1/121",
+    "butir": 25,
+    "beda": 1
+   },
+   {
+    "bab": 29,
+    "halaman": "1/121–1/122; 1/127–1/128",
+    "butir": 13,
+    "beda": 0
+   },
+   {
+    "bab": 30,
+    "halaman": "1/131–1/140",
+    "butir": 22,
+    "beda": 1
+   },
+   {
+    "bab": 33,
+    "halaman": "1/140–1/159; 1/162–1/172; 1/173–1/183",
+    "butir": 104,
+    "beda": 1
+   },
+   {
+    "bab": 34,
+    "halaman": "1/184–1/189",
+    "butir": 14,
+    "beda": 0
+   },
+   {
+    "bab": 35,
+    "halaman": "1/189–1/200",
+    "butir": 40,
+    "beda": 0
+   },
+   {
+    "bab": 36,
+    "halaman": "1/200–1/203",
+    "butir": 9,
+    "beda": 0
+   },
+   {
+    "bab": 37,
+    "halaman": "1/202–1/203; 2/215–2/216",
+    "butir": 11,
+    "beda": 0
+   },
+   {
+    "bab": 38,
+    "halaman": "2/207–2/217; 2/281–2/282",
+    "butir": 23,
+    "beda": 0
+   },
+   {
+    "bab": 39,
+    "halaman": "2/219–2/227; 2/247–2/248; 2/283–2/284; 2/394",
+    "butir": 29,
+    "beda": 0
+   },
+   {
+    "bab": 40,
+    "halaman": "2/216; 2/233–2/237",
+    "butir": 14,
+    "beda": 1
+   },
+   {
+    "bab": 44,
+    "halaman": "2/280–2/281; 3/7–3/11",
+    "butir": 21,
+    "beda": 0
+   },
+   {
+    "bab": 45,
+    "halaman": "3/58–3/60",
+    "butir": 13,
+    "beda": 1
+   },
+   {
+    "bab": 46,
+    "halaman": "3/84–3/91",
+    "butir": 18,
+    "beda": 2
+   },
+   {
+    "bab": 47,
+    "halaman": "3/194–3/197",
+    "butir": 15,
+    "beda": 0
+   },
+   {
+    "bab": 49,
+    "halaman": "2/383–2/385",
+    "butir": 6,
+    "beda": 0
+   },
+   {
+    "bab": 50,
+    "halaman": "3/48; 3/49–3/57",
+    "butir": 29,
+    "beda": 0
+   },
+   {
+    "bab": 52,
+    "halaman": "3/173–3/186",
+    "butir": 53,
+    "beda": 2
+   },
+   {
+    "bab": 54,
+    "halaman": "1/159–1/162; 2/217–2/219; 2/228–2/232",
+    "butir": 24,
+    "beda": 0
+   },
+   {
+    "bab": 55,
+    "halaman": "2/211; 2/232–2/233; 2/370–2/372; 2/394–2/397; 2/400; 2/402",
+    "butir": 25,
+    "beda": 6
+   },
+   {
+    "bab": 56,
+    "halaman": "2/238–2/247; 2/343–2/345; 2/358–2/361; 2/371–2/374; 2/382; 2/392–2/393; 2/397–2/399; 2/416–2/419; 2/426–2/431",
+    "butir": 71,
+    "beda": 0
+   },
+   {
+    "bab": 57,
+    "halaman": "2/248–2/251; 2/283–2/288; 2/345–2/353; 2/361; 2/371; 2/399–2/403",
+    "butir": 50,
+    "beda": 4
+   },
+   {
+    "bab": 58,
+    "halaman": "2/251–2/255; 2/315–2/328; 2/335; 2/344–2/345; 2/361–2/363; 2/374–2/380; 2/383; 2/385–2/392; 2/399; 2/403–2/414; 2/419–2/421; 2/431–2/438",
+    "butir": 147,
+    "beda": 6
+   },
+   {
+    "bab": 59,
+    "halaman": "2/255; 2/256; 2/288–2/295; 2/330–2/331; 2/336; 2/339; 2/342; 2/364–2/365; 2/371; 2/438–2/440",
+    "butir": 48,
+    "beda": 3
+   },
+   {
+    "bab": 60,
+    "halaman": "2/212; 2/331–2/332; 2/339–2/340; 2/365–2/366; 2/401",
+    "butir": 13,
+    "beda": 1
+   },
+   {
+    "bab": 61,
+    "halaman": "2/256–2/259; 2/295–2/301; 2/332–2/335; 2/338–2/342; 2/344–2/345; 2/366–2/368; 2/370–2/371; 2/381–2/382; 2/385; 2/393–2/394; 2/400; 2/414–2/415; 2/416 (awal); 2/421–2/426; 2/440–2/442",
+    "butir": 80,
+    "beda": 1
+   },
+   {
+    "bab": 62,
+    "halaman": "2/301–2/315; 2/368; 2/371",
+    "butir": 30,
+    "beda": 2
+   },
+   {
+    "bab": 63,
+    "halaman": "2/259–2/280; 3/5–3/7",
+    "butir": 52,
+    "beda": 1
+   },
+   {
+    "bab": 64,
+    "halaman": "3/15–3/47",
+    "butir": 71,
+    "beda": 2
+   },
+   {
+    "bab": 65,
+    "halaman": "3/61–3/83",
+    "butir": 41,
+    "beda": 3
+   },
+   {
+    "bab": 66,
+    "halaman": "3/110–3/128; 3/129–3/157",
+    "butir": 103,
+    "beda": 6
+   },
+   {
+    "bab": 67,
+    "halaman": "3/157–3/163",
+    "butir": 22,
+    "beda": 2
+   },
+   {
+    "bab": 68,
+    "halaman": "3/159–3/172",
+    "butir": 35,
+    "beda": 3
+   },
+   {
+    "bab": 69,
+    "halaman": "3/187–3/193",
+    "butir": 32,
+    "beda": 1
+   },
+   {
+    "bab": 70,
+    "halaman": "2/328–2/330; 2/336–2/338; 2/353–2/354; 2/364; 2/380–2/381; 2/401",
+    "butir": 27,
+    "beda": 2
+   },
+   {
+    "bab": 71,
+    "halaman": "2/354–2/358",
+    "butir": 13,
+    "beda": 2
+   },
+   {
+    "bab": 72,
+    "halaman": "3/92–3/109",
+    "butir": 45,
+    "beda": 3
+   },
+   {
+    "bab": 75,
+    "halaman": "3/198–3/201",
+    "butir": 17,
+    "beda": 0
+   },
+   {
+    "bab": 77,
+    "halaman": "3/202–3/206",
+    "butir": 15,
+    "beda": 0
+   },
+   {
+    "bab": 80,
+    "halaman": "3/203–3/207",
+    "butir": 12,
+    "beda": 0
+   }
+  ]
  }
 ];

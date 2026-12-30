@@ -1,53 +1,6 @@
 window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
  {
   "bab": 74,
-  "kitab": "buthy",
-  "halaman": "sekitar 431, 434, 438–sekitar 439",
-  "judul_dalam_kitab": [
-   {
-    "judul": "(bagian dari 'Nabi ﷺ Mengutus Para Utusan' dan 'Haji Wada' Beserta Khutbahnya')",
-    "hlm": "sekitar 431; 434–438"
-   }
-  ],
-  "ringkasan": [
-   {
-    "teks": "Dalam Musnad Imam Ahmad: Nabi ﷺ keluar bersama Mu'adz sampai gerbang Madinah dengan berjalan kaki, sementara Mu'adz di atas kendaraannya. Beliau berpesan bahwa barangkali Mu'adz tidak akan menemuinya lagi setelah tahun itu, dan barangkali ia akan melewati masjid dan kubur beliau; Mu'adz menangis karena perpisahan itu. Mu'adz tinggal di Yaman sampai sesudah beliau wafat, sehingga ucapan itu menjadi kenyataan.",
-    "hlm": "sekitar 431"
-   },
-   {
-    "teks": "Khutbah 'Arafah beliau dibuka dengan ucapan bahwa barangkali sesudah tahun itu tidak akan bertemu lagi dengan mereka di tempat itu untuk selamanya.",
-    "hlm": "434"
-   }
-  ],
-  "pelajaran": [
-   {
-    "teks": "Tampaknya Nabi ﷺ telah diberi isyarat bahwa tugasnya di bumi hampir selesai: amanah dakwah telah tersampaikan, Jazirah penuh dengan tauhid, dan Islam menyebar. Karena itu beliau ingin bertemu umatnya, terutama yang baru masuk Islam dari berbagai penjuru, dalam syiar haji di 'Arafah sebagai pertemuan nasihat (taushiyah) sekaligus perpisahan (wada').",
-    "hlm": "438",
-    "tema": [
-     "dakwah"
-    ]
-   },
-   {
-    "teks": "Dalam khutbah itu beliau mengisyaratkan perpisahan setelah 23 tahun bertugas, lalu merangkum prinsip-prinsip Islam dalam kalimat yang singkat tetapi padat.",
-    "hlm": "sekitar 439",
-    "tema": [
-     "dakwah"
-    ]
-   }
-  ],
-  "rujukan_kitab": [
-   {
-    "hlm": "430",
-    "rujukan": "309) Musnad Imam Ahmad (angka terbaca '2l I 21 4', tak pasti)"
-   }
-  ],
-  "beda_dengan_data_lama": [],
-  "tak_terbaca": [],
-  "dikecualikan": [],
-  "catatan_pola": "Kitab tidak punya bagian khusus tentang tanda-tanda perpisahan; bahannya tersebar di bagian pengiriman utusan (perpisahan dengan Mu'adz) dan di 'ibrah Haji Wada' (isyarat tugas hampir selesai). Al-Buthy menyampaikannya sebagai renungan, dengan kata 'tampaknya', bukan sebagai riwayat bersanad."
- },
- {
-  "bab": 74,
   "kitab": "rahiq",
   "halaman": "568–569",
   "judul_dalam_kitab": [
@@ -124,6 +77,251 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Bagian ini sangat ringkas: satu subjudul yang mengumpulkan tanda-tanda perpisahan secara kronologis (Ramadhan 10 H, Haji Wada', hari Tasyriq, awal dan pertengahan Shafar 11 H), dengan kutipan sabda langsung dan satu rujukan al-Bukhari di catatan kaki. Penulis tidak menampilkan perbedaan riwayat; ia menutup daftar dengan kesimpulan singkat bahwa semua itu isyarat perpisahan."
+ },
+ {
+  "bab": 74,
+  "kitab": "buthy",
+  "halaman": "sekitar 431, 434, 438–sekitar 439",
+  "judul_dalam_kitab": [
+   {
+    "judul": "(bagian dari 'Nabi ﷺ Mengutus Para Utusan' dan 'Haji Wada' Beserta Khutbahnya')",
+    "hlm": "sekitar 431; 434–438"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Dalam Musnad Imam Ahmad: Nabi ﷺ keluar bersama Mu'adz sampai gerbang Madinah dengan berjalan kaki, sementara Mu'adz di atas kendaraannya. Beliau berpesan bahwa barangkali Mu'adz tidak akan menemuinya lagi setelah tahun itu, dan barangkali ia akan melewati masjid dan kubur beliau; Mu'adz menangis karena perpisahan itu. Mu'adz tinggal di Yaman sampai sesudah beliau wafat, sehingga ucapan itu menjadi kenyataan.",
+    "hlm": "sekitar 431"
+   },
+   {
+    "teks": "Khutbah 'Arafah beliau dibuka dengan ucapan bahwa barangkali sesudah tahun itu tidak akan bertemu lagi dengan mereka di tempat itu untuk selamanya.",
+    "hlm": "434"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Tampaknya Nabi ﷺ telah diberi isyarat bahwa tugasnya di bumi hampir selesai: amanah dakwah telah tersampaikan, Jazirah penuh dengan tauhid, dan Islam menyebar. Karena itu beliau ingin bertemu umatnya, terutama yang baru masuk Islam dari berbagai penjuru, dalam syiar haji di 'Arafah sebagai pertemuan nasihat (taushiyah) sekaligus perpisahan (wada').",
+    "hlm": "438",
+    "tema": [
+     "dakwah"
+    ]
+   },
+   {
+    "teks": "Dalam khutbah itu beliau mengisyaratkan perpisahan setelah 23 tahun bertugas, lalu merangkum prinsip-prinsip Islam dalam kalimat yang singkat tetapi padat.",
+    "hlm": "sekitar 439",
+    "tema": [
+     "dakwah"
+    ]
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "430",
+    "rujukan": "309) Musnad Imam Ahmad (angka terbaca '2l I 21 4', tak pasti)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [],
+  "dikecualikan": [],
+  "catatan_pola": "Kitab tidak punya bagian khusus tentang tanda-tanda perpisahan; bahannya tersebar di bagian pengiriman utusan (perpisahan dengan Mu'adz) dan di 'ibrah Haji Wada' (isyarat tugas hampir selesai). Al-Buthy menyampaikannya sebagai renungan, dengan kata 'tampaknya', bukan sebagai riwayat bersanad."
+ },
+ {
+  "bab": 75,
+  "kitab": "rahiq",
+  "halaman": "561–566",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Haji Wada'",
+    "hlm": "561"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Kitab membuka dengan menyatakan bahwa setelah dakwah dan pembangunan masyarakat baru di atas tauhid selesai, seakan ada isyarat dalam hati Rasulullah ﷺ bahwa hidup beliau mendekati akhir. Saat mengutus Mu'adz bin Jabal ke Yaman tahun 10 H, beliau berkata bahwa boleh jadi Mu'adz tidak bertemu beliau lagi sesudah tahun itu dan akan melewati masjid dan kubur beliau; Mu'adz menangis.",
+    "hlm": "561"
+   },
+   {
+    "teks": "Menurut kitab, Allah menghendaki beliau menyaksikan buah dakwah lebih dari dua puluh tahun: kabilah-kabilah Arab berhimpun di Makkah siap menjalankan syariat. Beliau mengumumkan niat berhaji, dan orang-orang berbondong-bondong datang ke Madinah untuk ikut.",
+    "hlm": "561"
+   },
+   {
+    "teks": "Pada hari Sabtu, empat hari sebelum akhir Dzulqa'dah, beliau bersiap, berminyak, dan memakai mantel, lalu berangkat sesudah Zhuhur dan tiba di Dzul Hulaifah sebelum Ashar. Catatan kaki: tanggal ini menurut penelitian Ibnu Hajar, yang juga membenarkan riwayat lima hari sebelum akhir Dzulqa'dah (Fathul Bari, 8/104).",
+    "hlm": "561"
+   },
+   {
+    "teks": "Beliau shalat Ashar di Dzul Hulaifah dan bermalam di sana. Paginya beliau mengabarkan didatangi utusan Rabb-nya yang menyuruh shalat di lembah yang diberkahi itu dan mengucapkan 'umrah beserta haji' (riwayat al-Bukhari dari 'Umar).",
+    "hlm": "561–562"
+   },
+   {
+    "teks": "Sebelum Zhuhur beliau mandi untuk ihram; 'Aisyah memakaikan wewangian pada tubuh dan kepala beliau dan wewangian itu tidak dibasuh. Beliau memakai kain dan selendang ihram, shalat Zhuhur dua rakaat, bertalbiyah untuk haji dan umrah sekaligus, lalu menunggang al-Qashwa'.",
+    "hlm": "562"
+   },
+   {
+    "teks": "Beliau singgah di Dzu Thuwa, lalu masuk Makkah sesudah shalat Subuh dan mandi pada Senin, 4 Dzulhijjah 10 H, setelah delapan hari perjalanan dengan kecepatan sedang.",
+    "hlm": "562"
+   },
+   {
+    "teks": "Di Masjidil Haram beliau langsung thawaf lalu sa'i antara Shafa dan Marwah tanpa bertahallul, karena berniat haji qiran. Beliau tinggal di dataran tinggi Makkah di al-Hajun dan tidak thawaf lagi selain thawaf haji.",
+    "hlm": "562"
+   },
+   {
+    "teks": "Sahabat yang tidak membawa hewan kurban diperintah menjadikan ihramnya umrah: thawaf, sa'i, lalu tahallul penuh. Mereka sempat ragu, tetapi akhirnya melaksanakannya.",
+    "hlm": "562"
+   },
+   {
+    "teks": "Pada 8 Dzulhijjah (hari Tarwiyah) beliau ke Mina dan shalat Zhuhur, Ashar, Maghrib, Isya, dan Subuh di sana, lalu setelah matahari terbit menuju 'Arafah dan masuk kemah yang disiapkan untuk beliau. Setelah matahari tergelincir beliau menunggang al-Qashwa' ke tengah padang 'Arafah, tempat sekitar 124.000 atau 140.000 kaum Muslimin berkumpul.",
+    "hlm": "562"
+   },
+   {
+    "teks": "Khutbah 'Arafah: beliau membuka bahwa boleh jadi beliau tidak bertemu mereka lagi sesudah tahun itu; darah dan harta mereka suci seperti sucinya hari, bulan, dan negeri itu; semua urusan jahiliah dihapus di bawah telapak kaki beliau, darah pertama yang dihapus darah Ibnu Rabi'ah bin al-Harits, dan riba pertama yang dihapus riba 'Abbas bin 'Abdil Muththalib.",
+    "hlm": "562–563"
+   },
+   {
+    "teks": "Lanjutan khutbah: perintah bertakwa kepada Allah dalam urusan perempuan, hak suami dan hak istri (rezeki dan pakaian dengan cara yang baik); beliau meninggalkan Kitab Allah yang membuat mereka tidak tersesat selama berpegang padanya; tidak ada nabi sesudah beliau dan tidak ada umat sesudah mereka; perintah menyembah Rabb, shalat lima waktu, puasa Ramadhan, zakat dengan rela, haji, dan menaati pemimpin agar masuk surga.",
+    "hlm": "563"
+   },
+   {
+    "teks": "Beliau bertanya apa yang akan mereka katakan tentang beliau; mereka bersaksi beliau telah menyampaikan, menunaikan, dan menasihati. Beliau mengangkat telunjuk ke langit lalu mengarahkannya kepada orang-orang sambil berkata 'Ya Allah, saksikanlah' tiga kali. Yang mengulang suara beliau untuk orang banyak adalah Rabi'ah bin Umayyah bin Khalaf.",
+    "hlm": "563"
+   },
+   {
+    "teks": "Setelah khutbah turun al-Ma'idah: 3 tentang sempurnanya agama. 'Umar menangis dan berkata bahwa sesudah kesempurnaan hanya ada kekurangan.",
+    "hlm": "563–564"
+   },
+   {
+    "teks": "Bilal beradzan dan beriqamah; beliau shalat Zhuhur, lalu dengan iqamah lagi shalat Ashar tanpa shalat di antara keduanya. Beliau ke tempat wukuf dan tetap di atas al-Qashwa' sampai matahari terbenam.",
+    "hlm": "564"
+   },
+   {
+    "teks": "Dengan memboncengkan Usamah beliau ke Muzdalifah, shalat Maghrib dan Isya dengan satu adzan dan dua iqamah tanpa shalat di antaranya, lalu berbaring sampai fajar. Sesudah Subuh beliau ke al-Masy'aril Haram, menghadap kiblat, berdoa, bertakbir, bertahlil, dan mentauhidkan Allah.",
+    "hlm": "564"
+   },
+   {
+    "teks": "Sebelum matahari terbit beliau berangkat ke Mina memboncengkan al-Fadhl bin 'Abbas, melewati Muhassir, lalu melempar Jumrah 'Aqabah dengan tujuh kerikil sambil bertakbir pada setiap lemparan.",
+    "hlm": "564"
+   },
+   {
+    "teks": "Beliau menyembelih 63 unta dengan tangan sendiri, lalu 'Ali menyembelih 37 sehingga genap seratus. Dari setiap unta diambil sepotong daging untuk dimasak, dan beliau makan dagingnya serta minum kuahnya.",
+    "hlm": "564"
+   },
+   {
+    "teks": "Beliau menunggang al-Qashwa' ke Ka'bah dan shalat Zhuhur di Makkah. Beliau mendatangi Bani 'Abdul Muththalib yang sedang menimba Zamzam dan berkata seandainya tidak khawatir orang akan merebut hak mereka, tentu beliau ikut menimba; mereka memberi beliau setimba air dan beliau meminumnya.",
+    "hlm": "564–565"
+   },
+   {
+    "teks": "Pada hari kurban, 10 Dzulhijjah, waktu dhuha, beliau berkhutbah di atas bighal dan 'Ali mengulang suaranya dengan keras; isinya banyak mengulang khutbah sehari sebelumnya. Dalam riwayat Abu Bakrah (asy-Syaikhan): zaman telah berputar seperti saat penciptaan langit dan bumi, setahun dua belas bulan, empat bulan suci: Dzulqa'dah, Dzulhijjah, Muharram, dan Rajab.",
+    "hlm": "565"
+   },
+   {
+    "teks": "Beliau menanyakan bulan, negeri, dan hari itu; para sahabat menjawab Allah dan Rasul-Nya lebih tahu dan beliau menegaskan Dzulhijjah, negeri mereka, dan hari kurban. Lalu beliau menyatakan darah, harta, dan kehormatan mereka suci, mereka akan ditanya oleh Rabb tentang amal, dan jangan kembali sesat sampai saling membunuh; beliau meminta yang hadir menyampaikan kepada yang tidak hadir.",
+    "hlm": "565–566"
+   },
+   {
+    "teks": "Dalam satu riwayat ditambahkan: jangan seseorang menganiaya dirinya, anaknya, atau ayahnya; setan putus asa disembah di negeri itu, tetapi akan ditaati dalam amal yang mereka anggap remeh.",
+    "hlm": "566"
+   },
+   {
+    "teks": "Pada hari-hari Tasyriq beliau di Mina menunaikan manasik, mengajarkan syariat, berdzikir, menegakkan sunnah millah Ibrahim, dan menghapus bekas-bekas syirik. Menurut Abu Dawud dengan sanad hasan dari Sarra' binti Nabhan, beliau berkhutbah pada hari Ru'us, pertengahan hari Tasyriq, isinya sama dengan khutbah hari kurban, dan disampaikan sesudah turunnya surat an-Nashr.",
+    "hlm": "566"
+   },
+   {
+    "teks": "Pada hari nafar kedua, 13 Dzulhijjah, beliau meninggalkan Mina menuju kaki bukit perkampungan Bani Kinanah, shalat Zhuhur, Ashar, Maghrib, dan Isya di sana dan tidur sejenak, lalu kembali ke Ka'bah untuk thawaf wada' dan menyuruh para sahabat thawaf.",
+    "hlm": "566"
+   },
+   {
+    "teks": "Setelah manasik selesai beliau memerintahkan kembali ke Madinah tanpa beristirahat. Untuk rincian haji ini kitab merujuk Shahih al-Bukhari, Shahih Muslim, Ibnu Hisyam, dan Zadul Ma'ad.",
+    "hlm": "566"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Kitab memaknai Haji Wada' sebagai saat Rasulullah ﷺ menyaksikan buah dakwah lebih dari dua puluh tahun, ketika kabilah-kabilah Arab berhimpun siap menjalankan syariat dan menjadi saksi atas penyampaian risalah.",
+    "hlm": "561",
+    "tema": [
+     "dakwah",
+     "ibadah"
+    ]
+   },
+   {
+    "teks": "Kitab menyebut kepulangan tanpa beristirahat sesudah manasik dimaksudkan agar perjuangan itu terasa murni karena Allah dan di jalan-Nya.",
+    "hlm": "566",
+    "tema": [
+     "akhlak",
+     "ibadah"
+    ]
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "561",
+    "rujukan": "Begitulah menurut penelitian Ibnu Hajar, sekalipun dia juga membenarkan riwayat lain, bahwa beliau berangkat lima hari sebelum habisnya bulan Dzul Qa'dah. Lihat rinciannya dalam Fathul Bari, 8/104."
+   },
+   {
+    "hlm": "562",
+    "rujukan": "Diriwayatkan Al-Bukhari dari Umar, 1/207"
+   },
+   {
+    "hlm": "563",
+    "rujukan": "Sirah Nabawiyah, Ibnu Hisyam, 2/605"
+   },
+   {
+    "hlm": "564",
+    "rujukan": "Diriwayatkan Al-Bukhari dari Ibnu Umar. Lihat Rahmah lil Alamin, 1/263"
+   },
+   {
+    "hlm": "566",
+    "rujukan": "Shahih Al-Bukhari Bab Khutbah Ayyamu Mina, 1/234"
+   },
+   {
+    "hlm": "566",
+    "rujukan": "Lihat rincian haji Rasulullah ﷺ itu dalam Shahih Al-Bukhari Kitabul Manasik, 2/631; Shahih Muslim, Bab Hajjatun Nabi min Syarhi Kitabil Manasik, 8/103-110; Sirah Nabawiyah, Ibnu Hisyam, 2/601-605; Zadul Ma'ad, 1/196-240."
+   }
+  ],
+  "beda_dengan_data_lama": [
+   {
+    "tentang": "Tanggal berangkat dari Madinah",
+    "kitab_baru": "Sabtu, empat hari sebelum akhir Dzulqa'dah (penelitian Ibnu Hajar), riwayat lain lima hari (hlm. 561)",
+    "data_lama": "Sabtu, lima malam tersisa dari Dzulqa'dah | Berangkat dari Madinah (al-Waqidi, 3/1089; Thabaqat, 2/157; tanggal juga di Ibnu Hisyam, 2/601)"
+   },
+   {
+    "tentang": "Hari masuk Makkah",
+    "kitab_baru": "Senin, 4 Dzulhijjah 10 H, setelah delapan hari perjalanan (hlm. 562)",
+    "data_lama": "Selasa, subuh hari keempat Dzulhijjah | Mandi, masuk Makkah siang hari (al-Waqidi, 3/1097–1100; tanggal: Jabir, Thabaqat, 2/159 dan 2/168)"
+   },
+   {
+    "tentang": "Tempat tinggal beliau di Makkah sebelum Tarwiyah",
+    "kitab_baru": "Di dataran tinggi Makkah, al-Hajun (hlm. 562)",
+    "data_lama": "Selasa–Jumat | Tinggal di al-Abthah (al-Waqidi, 3/1100–1101; Thabaqat, 2/158)"
+   },
+   {
+    "tentang": "Hari Tarwiyah",
+    "kitab_baru": "8 Dzulhijjah, tanpa nama hari (hlm. 562)",
+    "data_lama": "Jumat, hari Tarwiyah (al-Waqidi, 3/1100–1101); Hari 'Arafah Jumat ('Umar, al-Bidayah, 7/680)"
+   },
+   {
+    "tentang": "Isi khutbah 'Arafah",
+    "kitab_baru": "Memuat 'tidak ada nabi sesudahku dan tidak ada umat sesudah kalian' dan perintah menyembah Rabb, shalat, puasa, zakat, haji, taat pemimpin (hlm. 563)",
+    "data_lama": "Perintah 'Sembahlah Rabb kalian … taatilah pemegang urusan kalian' tercatat dari Abu Umamah dalam daftar khutbah Mina (al-Bidayah, 7/641; Zad al-Ma'ad, 2/238)"
+   },
+   {
+    "tentang": "Jumlah unta yang disembelih",
+    "kitab_baru": "63 oleh beliau sendiri dan 37 oleh 'Ali, genap seratus (hlm. 564)",
+    "data_lama": "63 dengan tangan sendiri (al-Waqidi, 3/1108) | Tujuh unta sambil berdiri (Anas, Thabaqat, 2/159); sisanya diserahkan kepada seseorang (3/1108)"
+   },
+   {
+    "tentang": "Hari khutbah Mina",
+    "kitab_baru": "Hari kurban (10 Dzulhijjah) waktu dhuha di atas bighal, ditambah khutbah pertengahan Tasyriq (hari Ru'us) (hlm. 565–566)",
+    "data_lama": "Sehari sesudah Nahr (al-Waqidi, 3/1101 dan 3/1111; Thabaqat, 2/158) | Hari Nahr (Ibnu 'Umar, 2/165; Abu Bakrah, 2/167)"
+   }
+  ],
+  "tak_terbaca": [
+   "hlm. 562: jumlah jamaah tertulis '124.000 atau 140.000' di OCR; angka kedua tidak dapat dipastikan dari OCR.",
+   "hlm. 562: OCR 'Al-Hujjun' dibaca al-Hajun.",
+   "hlm. 563–564: teks Arab al-Ma'idah: 3 rusak di OCR; terjemahan Indonesianya terbaca.",
+   "hlm. 566: catatan kaki 264 'Bab Hajjatun Nabi min Syarlu Kitabul Manasik, 81103-110' dibaca 'Syarhi … 8/103-110', tidak pasti; 'Kitabul Manasik, 21631' dibaca 2/631."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Haji Wada' ditulis sebagai satu narasi tanpa subjudul, mengikuti urutan hari dan tempat (berangkat, Dzul Hulaifah, masuk Makkah, Tarwiyah, 'Arafah, Muzdalifah, hari kurban, Tasyriq, nafar, pulang) dengan tanggal dan waktu shalat sebagai penanda. Khutbah dikutip panjang dari riwayat hadits (al-Bukhari, Muslim, Abu Dawud, Ibnu Hisyam) dengan sumber di catatan kaki. Perbedaan riwayat hanya muncul sekali, di catatan kaki tanggal keberangkatan, dengan menyebut pilihan Ibnu Hajar dan riwayat lain."
  },
  {
   "bab": 75,
@@ -361,201 +559,276 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
  },
  {
   "bab": 75,
-  "kitab": "rahiq",
-  "halaman": "561–566",
+  "kitab": "ghadban",
+  "halaman": "3/198–3/201",
   "judul_dalam_kitab": [
    {
-    "judul": "Haji Wada'",
-    "hlm": "561"
+    "judul": "Ciri ketujuh belas: haji akbar dan seratus tiga puluh ribu kaum Muslim",
+    "hlm": "3/198"
    }
   ],
   "ringkasan": [
    {
-    "teks": "Kitab membuka dengan menyatakan bahwa setelah dakwah dan pembangunan masyarakat baru di atas tauhid selesai, seakan ada isyarat dalam hati Rasulullah ﷺ bahwa hidup beliau mendekati akhir. Saat mengutus Mu'adz bin Jabal ke Yaman tahun 10 H, beliau berkata bahwa boleh jadi Mu'adz tidak bertemu beliau lagi sesudah tahun itu dan akan melewati masjid dan kubur beliau; Mu'adz menangis.",
-    "hlm": "561"
+    "teks": "Ibnu Ishaq menyebut bahwa ketika masuk Dzulqa'dah beliau bersiap dan memerintahkan orang bersiap berhaji; menurut 'Aisyah, beliau berangkat ketika tersisa lima malam dari Dzulqa'dah. Beliau memperlihatkan manasik, mengajarkan sunnah haji, dan menyampaikan khutbah.",
+    "hlm": "3/198"
    },
    {
-    "teks": "Menurut kitab, Allah menghendaki beliau menyaksikan buah dakwah lebih dari dua puluh tahun: kabilah-kabilah Arab berhimpun di Makkah siap menjalankan syariat. Beliau mengumumkan niat berhaji, dan orang-orang berbondong-bondong datang ke Madinah untuk ikut.",
-    "hlm": "561"
+    "teks": "Dalam khutbah itu beliau menyatakan mungkin tidak akan bertemu mereka lagi di tempat itu sesudah tahun itu; darah dan harta mereka haram seperti haramnya hari dan bulan itu; amanah harus ditunaikan; semua riba dihapus kecuali pokok harta, dimulai dari riba al-'Abbas bin 'Abdul Muththalib; semua darah jahiliah dihapus, dimulai dari darah putra Rabi'ah bin al-Harits bin 'Abdul Muththalib yang disusukan di Bani Laits lalu dibunuh Hudzail.",
+    "hlm": "3/198"
    },
    {
-    "teks": "Pada hari Sabtu, empat hari sebelum akhir Dzulqa'dah, beliau bersiap, berminyak, dan memakai mantel, lalu berangkat sesudah Zhuhur dan tiba di Dzul Hulaifah sebelum Ashar. Catatan kaki: tanggal ini menurut penelitian Ibnu Hajar, yang juga membenarkan riwayat lima hari sebelum akhir Dzulqa'dah (Fathul Bari, 8/104).",
-    "hlm": "561"
+    "teks": "Beliau juga menyampaikan bahwa setan telah putus asa disembah di negeri itu tetapi akan senang ditaati dalam amal yang dianggap remeh; bahwa an-nasi' adalah tambahan dalam kekafiran dan zaman telah kembali seperti hari penciptaan langit dan bumi dengan dua belas bulan, empat di antaranya haram; tentang hak suami atas istri dan hak istri atas suami serta wasiat berbuat baik kepada perempuan; tentang Kitab Allah dan sunnah Nabi-Nya ﷺ yang bila dipegang tidak akan tersesat; dan bahwa setiap Muslim saudara bagi Muslim lain. Beliau bertanya apakah telah menyampaikan, orang-orang menjawab ya, lalu beliau bersaksi kepada Allah.",
+    "hlm": "3/198–3/199"
    },
    {
-    "teks": "Beliau shalat Ashar di Dzul Hulaifah dan bermalam di sana. Paginya beliau mengabarkan didatangi utusan Rabb-nya yang menyuruh shalat di lembah yang diberkahi itu dan mengucapkan 'umrah beserta haji' (riwayat al-Bukhari dari 'Umar).",
-    "hlm": "561–562"
+    "teks": "Ibnu Ishaq dari 'Abdullah bin Najih menyebut bahwa di 'Arafah beliau bersabda tempat wukuf itu di bukit itu dan seluruh 'Arafah tempat wukuf; di Quzah pagi Muzdalifah dan di tempat penyembelihan di Mina beliau bersabda serupa. Beliau menyelesaikan haji setelah memperlihatkan manasik, sehingga haji itu disebut Haji al-Balagh dan Haji Wada', karena beliau tidak berhaji lagi sesudahnya.",
+    "hlm": "3/199"
    },
    {
-    "teks": "Sebelum Zhuhur beliau mandi untuk ihram; 'Aisyah memakaikan wewangian pada tubuh dan kepala beliau dan wewangian itu tidak dibasuh. Beliau memakai kain dan selendang ihram, shalat Zhuhur dua rakaat, bertalbiyah untuk haji dan umrah sekaligus, lalu menunggang al-Qashwa'.",
-    "hlm": "562"
+    "teks": "Haji Wada' dikaitkan dengan turunnya QS al-Ma'idah: 3 tentang sempurnanya agama. Penulis membandingkan awal perjalanan dakwah dengan QS al-'Alaq: 1–5 di Gua Hira', ketika Islam bermula pada pribadi Rasulullah ﷺ seorang, dengan akhirnya di dekat batu-batu besar Jabal 'Arafah dikelilingi seratus tiga puluh ribu kaum Muslim yang mewakili seluruh Jazirah. Basis yang kokoh bermula dua puluh tiga tahun sebelumnya dengan satu orang dan berakhir dengan rombongan sebesar itu.",
+    "hlm": "3/199"
    },
    {
-    "teks": "Beliau singgah di Dzu Thuwa, lalu masuk Makkah sesudah shalat Subuh dan mandi pada Senin, 4 Dzulhijjah 10 H, setelah delapan hari perjalanan dengan kecepatan sedang.",
-    "hlm": "562"
-   },
-   {
-    "teks": "Di Masjidil Haram beliau langsung thawaf lalu sa'i antara Shafa dan Marwah tanpa bertahallul, karena berniat haji qiran. Beliau tinggal di dataran tinggi Makkah di al-Hajun dan tidak thawaf lagi selain thawaf haji.",
-    "hlm": "562"
-   },
-   {
-    "teks": "Sahabat yang tidak membawa hewan kurban diperintah menjadikan ihramnya umrah: thawaf, sa'i, lalu tahallul penuh. Mereka sempat ragu, tetapi akhirnya melaksanakannya.",
-    "hlm": "562"
-   },
-   {
-    "teks": "Pada 8 Dzulhijjah (hari Tarwiyah) beliau ke Mina dan shalat Zhuhur, Ashar, Maghrib, Isya, dan Subuh di sana, lalu setelah matahari terbit menuju 'Arafah dan masuk kemah yang disiapkan untuk beliau. Setelah matahari tergelincir beliau menunggang al-Qashwa' ke tengah padang 'Arafah, tempat sekitar 124.000 atau 140.000 kaum Muslimin berkumpul.",
-    "hlm": "562"
-   },
-   {
-    "teks": "Khutbah 'Arafah: beliau membuka bahwa boleh jadi beliau tidak bertemu mereka lagi sesudah tahun itu; darah dan harta mereka suci seperti sucinya hari, bulan, dan negeri itu; semua urusan jahiliah dihapus di bawah telapak kaki beliau, darah pertama yang dihapus darah Ibnu Rabi'ah bin al-Harits, dan riba pertama yang dihapus riba 'Abbas bin 'Abdil Muththalib.",
-    "hlm": "562–563"
-   },
-   {
-    "teks": "Lanjutan khutbah: perintah bertakwa kepada Allah dalam urusan perempuan, hak suami dan hak istri (rezeki dan pakaian dengan cara yang baik); beliau meninggalkan Kitab Allah yang membuat mereka tidak tersesat selama berpegang padanya; tidak ada nabi sesudah beliau dan tidak ada umat sesudah mereka; perintah menyembah Rabb, shalat lima waktu, puasa Ramadhan, zakat dengan rela, haji, dan menaati pemimpin agar masuk surga.",
-    "hlm": "563"
-   },
-   {
-    "teks": "Beliau bertanya apa yang akan mereka katakan tentang beliau; mereka bersaksi beliau telah menyampaikan, menunaikan, dan menasihati. Beliau mengangkat telunjuk ke langit lalu mengarahkannya kepada orang-orang sambil berkata 'Ya Allah, saksikanlah' tiga kali. Yang mengulang suara beliau untuk orang banyak adalah Rabi'ah bin Umayyah bin Khalaf.",
-    "hlm": "563"
-   },
-   {
-    "teks": "Setelah khutbah turun al-Ma'idah: 3 tentang sempurnanya agama. 'Umar menangis dan berkata bahwa sesudah kesempurnaan hanya ada kekurangan.",
-    "hlm": "563–564"
-   },
-   {
-    "teks": "Bilal beradzan dan beriqamah; beliau shalat Zhuhur, lalu dengan iqamah lagi shalat Ashar tanpa shalat di antara keduanya. Beliau ke tempat wukuf dan tetap di atas al-Qashwa' sampai matahari terbenam.",
-    "hlm": "564"
-   },
-   {
-    "teks": "Dengan memboncengkan Usamah beliau ke Muzdalifah, shalat Maghrib dan Isya dengan satu adzan dan dua iqamah tanpa shalat di antaranya, lalu berbaring sampai fajar. Sesudah Subuh beliau ke al-Masy'aril Haram, menghadap kiblat, berdoa, bertakbir, bertahlil, dan mentauhidkan Allah.",
-    "hlm": "564"
-   },
-   {
-    "teks": "Sebelum matahari terbit beliau berangkat ke Mina memboncengkan al-Fadhl bin 'Abbas, melewati Muhassir, lalu melempar Jumrah 'Aqabah dengan tujuh kerikil sambil bertakbir pada setiap lemparan.",
-    "hlm": "564"
-   },
-   {
-    "teks": "Beliau menyembelih 63 unta dengan tangan sendiri, lalu 'Ali menyembelih 37 sehingga genap seratus. Dari setiap unta diambil sepotong daging untuk dimasak, dan beliau makan dagingnya serta minum kuahnya.",
-    "hlm": "564"
-   },
-   {
-    "teks": "Beliau menunggang al-Qashwa' ke Ka'bah dan shalat Zhuhur di Makkah. Beliau mendatangi Bani 'Abdul Muththalib yang sedang menimba Zamzam dan berkata seandainya tidak khawatir orang akan merebut hak mereka, tentu beliau ikut menimba; mereka memberi beliau setimba air dan beliau meminumnya.",
-    "hlm": "564–565"
-   },
-   {
-    "teks": "Pada hari kurban, 10 Dzulhijjah, waktu dhuha, beliau berkhutbah di atas bighal dan 'Ali mengulang suaranya dengan keras; isinya banyak mengulang khutbah sehari sebelumnya. Dalam riwayat Abu Bakrah (asy-Syaikhan): zaman telah berputar seperti saat penciptaan langit dan bumi, setahun dua belas bulan, empat bulan suci: Dzulqa'dah, Dzulhijjah, Muharram, dan Rajab.",
-    "hlm": "565"
-   },
-   {
-    "teks": "Beliau menanyakan bulan, negeri, dan hari itu; para sahabat menjawab Allah dan Rasul-Nya lebih tahu dan beliau menegaskan Dzulhijjah, negeri mereka, dan hari kurban. Lalu beliau menyatakan darah, harta, dan kehormatan mereka suci, mereka akan ditanya oleh Rabb tentang amal, dan jangan kembali sesat sampai saling membunuh; beliau meminta yang hadir menyampaikan kepada yang tidak hadir.",
-    "hlm": "565–566"
-   },
-   {
-    "teks": "Dalam satu riwayat ditambahkan: jangan seseorang menganiaya dirinya, anaknya, atau ayahnya; setan putus asa disembah di negeri itu, tetapi akan ditaati dalam amal yang mereka anggap remeh.",
-    "hlm": "566"
-   },
-   {
-    "teks": "Pada hari-hari Tasyriq beliau di Mina menunaikan manasik, mengajarkan syariat, berdzikir, menegakkan sunnah millah Ibrahim, dan menghapus bekas-bekas syirik. Menurut Abu Dawud dengan sanad hasan dari Sarra' binti Nabhan, beliau berkhutbah pada hari Ru'us, pertengahan hari Tasyriq, isinya sama dengan khutbah hari kurban, dan disampaikan sesudah turunnya surat an-Nashr.",
-    "hlm": "566"
-   },
-   {
-    "teks": "Pada hari nafar kedua, 13 Dzulhijjah, beliau meninggalkan Mina menuju kaki bukit perkampungan Bani Kinanah, shalat Zhuhur, Ashar, Maghrib, dan Isya di sana dan tidur sejenak, lalu kembali ke Ka'bah untuk thawaf wada' dan menyuruh para sahabat thawaf.",
-    "hlm": "566"
-   },
-   {
-    "teks": "Setelah manasik selesai beliau memerintahkan kembali ke Madinah tanpa beristirahat. Untuk rincian haji ini kitab merujuk Shahih al-Bukhari, Shahih Muslim, Ibnu Hisyam, dan Zadul Ma'ad.",
-    "hlm": "566"
+    "teks": "Di hadapan himpunan besar ini, garis pertama adalah perintah 'ambillah manasik kalian dariku'; umat melihat beliau menunaikan manasik di atas kendaraan lalu meneladani beliau, sehingga semua manasik pagan di tanah Haram terhapus. Karena haji adalah perkumpulan manusia terbesar saat itu, di 'Arafah beliau mengumumkan prinsip-prinsip besar dakwah.",
+    "hlm": "3/199"
    }
   ],
   "pelajaran": [
    {
-    "teks": "Kitab memaknai Haji Wada' sebagai saat Rasulullah ﷺ menyaksikan buah dakwah lebih dari dua puluh tahun, ketika kabilah-kabilah Arab berhimpun siap menjalankan syariat dan menjadi saksi atas penyampaian risalah.",
-    "hlm": "561",
-    "tema": [
-     "dakwah",
-     "ibadah"
-    ]
+    "teks": "Prinsip pertama: kehormatan harta, darah, dan kehormatan diri, yang menjadi garis pemisah antara Islam dan sistem buatan manusia; ukuran sejati keberadaan Islam di bumi adalah terjaganya ketiganya.",
+    "hlm": "3/200"
    },
    {
-    "teks": "Kitab menyebut kepulangan tanpa beristirahat sesudah manasik dimaksudkan agar perjuangan itu terasa murni karena Allah dan di jalan-Nya.",
-    "hlm": "566",
-    "tema": [
-     "akhlak",
-     "ibadah"
-    ]
+    "teks": "Prinsip kedua: haramnya riba, piramida yang kezalimannya terus naik sampai melindas orang-orang miskin.",
+    "hlm": "3/200"
+   },
+   {
+    "teks": "Prinsip ketiga: keadilan, ciri pertama Islam; karena itu riba pertama yang dihapus adalah riba al-'Abbas bin 'Abdul Muththalib, paman Muhammad ﷺ sendiri.",
+    "hlm": "3/200"
+   },
+   {
+    "teks": "Prinsip keempat: menjaga darah, yaitu beralihnya hukum dari balas dendam ke qishash, yang berarti beralih dari tatanan kabilah ke tatanan negara; ukuran keadilan dalam darah sama dengan dalam riba, sehingga darah pertama yang dihapus adalah darah dari keluarga beliau sendiri. Umat yang jiwa dan darahnya terjaga adalah umat yang maju dalam peradaban, dan keamanan yang mantap mewujudkan kebahagiaannya.",
+    "hlm": "3/200"
+   },
+   {
+    "teks": "Prinsip kelima: berakhirnya paganisme; berhala tidak akan kembali ke tanah Arab, tetapi setan akan berusaha memalingkan orang dari istikamah.",
+    "hlm": "3/200"
+   },
+   {
+    "teks": "Prinsip keenam: haramnya mempermainkan agama Allah; setan tidak lagi dapat mengembalikan paganisme, tetapi dapat memasukkan ke dalam agama apa yang bukan bagian darinya ketika manusia membuat aturan yang tidak diizinkan Allah. An-nasi' adalah salah satu contohnya. Hukum adalah milik Allah, bukan manusia, dan inilah pokok pertarungan antara Islam dan jahiliah.",
+    "hlm": "3/200"
+   },
+   {
+    "teks": "Prinsip ketujuh: hak suami atas istri, yang darinya terbentuk tatanan sosial Islam; menurut penulis, kepemimpinan (qiwamah) ada pada suami, istri menjaga dirinya hanya untuk suami dan tidak berbuat keji yang nyata, dan bila hal itu terjadi suami boleh mendidiknya dengan nasihat yang baik, pisah ranjang, dan pukulan yang tidak melukai.",
+    "hlm": "3/200"
+   },
+   {
+    "teks": "Prinsip kedelapan: hak istri atas suami; karena istri telah membatasi dirinya untuk suami, suami wajib memberi nafkah dan pakaian dengan baik serta memperlakukannya dengan baik, sebab perempuan adalah amanah Allah di tangan laki-laki.",
+    "hlm": "3/200–3/201"
+   },
+   {
+    "teks": "Prinsip kesembilan: konstitusi umat bertolak dari dua sumber pokok, Kitab Allah dan sunnah Rasul-Nya ﷺ, dan tidak tersesat orang yang berpegang pada keduanya.",
+    "hlm": "3/201"
+   },
+   {
+    "teks": "Prinsip kesepuluh: ikatan tertinggi dalam umat adalah ikatan akidah dan Islam; dari situ lahir persaudaraan, setiap Muslim saudara bagi Muslim lain, dan tidak halal harta saudaranya kecuali yang ia berikan dengan rela.",
+    "hlm": "3/201"
+   },
+   {
+    "teks": "Karena sepuluh prinsip itu diumumkan di hadapan seratus tiga puluh ribu orang, mereka wajib membawa amanah itu ke seluruh bumi dan generasi sesudahnya; karena itu beliau bertanya di hadapan khalayak apakah telah menyampaikan, mereka menjawab ya, lalu beliau mengangkat tangan meminta Allah menjadi saksi.",
+    "hlm": "3/201"
    }
   ],
   "rujukan_kitab": [
    {
-    "hlm": "561",
-    "rujukan": "Begitulah menurut penelitian Ibnu Hajar, sekalipun dia juga membenarkan riwayat lain, bahwa beliau berangkat lima hari sebelum habisnya bulan Dzul Qa'dah. Lihat rinciannya dalam Fathul Bari, 8/104."
+    "hlm": "3/198",
+    "rujukan": "Ibnu Ishaq; riwayat 'Aisyah tentang waktu berangkat (disebut dalam teks, tanpa halaman)"
    },
    {
-    "hlm": "562",
-    "rujukan": "Diriwayatkan Al-Bukhari dari Umar, 1/207"
+    "hlm": "3/199",
+    "rujukan": "Ibnu Ishaq dari 'Abdullah bin Najih (disebut dalam teks, tanpa halaman)"
    },
    {
-    "hlm": "563",
-    "rujukan": "Sirah Nabawiyah, Ibnu Hisyam, 2/605"
+    "hlm": "3/199",
+    "rujukan": "QS al-Ma'idah: 3; QS al-'Alaq: 1–5 (dikutip tanpa nomor di teks)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 3/199: penulis menyebut akhir perjalanan dakwah 'di dekat Gua Hira'' dan di batu-batu besar Jabal 'Arafah; ditulis seperti di teks."
+  ],
+  "dikecualikan": [
+   "komentar penulis tentang sistem-sistem masa kini (komunisme dan kapitalisme) dalam menjelaskan prinsip pertama, hlm. 3/200"
+  ],
+  "catatan_pola": "Ciri ketujuh belas menyalin riwayat Ibnu Ishaq tentang keberangkatan dan khutbah Haji Wada', lalu menyebut bahwa dakwah yang bermula dari satu orang di Hira' berakhir dengan seratus tiga puluh ribu orang di 'Arafah. Sesudah itu penulis menomori sepuluh 'prinsip besar' yang ia simpulkan dari khutbah, masing-masing dengan penjelasan singkat; prinsip-prinsip itu dimasukkan ke pelajaran."
+ },
+ {
+  "bab": 76,
+  "kitab": "rahiq",
+  "halaman": "569–573",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Permulaan Sakit",
+    "hlm": "569"
    },
    {
-    "hlm": "564",
-    "rujukan": "Diriwayatkan Al-Bukhari dari Ibnu Umar. Lihat Rahmah lil Alamin, 1/263"
+    "judul": "Pekan Terakhir",
+    "hlm": "569"
    },
    {
-    "hlm": "566",
-    "rujukan": "Shahih Al-Bukhari Bab Khutbah Ayyamu Mina, 1/234"
+    "judul": "Lima Hari Sebelum Wafat",
+    "hlm": "569"
    },
    {
-    "hlm": "566",
-    "rujukan": "Lihat rincian haji Rasulullah ﷺ itu dalam Shahih Al-Bukhari Kitabul Manasik, 2/631; Shahih Muslim, Bab Hajjatun Nabi min Syarhi Kitabil Manasik, 8/103-110; Sirah Nabawiyah, Ibnu Hisyam, 2/601-605; Zadul Ma'ad, 1/196-240."
+    "judul": "Empat Hari Sebelum Wafat",
+    "hlm": "571"
+   },
+   {
+    "judul": "Dua Hari atau Sehari Sebelum Wafat",
+    "hlm": "572"
+   },
+   {
+    "judul": "Sehari Sebelum Wafat",
+    "hlm": "572"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Pada Senin, 29 Shafar 11 H, Rasulullah ﷺ menghadiri pengurusan jenazah di Baqi'. Di perjalanan pulang beliau merasakan pusing dan suhu tubuhnya naik tinggi hingga panasnya terasa oleh orang-orang dari ikat kepala beliau.",
+    "hlm": "569"
+   },
+   {
+    "teks": "Beliau sakit selama 13 atau 14 hari, dan selama 11 hari dari masa itu tetap mengimami shalat bersama orang-orang.",
+    "hlm": "569"
+   },
+   {
+    "teks": "Ketika sakit makin berat, beliau berulang kali menanyakan di rumah siapa giliran beliau esok hari. Para istri memahami maksudnya dan memberi beliau kebebasan memilih; beliau pindah ke rumah 'Aisyah dipapah al-Fadhl bin 'Abbas dan 'Ali bin Abi Thalib, dan di sanalah beliau melewati pekan terakhir hidupnya.",
+    "hlm": "569"
+   },
+   {
+    "teks": "'Aisyah terus membacakan mu'awwidzat dan doa-doa yang ia hafal dari beliau, meniupkannya ke tubuh beliau, dan mengusapkan tangan beliau untuk mengharap berkah.",
+    "hlm": "569"
+   },
+   {
+    "teks": "Rabu, lima hari sebelum wafat, demam beliau makin tinggi. Beliau meminta diguyur air dari berbagai sumber agar dapat keluar menasihati orang; beliau didudukkan di bejana cucian dan diguyur sampai berkata, 'Cukup, cukup.'",
+    "hlm": "569"
+   },
+   {
+    "teks": "Dengan kepala terikat beliau duduk di mimbar dan bersabda bahwa Allah melaknat (dalam riwayat lain: memerangi) Yahudi dan Nasrani yang menjadikan kubur nabi-nabi mereka sebagai masjid, lalu melarang kubur beliau dijadikan berhala yang disembah.",
+    "hlm": "569–570"
+   },
+   {
+    "teks": "Beliau mempersilakan siapa pun yang pernah beliau pukul punggungnya atau beliau lukai kehormatannya untuk membalas. Sesudah shalat Zhuhur beliau kembali ke mimbar mengulang ucapan itu; seseorang menagih tiga dirham, dan beliau menyuruh al-Fadhl membayarnya.",
+    "hlm": "570"
+   },
+   {
+    "teks": "Beliau berwasiat tentang kaum Anshar: mereka keluarga dan tempat kepercayaan beliau, telah menunaikan kewajibannya, dan tersisa hak mereka. Dalam satu riwayat beliau menyebut manusia makin banyak sedangkan Anshar makin sedikit seperti garam dalam makanan, maka siapa yang memegang urusan hendaknya menerima yang baik dan memaafkan yang buruk dari mereka.",
+    "hlm": "570"
+   },
+   {
+    "teks": "Beliau bersabda tentang seorang hamba yang diberi pilihan antara kemewahan dunia sesuai kehendaknya dan apa yang ada di sisi Allah, lalu ia memilih yang di sisi Allah. Menurut Abu Sa'id al-Khudri, Abu Bakar menangis dan menebus beliau dengan ayah-ibunya; orang-orang heran, padahal hamba itu adalah Rasulullah ﷺ sendiri dan Abu Bakar yang paling memahaminya.",
+    "hlm": "570–571"
+   },
+   {
+    "teks": "Beliau bersabda bahwa orang yang paling banyak membantu beliau dengan pergaulan dan hartanya adalah Abu Bakar; seandainya beliau boleh mengambil kekasih selain Rabb-nya, tentu Abu Bakar, tetapi yang ada ialah persaudaraan Islam dan kasih sayang. Semua pintu yang menuju masjid ditutup kecuali pintu Abu Bakar.",
+    "hlm": "571"
+   },
+   {
+    "teks": "Kamis, empat hari sebelum wafat, beliau meminta orang mendekat agar beliau menuliskan sesuatu yang membuat mereka tidak tersesat sesudahnya. 'Umar bin al-Khaththab berkata beliau sedang berat sakitnya dan Kitab Allah sudah cukup; orang-orang di rumah berselisih, sebagian ingin mendekat agar beliau menulis, sebagian sependapat dengan 'Umar. Karena gaduh, beliau menyuruh mereka menyingkir.",
+    "hlm": "571"
+   },
+   {
+    "teks": "Hari itu beliau berwasiat tiga hal: mengeluarkan Yahudi, Nasrani, dan musyrikin dari Jazirah Arab; memperlakukan para utusan seperti yang biasa beliau lakukan; dan wasiat ketiga dilupakan perawi. Kitab menyebut kemungkinan yang ketiga: berpegang pada Al-Qur'an dan Sunnah, meneruskan pasukan Usamah, atau memperhatikan shalat dan hamba sahaya.",
+    "hlm": "571"
+   },
+   {
+    "teks": "Meski sakit berat, beliau tetap mengimami shalat lima waktu sampai hari Kamis itu; pada Maghrib beliau membaca surat al-Mursalat.",
+    "hlm": "571"
+   },
+   {
+    "teks": "Menjelang Isya sakit beliau makin berat. Menurut 'Aisyah, beliau menanyakan apakah orang sudah shalat, minta disediakan air di bejana, mandi, lalu pingsan ketika hendak berdiri; hal ini terulang tiga kali. Akhirnya beliau mengutus orang kepada Abu Bakar agar mengimami, dan sejak itu Abu Bakar mengimami 17 shalat semasa beliau masih hidup.",
+    "hlm": "571–572"
+   },
+   {
+    "teks": "'Aisyah tiga atau empat kali menyarankan agar beliau tidak menunjuk Abu Bakar saja supaya orang tidak merasa jemu kepadanya; beliau menolak, menyamakan mereka dengan perempuan dalam kisah Yusuf, dan menegaskan agar Abu Bakar menjadi imam.",
+    "hlm": "572"
+   },
+   {
+    "teks": "Sabtu atau Ahad beliau merasa lebih ringan dan keluar untuk shalat Zhuhur dipapah dua orang saat Abu Bakar sedang mengimami. Abu Bakar hendak mundur, tetapi beliau memberi isyarat agar tetap, lalu beliau didudukkan di sampingnya; Abu Bakar shalat mengikuti beliau dan mengeraskan takbir untuk orang-orang.",
+    "hlm": "572"
+   },
+   {
+    "teks": "Sehari sebelum wafat, hari Ahad, beliau memerdekakan para budak laki-lakinya, menyedekahkan tujuh dinar yang tersisa, dan memberikan senjatanya kepada kaum Muslimin. Malam itu 'Aisyah meminjam minyak lampu dari pembantunya, sedangkan baju besi beliau tergadai pada seorang Yahudi seharga 30 sha' gandum.",
+    "hlm": "572"
+   }
+  ],
+  "pelajaran": [],
+  "rujukan_kitab": [
+   {
+    "hlm": "570",
+    "rujukan": "Muwaththa', Imam Malik, hlm. 65"
+   },
+   {
+    "hlm": "570",
+    "rujukan": "Ibid, 1/546"
+   },
+   {
+    "hlm": "571",
+    "rujukan": "Muttafaq 'Alaih. Lihat Misykatul Mashabih, 2/546"
+   },
+   {
+    "hlm": "571",
+    "rujukan": "Muttafaq 'Alaih, Shahih Al-Bukhari, 1/22, 429, 449; 2/628, Misykatul Mashabih, 2/548"
+   },
+   {
+    "hlm": "571",
+    "rujukan": "Diriwayatkan Al-Bukhari, dari Ummul Fadhl, bab sakitnya Nabi, 2/637"
    }
   ],
   "beda_dengan_data_lama": [
    {
-    "tentang": "Tanggal berangkat dari Madinah",
-    "kitab_baru": "Sabtu, empat hari sebelum akhir Dzulqa'dah (penelitian Ibnu Hajar), riwayat lain lima hari (hlm. 561)",
-    "data_lama": "Sabtu, lima malam tersisa dari Dzulqa'dah | Berangkat dari Madinah (al-Waqidi, 3/1089; Thabaqat, 2/157; tanggal juga di Ibnu Hisyam, 2/601)"
+    "tentang": "Awal sakit",
+    "kitab_baru": "Senin, 29 Shafar 11 H, sepulang mengurus jenazah di Baqi' (hlm. 569)",
+    "data_lama": "Akhir Shafar atau awal Rabi'ul Awwal (Ibnu Hisyam, 2/642) | Rabu, 11 malam tersisa dari Shafar (Muhammad bin Qais, Thabaqat, 2/237) | Rabu, satu malam tersisa dari Shafar ('Ali, 2/237)"
    },
    {
-    "tentang": "Hari masuk Makkah",
-    "kitab_baru": "Senin, 4 Dzulhijjah 10 H, setelah delapan hari perjalanan (hlm. 562)",
-    "data_lama": "Selasa, subuh hari keempat Dzulhijjah | Mandi, masuk Makkah siang hari (al-Waqidi, 3/1097–1100; tanggal: Jabir, Thabaqat, 2/159 dan 2/168)"
+    "tentang": "Izin dirawat di rumah 'Aisyah",
+    "kitab_baru": "Beliau bertanya 'di mana giliranku besok', lalu para istri memahami maksudnya dan memberi beliau pilihan (hlm. 569)",
+    "data_lama": "Beliau meminta sendiri (Ibnu Hisyam, 2/643) | Fathimah yang menyampaikan (Thabaqat, 2/204) | Para istri menyerahkan giliran (2/206)"
    },
    {
-    "tentang": "Tempat tinggal beliau di Makkah sebelum Tarwiyah",
-    "kitab_baru": "Di dataran tinggi Makkah, al-Hajun (hlm. 562)",
-    "data_lama": "Selasa–Jumat | Tinggal di al-Abthah (al-Waqidi, 3/1100–1101; Thabaqat, 2/158)"
+    "tentang": "Yang hendak dikeluarkan dari Jazirah Arab dalam wasiat hari Kamis",
+    "kitab_baru": "Yahudi, Nasrani, dan musyrikin (hlm. 571)",
+    "data_lama": "Keluarkan orang-orang musyrik dari Jazirah Arab (Thabaqat, 2/213)"
    },
    {
-    "tentang": "Hari Tarwiyah",
-    "kitab_baru": "8 Dzulhijjah, tanpa nama hari (hlm. 562)",
-    "data_lama": "Jumat, hari Tarwiyah (al-Waqidi, 3/1100–1101); Hari 'Arafah Jumat ('Umar, al-Bidayah, 7/680)"
+    "tentang": "Siapa yang menolak permintaan alat tulis",
+    "kitab_baru": "'Umar berkata beliau berat sakitnya dan Kitab Allah sudah cukup; sebagian setuju dengan 'Umar (hlm. 571)",
+    "data_lama": "Orang-orang di rumah berselisih … 'apakah beliau mengigau?' (Ibnu 'Abbas, Thabaqat, 2/213); Jabir: 'Umar berbicara (2/213); 'Ali: ia diminta mengambil lembaran (2/214)"
    },
    {
-    "tentang": "Isi khutbah 'Arafah",
-    "kitab_baru": "Memuat 'tidak ada nabi sesudahku dan tidak ada umat sesudah kalian' dan perintah menyembah Rabb, shalat, puasa, zakat, haji, taat pemimpin (hlm. 563)",
-    "data_lama": "Perintah 'Sembahlah Rabb kalian … taatilah pemegang urusan kalian' tercatat dari Abu Umamah dalam daftar khutbah Mina (al-Bidayah, 7/641; Zad al-Ma'ad, 2/238)"
+    "tentang": "Jumlah shalat yang diimami Abu Bakar dan imam lain",
+    "kitab_baru": "Abu Bakar mengimami 17 shalat semasa beliau hidup; tidak menyebut 'Umar (hlm. 572)",
+    "data_lama": "'Umar satu shalat (Ibnu Hisyam, 2/652) | Tidak disebut (Thabaqat, 2/191–192)"
    },
    {
-    "tentang": "Jumlah unta yang disembelih",
-    "kitab_baru": "63 oleh beliau sendiri dan 37 oleh 'Ali, genap seratus (hlm. 564)",
-    "data_lama": "63 dengan tangan sendiri (al-Waqidi, 3/1108) | Tujuh unta sambil berdiri (Anas, Thabaqat, 2/159); sisanya diserahkan kepada seseorang (3/1108)"
+    "tentang": "Jumlah dinar yang disedekahkan",
+    "kitab_baru": "Tujuh dinar, sehari sebelum wafat (hari Ahad) (hlm. 572)",
+    "data_lama": "Enam dinar (Thabaqat, 2/209) | Lima sampai tujuh; tujuh atau sembilan (2/210) | Tujuh dinar, dikirim kepada 'Ali (Sahl, 2/210–211); delapan dirham (2/210)"
    },
    {
-    "tentang": "Hari khutbah Mina",
-    "kitab_baru": "Hari kurban (10 Dzulhijjah) waktu dhuha di atas bighal, ditambah khutbah pertengahan Tasyriq (hari Ru'us) (hlm. 565–566)",
-    "data_lama": "Sehari sesudah Nahr (al-Waqidi, 3/1101 dan 3/1111; Thabaqat, 2/158) | Hari Nahr (Ibnu 'Umar, 2/165; Abu Bakrah, 2/167)"
+    "tentang": "Jumlah air untuk mengguyur beliau",
+    "kitab_baru": "Air 'dari manapun', tanpa jumlah (hlm. 569)",
+    "data_lama": "Tujuh qirbah air dari sumur-sumur yang berbeda; bejana milik Hafshah (Ibnu Hisyam, 2/649)"
    }
   ],
   "tak_terbaca": [
-   "hlm. 562: jumlah jamaah tertulis '124.000 atau 140.000' di OCR; angka kedua tidak dapat dipastikan dari OCR.",
-   "hlm. 562: OCR 'Al-Hujjun' dibaca al-Hajun.",
-   "hlm. 563–564: teks Arab al-Ma'idah: 3 rusak di OCR; terjemahan Indonesianya terbaca.",
-   "hlm. 566: catatan kaki 264 'Bab Hajjatun Nabi min Syarlu Kitabul Manasik, 81103-110' dibaca 'Syarhi … 8/103-110', tidak pasti; 'Kitabul Manasik, 21631' dibaca 2/631."
+   "hlm. 569: OCR menulis panas tubuh terlihat 'lewat urat-urat nadi di kepala'; dibaca sebagai panas terasa dari ikat kepala, tidak pasti. Ringkasan menulis secara umum.",
+   "hlm. 570: terjemahan wasiat Anshar 'Mereka adalah familiku dan aibku' kemungkinan maksudnya tempat kepercayaan; ditulis 'keluarga dan tempat kepercayaan'.",
+   "hlm. 570: rujukan 'Ibid, 1/546' tidak jelas merujuk ke kitab mana (catatan kaki sebelumnya Muwaththa')."
   ],
   "dikecualikan": [],
-  "catatan_pola": "Haji Wada' ditulis sebagai satu narasi tanpa subjudul, mengikuti urutan hari dan tempat (berangkat, Dzul Hulaifah, masuk Makkah, Tarwiyah, 'Arafah, Muzdalifah, hari kurban, Tasyriq, nafar, pulang) dengan tanggal dan waktu shalat sebagai penanda. Khutbah dikutip panjang dari riwayat hadits (al-Bukhari, Muslim, Abu Dawud, Ibnu Hisyam) dengan sumber di catatan kaki. Perbedaan riwayat hanya muncul sekali, di catatan kaki tanggal keberangkatan, dengan menyebut pilihan Ibnu Hajar dan riwayat lain."
+  "catatan_pola": "Bagian sakit terakhir disusun sebagai hitung mundur dengan subjudul hari (pekan terakhir, lima hari, empat hari, dua atau sehari, sehari sebelum wafat), sehingga setiap peristiwa diberi hari dan waktu shalat. Isinya sebagian besar kutipan sabda dan penuturan saksi ('Aisyah, Abu Sa'id), dengan sumber hadits (Muttafaq 'Alaih, al-Bukhari, Muwaththa', Misykatul Mashabih) di catatan kaki. Bila riwayat diam (wasiat ketiga), penulis menyebut beberapa kemungkinan tanpa memilih."
  },
  {
   "bab": 76,
@@ -825,312 +1098,6 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
   "catatan_pola": "Bagian sakit dituturkan berurutan dengan hadits-hadits shahih (Bukhari, Muslim) yang masing-masing diberi takhrij, dan al-Buthy beberapa kali mengoreksi takhrij Syaikh Nashiruddin yang melemahkan jalur tertentu padahal ada jalur shahih. 'Ibrahnya digabung dengan bagian wafat dan diberi nomor 1–5; butir 2–4 (ruqyah dan sihir, keutamaan Abu Bakar, larangan kubur sebagai masjid) bersumber dari kisah sakit. Gaya 'ibrah: fiqih dengan pendapat empat mazhab dan ijma' (an-Nawawi, Ibnu Hajar), dialog tanya-jawab untuk kemusykilan akidah tentang sihir, dan seruan persatuan dalam soal khilafah."
  },
  {
-  "bab": 76,
-  "kitab": "rahiq",
-  "halaman": "569–573",
-  "judul_dalam_kitab": [
-   {
-    "judul": "Permulaan Sakit",
-    "hlm": "569"
-   },
-   {
-    "judul": "Pekan Terakhir",
-    "hlm": "569"
-   },
-   {
-    "judul": "Lima Hari Sebelum Wafat",
-    "hlm": "569"
-   },
-   {
-    "judul": "Empat Hari Sebelum Wafat",
-    "hlm": "571"
-   },
-   {
-    "judul": "Dua Hari atau Sehari Sebelum Wafat",
-    "hlm": "572"
-   },
-   {
-    "judul": "Sehari Sebelum Wafat",
-    "hlm": "572"
-   }
-  ],
-  "ringkasan": [
-   {
-    "teks": "Pada Senin, 29 Shafar 11 H, Rasulullah ﷺ menghadiri pengurusan jenazah di Baqi'. Di perjalanan pulang beliau merasakan pusing dan suhu tubuhnya naik tinggi hingga panasnya terasa oleh orang-orang dari ikat kepala beliau.",
-    "hlm": "569"
-   },
-   {
-    "teks": "Beliau sakit selama 13 atau 14 hari, dan selama 11 hari dari masa itu tetap mengimami shalat bersama orang-orang.",
-    "hlm": "569"
-   },
-   {
-    "teks": "Ketika sakit makin berat, beliau berulang kali menanyakan di rumah siapa giliran beliau esok hari. Para istri memahami maksudnya dan memberi beliau kebebasan memilih; beliau pindah ke rumah 'Aisyah dipapah al-Fadhl bin 'Abbas dan 'Ali bin Abi Thalib, dan di sanalah beliau melewati pekan terakhir hidupnya.",
-    "hlm": "569"
-   },
-   {
-    "teks": "'Aisyah terus membacakan mu'awwidzat dan doa-doa yang ia hafal dari beliau, meniupkannya ke tubuh beliau, dan mengusapkan tangan beliau untuk mengharap berkah.",
-    "hlm": "569"
-   },
-   {
-    "teks": "Rabu, lima hari sebelum wafat, demam beliau makin tinggi. Beliau meminta diguyur air dari berbagai sumber agar dapat keluar menasihati orang; beliau didudukkan di bejana cucian dan diguyur sampai berkata, 'Cukup, cukup.'",
-    "hlm": "569"
-   },
-   {
-    "teks": "Dengan kepala terikat beliau duduk di mimbar dan bersabda bahwa Allah melaknat (dalam riwayat lain: memerangi) Yahudi dan Nasrani yang menjadikan kubur nabi-nabi mereka sebagai masjid, lalu melarang kubur beliau dijadikan berhala yang disembah.",
-    "hlm": "569–570"
-   },
-   {
-    "teks": "Beliau mempersilakan siapa pun yang pernah beliau pukul punggungnya atau beliau lukai kehormatannya untuk membalas. Sesudah shalat Zhuhur beliau kembali ke mimbar mengulang ucapan itu; seseorang menagih tiga dirham, dan beliau menyuruh al-Fadhl membayarnya.",
-    "hlm": "570"
-   },
-   {
-    "teks": "Beliau berwasiat tentang kaum Anshar: mereka keluarga dan tempat kepercayaan beliau, telah menunaikan kewajibannya, dan tersisa hak mereka. Dalam satu riwayat beliau menyebut manusia makin banyak sedangkan Anshar makin sedikit seperti garam dalam makanan, maka siapa yang memegang urusan hendaknya menerima yang baik dan memaafkan yang buruk dari mereka.",
-    "hlm": "570"
-   },
-   {
-    "teks": "Beliau bersabda tentang seorang hamba yang diberi pilihan antara kemewahan dunia sesuai kehendaknya dan apa yang ada di sisi Allah, lalu ia memilih yang di sisi Allah. Menurut Abu Sa'id al-Khudri, Abu Bakar menangis dan menebus beliau dengan ayah-ibunya; orang-orang heran, padahal hamba itu adalah Rasulullah ﷺ sendiri dan Abu Bakar yang paling memahaminya.",
-    "hlm": "570–571"
-   },
-   {
-    "teks": "Beliau bersabda bahwa orang yang paling banyak membantu beliau dengan pergaulan dan hartanya adalah Abu Bakar; seandainya beliau boleh mengambil kekasih selain Rabb-nya, tentu Abu Bakar, tetapi yang ada ialah persaudaraan Islam dan kasih sayang. Semua pintu yang menuju masjid ditutup kecuali pintu Abu Bakar.",
-    "hlm": "571"
-   },
-   {
-    "teks": "Kamis, empat hari sebelum wafat, beliau meminta orang mendekat agar beliau menuliskan sesuatu yang membuat mereka tidak tersesat sesudahnya. 'Umar bin al-Khaththab berkata beliau sedang berat sakitnya dan Kitab Allah sudah cukup; orang-orang di rumah berselisih, sebagian ingin mendekat agar beliau menulis, sebagian sependapat dengan 'Umar. Karena gaduh, beliau menyuruh mereka menyingkir.",
-    "hlm": "571"
-   },
-   {
-    "teks": "Hari itu beliau berwasiat tiga hal: mengeluarkan Yahudi, Nasrani, dan musyrikin dari Jazirah Arab; memperlakukan para utusan seperti yang biasa beliau lakukan; dan wasiat ketiga dilupakan perawi. Kitab menyebut kemungkinan yang ketiga: berpegang pada Al-Qur'an dan Sunnah, meneruskan pasukan Usamah, atau memperhatikan shalat dan hamba sahaya.",
-    "hlm": "571"
-   },
-   {
-    "teks": "Meski sakit berat, beliau tetap mengimami shalat lima waktu sampai hari Kamis itu; pada Maghrib beliau membaca surat al-Mursalat.",
-    "hlm": "571"
-   },
-   {
-    "teks": "Menjelang Isya sakit beliau makin berat. Menurut 'Aisyah, beliau menanyakan apakah orang sudah shalat, minta disediakan air di bejana, mandi, lalu pingsan ketika hendak berdiri; hal ini terulang tiga kali. Akhirnya beliau mengutus orang kepada Abu Bakar agar mengimami, dan sejak itu Abu Bakar mengimami 17 shalat semasa beliau masih hidup.",
-    "hlm": "571–572"
-   },
-   {
-    "teks": "'Aisyah tiga atau empat kali menyarankan agar beliau tidak menunjuk Abu Bakar saja supaya orang tidak merasa jemu kepadanya; beliau menolak, menyamakan mereka dengan perempuan dalam kisah Yusuf, dan menegaskan agar Abu Bakar menjadi imam.",
-    "hlm": "572"
-   },
-   {
-    "teks": "Sabtu atau Ahad beliau merasa lebih ringan dan keluar untuk shalat Zhuhur dipapah dua orang saat Abu Bakar sedang mengimami. Abu Bakar hendak mundur, tetapi beliau memberi isyarat agar tetap, lalu beliau didudukkan di sampingnya; Abu Bakar shalat mengikuti beliau dan mengeraskan takbir untuk orang-orang.",
-    "hlm": "572"
-   },
-   {
-    "teks": "Sehari sebelum wafat, hari Ahad, beliau memerdekakan para budak laki-lakinya, menyedekahkan tujuh dinar yang tersisa, dan memberikan senjatanya kepada kaum Muslimin. Malam itu 'Aisyah meminjam minyak lampu dari pembantunya, sedangkan baju besi beliau tergadai pada seorang Yahudi seharga 30 sha' gandum.",
-    "hlm": "572"
-   }
-  ],
-  "pelajaran": [],
-  "rujukan_kitab": [
-   {
-    "hlm": "570",
-    "rujukan": "Muwaththa', Imam Malik, hlm. 65"
-   },
-   {
-    "hlm": "570",
-    "rujukan": "Ibid, 1/546"
-   },
-   {
-    "hlm": "571",
-    "rujukan": "Muttafaq 'Alaih. Lihat Misykatul Mashabih, 2/546"
-   },
-   {
-    "hlm": "571",
-    "rujukan": "Muttafaq 'Alaih, Shahih Al-Bukhari, 1/22, 429, 449; 2/628, Misykatul Mashabih, 2/548"
-   },
-   {
-    "hlm": "571",
-    "rujukan": "Diriwayatkan Al-Bukhari, dari Ummul Fadhl, bab sakitnya Nabi, 2/637"
-   }
-  ],
-  "beda_dengan_data_lama": [
-   {
-    "tentang": "Awal sakit",
-    "kitab_baru": "Senin, 29 Shafar 11 H, sepulang mengurus jenazah di Baqi' (hlm. 569)",
-    "data_lama": "Akhir Shafar atau awal Rabi'ul Awwal (Ibnu Hisyam, 2/642) | Rabu, 11 malam tersisa dari Shafar (Muhammad bin Qais, Thabaqat, 2/237) | Rabu, satu malam tersisa dari Shafar ('Ali, 2/237)"
-   },
-   {
-    "tentang": "Izin dirawat di rumah 'Aisyah",
-    "kitab_baru": "Beliau bertanya 'di mana giliranku besok', lalu para istri memahami maksudnya dan memberi beliau pilihan (hlm. 569)",
-    "data_lama": "Beliau meminta sendiri (Ibnu Hisyam, 2/643) | Fathimah yang menyampaikan (Thabaqat, 2/204) | Para istri menyerahkan giliran (2/206)"
-   },
-   {
-    "tentang": "Yang hendak dikeluarkan dari Jazirah Arab dalam wasiat hari Kamis",
-    "kitab_baru": "Yahudi, Nasrani, dan musyrikin (hlm. 571)",
-    "data_lama": "Keluarkan orang-orang musyrik dari Jazirah Arab (Thabaqat, 2/213)"
-   },
-   {
-    "tentang": "Siapa yang menolak permintaan alat tulis",
-    "kitab_baru": "'Umar berkata beliau berat sakitnya dan Kitab Allah sudah cukup; sebagian setuju dengan 'Umar (hlm. 571)",
-    "data_lama": "Orang-orang di rumah berselisih … 'apakah beliau mengigau?' (Ibnu 'Abbas, Thabaqat, 2/213); Jabir: 'Umar berbicara (2/213); 'Ali: ia diminta mengambil lembaran (2/214)"
-   },
-   {
-    "tentang": "Jumlah shalat yang diimami Abu Bakar dan imam lain",
-    "kitab_baru": "Abu Bakar mengimami 17 shalat semasa beliau hidup; tidak menyebut 'Umar (hlm. 572)",
-    "data_lama": "'Umar satu shalat (Ibnu Hisyam, 2/652) | Tidak disebut (Thabaqat, 2/191–192)"
-   },
-   {
-    "tentang": "Jumlah dinar yang disedekahkan",
-    "kitab_baru": "Tujuh dinar, sehari sebelum wafat (hari Ahad) (hlm. 572)",
-    "data_lama": "Enam dinar (Thabaqat, 2/209) | Lima sampai tujuh; tujuh atau sembilan (2/210) | Tujuh dinar, dikirim kepada 'Ali (Sahl, 2/210–211); delapan dirham (2/210)"
-   },
-   {
-    "tentang": "Jumlah air untuk mengguyur beliau",
-    "kitab_baru": "Air 'dari manapun', tanpa jumlah (hlm. 569)",
-    "data_lama": "Tujuh qirbah air dari sumur-sumur yang berbeda; bejana milik Hafshah (Ibnu Hisyam, 2/649)"
-   }
-  ],
-  "tak_terbaca": [
-   "hlm. 569: OCR menulis panas tubuh terlihat 'lewat urat-urat nadi di kepala'; dibaca sebagai panas terasa dari ikat kepala, tidak pasti. Ringkasan menulis secara umum.",
-   "hlm. 570: terjemahan wasiat Anshar 'Mereka adalah familiku dan aibku' kemungkinan maksudnya tempat kepercayaan; ditulis 'keluarga dan tempat kepercayaan'.",
-   "hlm. 570: rujukan 'Ibid, 1/546' tidak jelas merujuk ke kitab mana (catatan kaki sebelumnya Muwaththa')."
-  ],
-  "dikecualikan": [],
-  "catatan_pola": "Bagian sakit terakhir disusun sebagai hitung mundur dengan subjudul hari (pekan terakhir, lima hari, empat hari, dua atau sehari, sehari sebelum wafat), sehingga setiap peristiwa diberi hari dan waktu shalat. Isinya sebagian besar kutipan sabda dan penuturan saksi ('Aisyah, Abu Sa'id), dengan sumber hadits (Muttafaq 'Alaih, al-Bukhari, Muwaththa', Misykatul Mashabih) di catatan kaki. Bila riwayat diam (wasiat ketiga), penulis menyebut beberapa kemungkinan tanpa memilih."
- },
- {
-  "bab": 77,
-  "kitab": "buthy",
-  "halaman": "450–sekitar 454, 462–463",
-  "judul_dalam_kitab": [
-   {
-    "judul": "Rasulullah dan Sakratul Maut",
-    "hlm": "450"
-   },
-   {
-    "judul": "Beberapa 'Ibrah",
-    "hlm": "452"
-   },
-   {
-    "judul": "5. Perasaan Nabi ﷺ ketika Menghadapi Sakaratul Maut",
-    "hlm": "462"
-   }
-  ],
-  "ringkasan": [
-   {
-    "teks": "Al-Buthy membuka dengan menegaskan sakaratul maut adalah ketentuan Allah bagi semua hamba (QS az-Zumar: 30).",
-    "hlm": "450"
-   },
-   {
-    "teks": "Pada fajar hari Senin 12 Rabi'ul Awwal tahun 11 H, ketika orang-orang shalat di belakang Abu Bakar, tirai kamar 'Aisyah tersingkap dan Rasulullah ﷺ tampak tersenyum memandang mereka yang berbaris. Abu Bakar mundur memberi tempat, dan kaum Muslimin hampir keluar dari shaf karena gembira, tetapi beliau memberi isyarat agar mereka melanjutkan shalat, lalu masuk kembali dan menurunkan tirai.",
-    "hlm": "450"
-   },
-   {
-    "teks": "Mengira beliau sembuh, orang-orang meninggalkan masjid seusai shalat, padahal itu pandangan perpisahan. Beliau berbaring dengan kepala bersandar di dada 'Aisyah; di hadapan beliau ada bejana air, beliau mengusapkannya ke wajah sambil mengucapkan bahwa tiada ilah selain Allah dan kematian itu memiliki sakarat.",
-    "hlm": "450"
-   },
-   {
-    "teks": "Fathimah berucap alangkah berat penderitaan ayahnya, dan beliau menjawab setelah hari itu ayahnya tidak akan menderita lagi.",
-    "hlm": "451"
-   },
-   {
-    "teks": "'Aisyah: Allah menghimpun ludahnya dan ludah beliau saat menjelang wafat. 'Abdurrahman masuk membawa siwak; beliau terus memandanginya, maka 'Aisyah menawarkan dan, atas isyarat beliau, melunakkan siwak yang keras itu lalu memberikannya.",
-    "hlm": "451"
-   },
-   {
-    "teks": "Beliau memasukkan tangan ke bejana air, mengusap wajah sambil mengulang ucapan tentang sakaratul maut, lalu mengangkat tangan sambil berucap 'Fir-Rafiqil A'la' sampai wafat dan tangannya terkulai.",
-    "hlm": "451"
-   },
-   {
-    "teks": "Berita wafat tersebar. Abu Bakar datang berkuda dari tempat tinggalnya di as-Sunh, ke sana ia pergi karena mengira beliau sudah sehat. Tanpa berbicara kepada siapa pun ia masuk ke rumah 'Aisyah, menyingkap wajah beliau yang ditutup kain burdah Yaman, mendekap dan menciumnya sambil menangis, dan berkata Allah tidak akan mengumpulkan dua kematian pada beliau; kematian yang ditetapkan telah beliau jalani.",
-    "hlm": "451"
-   },
-   {
-    "teks": "Saat itu 'Umar berbicara kepada orang-orang bahwa Rasulullah ﷺ tidak wafat, tetapi pergi menemui Rabbnya seperti Musa bin 'Imran, dan tidak akan wafat sampai kaum munafik binasa. Abu Bakar memintanya diam, tetapi ia terus berbicara; maka Abu Bakar berbicara kepada orang-orang, yang lalu berpaling kepadanya: siapa menyembah Muhammad, Muhammad telah wafat; siapa menyembah Allah, Allah Mahahidup dan tidak mati. Ia membacakan QS Ali 'Imran: 144.",
-    "hlm": "451–452"
-   },
-   {
-    "teks": "Seolah-olah mereka belum tahu ayat itu diturunkan, sehingga semua yang mendengar ikut membacanya. 'Umar berkata setelah mendengar Abu Bakar membacanya, kedua kakinya lemas hingga ia terduduk ke tanah.",
-    "hlm": "452"
-   },
-   {
-    "teks": "Para perawi dan ahli ilmu sepakat beliau wafat pada usia 63 tahun: 40 tahun sebelum diangkat menjadi rasul, 13 tahun berdakwah di Makkah, dan 10 tahun di Madinah. Wafatnya pada awal tahun 11 H.",
-    "hlm": "452"
-   }
-  ],
-  "pelajaran": [
-   {
-    "teks": "Bagian akhir sirah mengungkap hakikat terbesar kehidupan: hanya Allah yang kekal, tidak ada yang dapat menolak keputusan-Nya; kematian dan sakaratul maut adalah cara Allah menundukkan seluruh penghuni dunia, penguasa maupun rakyat, rasul maupun orang biasa.",
-    "hlm": "452",
-    "tema": [
-     "akidah"
-    ]
-   },
-   {
-    "teks": "Banyak orang tertipu oleh kekuatan, ilmu, atau penemuan yang dicapainya, lalu tiba-tiba dihempaskan oleh kematian ke hadapan Allah sebagai hamba. Seluruh ilmu dan teknologi modern tidak akan mampu menolak kematian; bila tidak mampu, hendaknya mereka merenungkan kubur yang menanti.",
-    "hlm": "sekitar 453",
-    "tema": [
-     "akidah"
-    ]
-   },
-   {
-    "teks": "Mudah bagi Allah membebaskan Rasul-Nya dari sakaratul maut, tetapi hikmah-Nya menghendaki ketentuan itu berlaku bagi semua, betapapun tinggi kedudukannya, agar manusia hidup dalam tauhid dan sadar bahwa semuanya akan datang kepada Allah sebagai hamba. Tidak ada orang yang boleh merasa tidak perlu banyak mengingat kematian setelah kekasih Allah pun tidak luput darinya (QS az-Zumar: 30; QS al-Anbiya': 34–35).",
-    "hlm": "sekitar 453–454",
-    "tema": [
-     "akidah"
-    ]
-   },
-   {
-    "teks": "Dengan demikian, di akhir sirah kita berhadapan dengan dua hakikat penopang iman: tauhidullah dan ubudiyah yang menyeluruh, yang telah difitrahkan Allah pada semua manusia.",
-    "hlm": "454",
-    "tema": [
-     "akidah"
-    ]
-   },
-   {
-    "teks": "Perasaan beliau menjelang sakaratul maut: ketika kaum Muslimin shalat subuh hari Senin dan beliau muncul dari balik tirai sambil tersenyum, pikiran beliau terpusat sepenuhnya pada umatnya dan nasib mereka sepeninggal beliau. Senyum itu ungkapan cinta, doa, dan perhatian; pemandangan sahabat yang khusyuk menenangkan hati beliau bahwa kebenaran yang disampaikan telah diterima, sampai pemandangan itu mengalahkan derita sakaratul maut yang mulai menjalar.",
-    "hlm": "462",
-    "tema": [
-     "akhlak"
-    ]
-   },
-   {
-    "teks": "Pandangan terakhir itu diharapkan menjadi saksi antara mereka dan Allah serta penyambung menuju pertemuan di telaga. Hikmah Allah menghendaki pandangan terakhir beliau adalah kepada orang yang shalat, sehingga shalat menjadi pesan terakhir beliau; al-Buthy menutup dengan seruan kepada pembaca: shalat, shalat.",
-    "hlm": "462–463",
-    "tema": [
-     "akhlak",
-     "ibadah"
-    ]
-   }
-  ],
-  "rujukan_kitab": [
-   {
-    "hlm": "450",
-    "rujukan": "332) Muttafaq 'alaih"
-   },
-   {
-    "hlm": "450",
-    "rujukan": "333) Diriwayatkan oleh Bukhari di dalam bab Sakitnya Rasulullah ﷺ dan wafatnya, dan di dalam bab Sakratul Maut dari Kitab ar-Riqaq, 7/192. Tirmidzi, Nasa'i dan Ahmad juga meriwayatkannya dengan jalan lain dan dengan lafazh: 'Ya Allah, bantulah aku menghadapi sakaratul maut'. Syaikh Nashiruddin menilainya lemah (diriwayatkan Tirmidzi dan lainnya dari jalan Musa bin Sarias (seperti terbaca) dari … 'Aisyah); menurut al-Buthy ia lemah dengan lafazh itu saja, sedangkan asal hadits diriwayatkan Bukhari dengan jalan shahih"
-   },
-   {
-    "hlm": "451",
-    "rujukan": "334) Diriwayatkan oleh Bukhari"
-   },
-   {
-    "hlm": "451",
-    "rujukan": "335) Diriwayatkan oleh Bukhari dan Muslim, lafazh ini bagi Bukhari"
-   },
-   {
-    "hlm": "451",
-    "rujukan": "336) Diriwayatkan oleh Bukhari"
-   },
-   {
-    "hlm": "452",
-    "rujukan": "337) Diriwayatkan oleh Ibnu Ishaq dan lainnya, sebagaimana Bukhari juga meriwayatkannya dengan sedikit perbedaan lafazh"
-   }
-  ],
-  "beda_dengan_data_lama": [],
-  "tak_terbaca": [
-   "hlm. 450: nama perawi dalam catatan kaki 333 terbaca 'Musa bin Sarias bin Muhammad', tidak pasti."
-  ],
-  "dikecualikan": [],
-  "catatan_pola": "Detik-detik wafat dituturkan dari hadits-hadits Bukhari dan Muslim secara berurutan (subuh terakhir, sakaratul maut, siwak, ucapan terakhir, sikap 'Umar dan pidato Abu Bakar), lalu ditutup dengan kesepakatan tentang usia beliau. 'Ibrahnya dibuka dengan renungan teologis panjang tentang kematian, tauhid, dan ubudiyah, dengan nada menggugah dan sindiran terhadap kesombongan ilmu modern, kemudian butir kelima yang menafsirkan senyum terakhir beliau secara emosional dan diakhiri seruan langsung kepada pembaca tentang shalat."
- },
- {
   "bab": 77,
   "kitab": "rahiq",
   "halaman": "573–576",
@@ -1272,6 +1239,322 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
   "catatan_pola": "Kitab menuturkan hari wafat secara kronologis dari Subuh sampai dhuha, hampir seluruhnya lewat penuturan saksi (Anas, Fathimah, 'Aisyah, Ibnu 'Abbas, Ibnul Musayyab) dalam bentuk kutipan langsung. Tanggal, waktu, dan usia ditetapkan dalam satu kalimat tanpa menampilkan riwayat lain. Sikap 'Umar dan Abu Bakar diberi subjudul tersendiri untuk mengontraskan keduanya, dengan satu rujukan Ibnu Hisyam di catatan kaki."
  },
  {
+  "bab": 77,
+  "kitab": "buthy",
+  "halaman": "450–sekitar 454, 462–463",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Rasulullah dan Sakratul Maut",
+    "hlm": "450"
+   },
+   {
+    "judul": "Beberapa 'Ibrah",
+    "hlm": "452"
+   },
+   {
+    "judul": "5. Perasaan Nabi ﷺ ketika Menghadapi Sakaratul Maut",
+    "hlm": "462"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Al-Buthy membuka dengan menegaskan sakaratul maut adalah ketentuan Allah bagi semua hamba (QS az-Zumar: 30).",
+    "hlm": "450"
+   },
+   {
+    "teks": "Pada fajar hari Senin 12 Rabi'ul Awwal tahun 11 H, ketika orang-orang shalat di belakang Abu Bakar, tirai kamar 'Aisyah tersingkap dan Rasulullah ﷺ tampak tersenyum memandang mereka yang berbaris. Abu Bakar mundur memberi tempat, dan kaum Muslimin hampir keluar dari shaf karena gembira, tetapi beliau memberi isyarat agar mereka melanjutkan shalat, lalu masuk kembali dan menurunkan tirai.",
+    "hlm": "450"
+   },
+   {
+    "teks": "Mengira beliau sembuh, orang-orang meninggalkan masjid seusai shalat, padahal itu pandangan perpisahan. Beliau berbaring dengan kepala bersandar di dada 'Aisyah; di hadapan beliau ada bejana air, beliau mengusapkannya ke wajah sambil mengucapkan bahwa tiada ilah selain Allah dan kematian itu memiliki sakarat.",
+    "hlm": "450"
+   },
+   {
+    "teks": "Fathimah berucap alangkah berat penderitaan ayahnya, dan beliau menjawab setelah hari itu ayahnya tidak akan menderita lagi.",
+    "hlm": "451"
+   },
+   {
+    "teks": "'Aisyah: Allah menghimpun ludahnya dan ludah beliau saat menjelang wafat. 'Abdurrahman masuk membawa siwak; beliau terus memandanginya, maka 'Aisyah menawarkan dan, atas isyarat beliau, melunakkan siwak yang keras itu lalu memberikannya.",
+    "hlm": "451"
+   },
+   {
+    "teks": "Beliau memasukkan tangan ke bejana air, mengusap wajah sambil mengulang ucapan tentang sakaratul maut, lalu mengangkat tangan sambil berucap 'Fir-Rafiqil A'la' sampai wafat dan tangannya terkulai.",
+    "hlm": "451"
+   },
+   {
+    "teks": "Berita wafat tersebar. Abu Bakar datang berkuda dari tempat tinggalnya di as-Sunh, ke sana ia pergi karena mengira beliau sudah sehat. Tanpa berbicara kepada siapa pun ia masuk ke rumah 'Aisyah, menyingkap wajah beliau yang ditutup kain burdah Yaman, mendekap dan menciumnya sambil menangis, dan berkata Allah tidak akan mengumpulkan dua kematian pada beliau; kematian yang ditetapkan telah beliau jalani.",
+    "hlm": "451"
+   },
+   {
+    "teks": "Saat itu 'Umar berbicara kepada orang-orang bahwa Rasulullah ﷺ tidak wafat, tetapi pergi menemui Rabbnya seperti Musa bin 'Imran, dan tidak akan wafat sampai kaum munafik binasa. Abu Bakar memintanya diam, tetapi ia terus berbicara; maka Abu Bakar berbicara kepada orang-orang, yang lalu berpaling kepadanya: siapa menyembah Muhammad, Muhammad telah wafat; siapa menyembah Allah, Allah Mahahidup dan tidak mati. Ia membacakan QS Ali 'Imran: 144.",
+    "hlm": "451–452"
+   },
+   {
+    "teks": "Seolah-olah mereka belum tahu ayat itu diturunkan, sehingga semua yang mendengar ikut membacanya. 'Umar berkata setelah mendengar Abu Bakar membacanya, kedua kakinya lemas hingga ia terduduk ke tanah.",
+    "hlm": "452"
+   },
+   {
+    "teks": "Para perawi dan ahli ilmu sepakat beliau wafat pada usia 63 tahun: 40 tahun sebelum diangkat menjadi rasul, 13 tahun berdakwah di Makkah, dan 10 tahun di Madinah. Wafatnya pada awal tahun 11 H.",
+    "hlm": "452"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Bagian akhir sirah mengungkap hakikat terbesar kehidupan: hanya Allah yang kekal, tidak ada yang dapat menolak keputusan-Nya; kematian dan sakaratul maut adalah cara Allah menundukkan seluruh penghuni dunia, penguasa maupun rakyat, rasul maupun orang biasa.",
+    "hlm": "452",
+    "tema": [
+     "akidah"
+    ]
+   },
+   {
+    "teks": "Banyak orang tertipu oleh kekuatan, ilmu, atau penemuan yang dicapainya, lalu tiba-tiba dihempaskan oleh kematian ke hadapan Allah sebagai hamba. Seluruh ilmu dan teknologi modern tidak akan mampu menolak kematian; bila tidak mampu, hendaknya mereka merenungkan kubur yang menanti.",
+    "hlm": "sekitar 453",
+    "tema": [
+     "akidah"
+    ]
+   },
+   {
+    "teks": "Mudah bagi Allah membebaskan Rasul-Nya dari sakaratul maut, tetapi hikmah-Nya menghendaki ketentuan itu berlaku bagi semua, betapapun tinggi kedudukannya, agar manusia hidup dalam tauhid dan sadar bahwa semuanya akan datang kepada Allah sebagai hamba. Tidak ada orang yang boleh merasa tidak perlu banyak mengingat kematian setelah kekasih Allah pun tidak luput darinya (QS az-Zumar: 30; QS al-Anbiya': 34–35).",
+    "hlm": "sekitar 453–454",
+    "tema": [
+     "akidah"
+    ]
+   },
+   {
+    "teks": "Dengan demikian, di akhir sirah kita berhadapan dengan dua hakikat penopang iman: tauhidullah dan ubudiyah yang menyeluruh, yang telah difitrahkan Allah pada semua manusia.",
+    "hlm": "454",
+    "tema": [
+     "akidah"
+    ]
+   },
+   {
+    "teks": "Perasaan beliau menjelang sakaratul maut: ketika kaum Muslimin shalat subuh hari Senin dan beliau muncul dari balik tirai sambil tersenyum, pikiran beliau terpusat sepenuhnya pada umatnya dan nasib mereka sepeninggal beliau. Senyum itu ungkapan cinta, doa, dan perhatian; pemandangan sahabat yang khusyuk menenangkan hati beliau bahwa kebenaran yang disampaikan telah diterima, sampai pemandangan itu mengalahkan derita sakaratul maut yang mulai menjalar.",
+    "hlm": "462",
+    "tema": [
+     "akhlak"
+    ]
+   },
+   {
+    "teks": "Pandangan terakhir itu diharapkan menjadi saksi antara mereka dan Allah serta penyambung menuju pertemuan di telaga. Hikmah Allah menghendaki pandangan terakhir beliau adalah kepada orang yang shalat, sehingga shalat menjadi pesan terakhir beliau; al-Buthy menutup dengan seruan kepada pembaca: shalat, shalat.",
+    "hlm": "462–463",
+    "tema": [
+     "akhlak",
+     "ibadah"
+    ]
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "450",
+    "rujukan": "332) Muttafaq 'alaih"
+   },
+   {
+    "hlm": "450",
+    "rujukan": "333) Diriwayatkan oleh Bukhari di dalam bab Sakitnya Rasulullah ﷺ dan wafatnya, dan di dalam bab Sakratul Maut dari Kitab ar-Riqaq, 7/192. Tirmidzi, Nasa'i dan Ahmad juga meriwayatkannya dengan jalan lain dan dengan lafazh: 'Ya Allah, bantulah aku menghadapi sakaratul maut'. Syaikh Nashiruddin menilainya lemah (diriwayatkan Tirmidzi dan lainnya dari jalan Musa bin Sarias (seperti terbaca) dari … 'Aisyah); menurut al-Buthy ia lemah dengan lafazh itu saja, sedangkan asal hadits diriwayatkan Bukhari dengan jalan shahih"
+   },
+   {
+    "hlm": "451",
+    "rujukan": "334) Diriwayatkan oleh Bukhari"
+   },
+   {
+    "hlm": "451",
+    "rujukan": "335) Diriwayatkan oleh Bukhari dan Muslim, lafazh ini bagi Bukhari"
+   },
+   {
+    "hlm": "451",
+    "rujukan": "336) Diriwayatkan oleh Bukhari"
+   },
+   {
+    "hlm": "452",
+    "rujukan": "337) Diriwayatkan oleh Ibnu Ishaq dan lainnya, sebagaimana Bukhari juga meriwayatkannya dengan sedikit perbedaan lafazh"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 450: nama perawi dalam catatan kaki 333 terbaca 'Musa bin Sarias bin Muhammad', tidak pasti."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Detik-detik wafat dituturkan dari hadits-hadits Bukhari dan Muslim secara berurutan (subuh terakhir, sakaratul maut, siwak, ucapan terakhir, sikap 'Umar dan pidato Abu Bakar), lalu ditutup dengan kesepakatan tentang usia beliau. 'Ibrahnya dibuka dengan renungan teologis panjang tentang kematian, tauhid, dan ubudiyah, dengan nada menggugah dan sindiran terhadap kesombongan ilmu modern, kemudian butir kelima yang menafsirkan senyum terakhir beliau secara emosional dan diakhiri seruan langsung kepada pembaca tentang shalat."
+ },
+ {
+  "bab": 77,
+  "kitab": "ghadban",
+  "halaman": "3/202–3/206",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Ciri kedelapan belas: menuju ar-Rafiq al-A'la setelah sempurnanya nikmat",
+    "hlm": "3/202"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Penulis menjelaskan bahwa wafatnya Rasulullah ﷺ termasuk ciri tahap ini, karena wafat yang disusul berdirinya negara khilafah menunjukkan bahwa manhaj gerakan ini tidak khusus bagi kenabian, melainkan bagi umat.",
+    "hlm": "3/202"
+   },
+   {
+    "teks": "Ibnu Ishaq meriwayatkan dari 'Aisyah: hari itu beliau kembali dari masjid dan berbaring di pangkuannya. Seorang dari keluarga Abu Bakr masuk membawa siwak hijau; 'Aisyah melihat beliau menginginkannya, lalu mengunyahnya sampai lembut dan memberikannya, dan beliau bersiwak dengan sungguh-sungguh. Kemudian beliau terasa berat di pangkuannya, pandangan beliau terangkat sambil mengucapkan ar-Rafiq al-A'la di surga, dan 'Aisyah berkata beliau telah diberi pilihan lalu memilih; beliau pun wafat.",
+    "hlm": "3/202"
+   },
+   {
+    "teks": "Dalam riwayat lain 'Aisyah menuturkan bahwa beliau wafat di antara dada dan lehernya, pada giliran harinya, dan ia tidak menzalimi seorang pun dalam hal itu. Ia meletakkan kepala beliau di atas bantal, lalu karena kebodohan dan mudanya usia, ia berdiri meratap bersama para perempuan dan memukul wajahnya.",
+    "hlm": "3/202"
+   },
+   {
+    "teks": "Ibnu Ishaq meriwayatkan dari Abu Hurairah: 'Umar berdiri berkata bahwa sebagian munafik mengira beliau wafat, padahal beliau pergi kepada Rabbnya seperti Musa yang meninggalkan kaumnya empat puluh malam lalu kembali, dan ia mengancam akan memotong tangan dan kaki orang-orang yang mengatakan beliau wafat.",
+    "hlm": "3/202"
+   },
+   {
+    "teks": "Abu Bakr datang, tidak menoleh kepada apa pun, masuk ke rumah 'Aisyah tempat beliau ditutupi kain hibarah, membuka wajah beliau dan menciumnya, lalu berkata bahwa kematian yang Allah tetapkan telah beliau rasakan dan tidak akan ada kematian lagi sesudahnya. Ia keluar, meminta 'Umar diam tetapi 'Umar menolak, lalu ia berbicara kepada orang banyak yang berpaling kepadanya: siapa yang menyembah Muhammad, Muhammad telah wafat; siapa yang menyembah Allah, Allah hidup tidak mati; kemudian ia membaca QS Ali 'Imran: 144.",
+    "hlm": "3/202–3/203"
+   },
+   {
+    "teks": "Seakan-akan orang-orang tidak tahu ayat itu sampai Abu Bakr membacanya, lalu ayat itu ada di mulut mereka semua. 'Umar berkata bahwa begitu mendengar Abu Bakr membacanya, kakinya lemas sampai jatuh ke tanah, dan ia tahu beliau telah wafat.",
+    "hlm": "3/203"
+   },
+   {
+    "teks": "Penulis menyebut wafat beliau sebagai ujian terbesar jamaah Muslim pertama. Pada ujian pertama di Uhud, yang paling berat adalah kabar terbunuhnya beliau, dan ketika itu turun QS Ali 'Imran: 144; kaum mukmin tidak menduga bahwa gelombang besar riddah kelak menjadi wujud nyata 'berbalik ke belakang' itu.",
+    "hlm": "3/204"
+   },
+   {
+    "teks": "Beratnya ujian ini terasa karena seorang Muslim tenang selama pemimpinnya adalah utusan Rabb semesta alam dan penghulu anak Adam; maka ketika suatu pagi mereka membuka mata dan beliau tidak lagi ada, itu perkara yang sangat besar. Karena itu 'Umar tidak sanggup menerimanya dan mengira beliau pergi bermunajat seperti Musa, sedangkan Abu Bakr melihat sendiri bahwa beliau telah wafat dan menghadapi orang banyak dengan kenyataan itu tanpa ragu.",
+    "hlm": "3/204"
+   },
+   {
+    "teks": "Penulis mengutip ucapan Ummu Aiman bahwa ia menangisi terputusnya wahyu dari langit, dan menyebut sebait syair bahwa orang-orang terdahulu tidak pernah kehilangan sosok seperti Muhammad ﷺ dan tidak akan ada yang serupa sampai kiamat.",
+    "hlm": "3/206"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Dengan dua kalimat 'siapa yang menyembah Muhammad... siapa yang menyembah Allah...', Abu Bakr meringkas seluruh Islam, karena Islam adalah ibadah kepada Allah, bukan kepada selain-Nya (penulis menautkannya dengan QS al-Ma'idah: 117). Ibadah kepada manusia berakhir dengan kematiannya, sedangkan ibadah kepada Allah tidak berakhir.",
+    "hlm": "3/204–3/205"
+   },
+   {
+    "teks": "Pengaruh pendidikan yang agung dan iman yang teguh tampak pada ujian terbesar: prinsip dipisahkan dari pemimpin, dan prinsip itulah yang tetap menjadi titik temu manusia. Ketika 'Umar tidak sanggup bertahan menghadapi kejutan, Abu Bakr menyelamatkan kaum Muslim dari fitnah besar, dan Islam tetap menjadi agama tauhid.",
+    "hlm": "3/205"
+   },
+   {
+    "teks": "Kesabaran ini justru datang dari Abu Bakr, sahabat dekat beliau sejak sebelum kenabian; perasaannya tidak membuatnya larut karena ia merasa tanggung jawab umat ada di pundaknya, sejak beliau menjadikannya pengganti dalam mengimami shalat.",
+    "hlm": "3/205"
+   },
+   {
+    "teks": "Tidak ada kepemimpinan di bumi yang berhak membuat kaum Muslim terfitnah, karena setiap orang dapat diambil dan ditolak ucapannya kecuali al-Mushthafa ﷺ yang menerima wahyu; tidak ada pemimpin yang boleh menguasai umat dengan dalih umat akan runtuh bila ia runtuh.",
+    "hlm": "3/205"
+   },
+   {
+    "teks": "Peran kepemimpinan tidak diingkari dan banyak umat runtuh bersama runtuhnya tokoh-tokohnya; tetapi umat Muslim, bila berada pada tingkat agama dan akidahnya, tidak boleh goyah karena jatuhnya kepemimpinan mana pun, baik karena syahid, mundur, maupun diberhentikan, sebab pelindungnya dari fitnah adalah Kitab Allah.",
+    "hlm": "3/205"
+   },
+   {
+    "teks": "Di sisi lain, para pemuda dakwah patut dimaklumi bila terguncang kehilangan pemimpin yang menjadi tumpuan harapan mereka; bila 'Umar terguncang ketika Rasulullah ﷺ wafat, siapa yang lebih besar daripada 'Umar sehingga tidak terguncang. Namun tidak ada perbandingan antara kehilangan pemimpin mana pun dan kehilangan Rasulullah ﷺ, karena para pemimpin bisa salah, sedangkan beliau adalah penghubung bumi dengan langit.",
+    "hlm": "3/205–3/206"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "3/202",
+    "rujukan": "Ibnu Ishaq, dari 'Aisyah dan dari Abu Hurairah (disebut dalam teks)"
+   },
+   {
+    "hlm": "3/204",
+    "rujukan": "QS Ali 'Imran: 144"
+   },
+   {
+    "hlm": "3/205",
+    "rujukan": "QS al-Ma'idah: 117 (catatan kaki)"
+   },
+   {
+    "hlm": "3/205",
+    "rujukan": "As-Sirah karya Ibnu Hisyam, 651 dan 656–658 (juz tidak disebut; catatan kaki tanpa nomor di akhir halaman)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 3/205: catatan kaki Ibnu Hisyam '651 dan 656–658' tanpa nomor rujukan dan tanpa juz; tidak jelas bagian teks mana yang dirujuknya (kemungkinan riwayat wafat dan Saqifah)."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Ciri kedelapan belas, ciri terakhir kitab, menyalin dua riwayat Ibnu Ishaq tentang saat wafat beliau, sikap 'Umar, dan khutbah Abu Bakr, lalu riwayat Saqifah, kemudian menarik pelajaran dari keduanya. Bagian wafat dan pelajarannya (hlm. 3/202–3/203 dan 3/204–3/206) ditaruh di bab 77; bagian Saqifah dan pelajarannya dipisah ke bab 80."
+ },
+ {
+  "bab": 78,
+  "kitab": "rahiq",
+  "halaman": "576–577",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Menangani dan Mengubur Jasad Rasulullah",
+    "hlm": "576"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Sebelum jasad beliau diurus, terjadi perbedaan pendapat tentang pengganti beliau; kaum Muhajirin dan Anshar berdialog dan berdebat di Saqifah Bani Sa'idah, lalu sepakat mengangkat Abu Bakar sebagai khalifah. Hal ini berlangsung sampai malam hari Senin.",
+    "hlm": "576"
+   },
+   {
+    "teks": "Orang-orang sibuk dengan persiapan sampai akhir malam menjelang Subuh, malam Selasa. Selama itu jasad beliau tetap di atas tempat tidur berselubung kain hitam; pintu rumah ditutup dan hanya keluarga yang boleh masuk.",
+    "hlm": "576"
+   },
+   {
+    "teks": "Pada hari Selasa keluarga memandikan jasad beliau tanpa melepas kain yang menyelubunginya. Yang memandikan: al-'Abbas, 'Ali, al-Fadhl dan Qutsam (dua putra al-'Abbas), Syuqran (pembantu Rasulullah ﷺ), Usamah bin Zaid, dan Aus bin Khauli.",
+    "hlm": "576"
+   },
+   {
+    "teks": "Pembagian tugas: al-'Abbas, al-Fadhl, dan Qutsam membalikkan jasad; Syuqran menuangkan air; 'Ali membersihkan; Aus menyandarkan jasad beliau ke dadanya.",
+    "hlm": "576"
+   },
+   {
+    "teks": "Jasad beliau dikafani dengan tiga helai kain putih dari katun, tanpa baju dan tanpa penutup kepala.",
+    "hlm": "576"
+   },
+   {
+    "teks": "Para sahabat berbeda pendapat tentang tempat kubur. Abu Bakar menyampaikan sabda beliau bahwa setiap nabi dikuburkan di tempat ia wafat. Abu Thalhah memindahkan tempat tidur beliau dan menggali liang lahad tepat di bawahnya.",
+    "hlm": "576–577"
+   },
+   {
+    "teks": "Orang masuk ke bilik bergiliran sepuluh-sepuluh untuk menshalati jenazah tanpa imam: pertama keluarga, lalu Muhajirin, lalu Anshar; sesudah kaum laki-laki, giliran kaum perempuan, lalu anak-anak.",
+    "hlm": "577"
+   },
+   {
+    "teks": "Semua itu berlangsung sehari penuh pada Selasa sampai malam Rabu. 'Aisyah berkata mereka baru tahu beliau dikuburkan ketika mendengar suara sekop di tengah malam Rabu. Untuk rinciannya kitab merujuk Shahih al-Bukhari, Bab Maradhun Nabi.",
+    "hlm": "577"
+   }
+  ],
+  "pelajaran": [],
+  "rujukan_kitab": [
+   {
+    "hlm": "577",
+    "rujukan": "Rincian saat kepulangan Rasulullah ﷺ ke pangkuan Kekasih yang Mahatinggi ini silahkan lihat di Shahih Al-Bukhari, Bab Maradhun Nabi ﷺ."
+   }
+  ],
+  "beda_dengan_data_lama": [
+   {
+    "tentang": "Peran para pemandi",
+    "kitab_baru": "Syuqran menuangkan air; 'Ali membersihkan; Aus bin Khauli menyandarkan jasad ke dadanya; Usamah disebut tanpa peran (hlm. 576)",
+    "data_lama": "'Ali menyandarkan beliau ke dadanya; al-'Abbas, al-Fadhl, dan Qutsam membalikkan; Usamah dan Syuqran menuangkan air; Aus bin Khauli meminta bagian dan diizinkan hadir (Ibnu Hisyam, 2/662)"
+   },
+   {
+    "tentang": "Kain penutup jasad sebelum dimandikan",
+    "kitab_baru": "Kain berwarna hitam (hlm. 575–576)",
+    "data_lama": "Senin | Wafat; jenazah ditutup kain hibarah (Thabaqat, 2/231)"
+   },
+   {
+    "tentang": "Kafan",
+    "kitab_baru": "Tiga helai kain putih katun tanpa baju dan penutup kepala; riwayat lain tidak disebut (hlm. 576)",
+    "data_lama": "Dua kain Shuhar dan satu burd hibarah (Ibnu Hisyam, 2/663; Thabaqat, 2/248) | Tiga kain putih Sahul tanpa baju dan serban ('Aisyah, Thabaqat, 2/245–246) | Dua raithah dan burd Najran (Ibnul Musayyab, 2/247); dua kain putih dan burd merah (Ibnu 'Abbas, 2/248); tiga burd Yaman tebal (2/248)"
+   },
+   {
+    "tentang": "Urutan yang menshalati",
+    "kitab_baru": "Bergiliran sepuluh orang: keluarga, Muhajirin, Anshar, lalu perempuan, lalu anak-anak (hlm. 577)",
+    "data_lama": "Lelaki, wanita, anak-anak (Ibnu Hisyam, 2/663; Thabaqat, 2/253–254) | Anak-anak sebelum wanita (Ibnu 'Abbas, 2/253)"
+   }
+  ],
+  "tak_terbaca": [
+   "hlm. 576: OCR menulis 'Syargan' dan 'Aus bin Khaili'; dibaca Syuqran dan Aus bin Khauli (sesuai ejaan data lama)."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Pengurusan jenazah dirangkum dalam satu subjudul, berurutan menurut waktu (Senin malam: Saqifah; Selasa: memandikan, mengafani, menentukan kubur, shalat; malam Rabu: penguburan). Penulis menyebut daftar nama beserta pembagian tugas secara padat, menyajikan satu versi tanpa riwayat pembanding, dan merujuk pembaca ke Shahih al-Bukhari untuk rincian."
+ },
+ {
   "bab": 78,
   "kitab": "buthy",
   "halaman": "464; 468–470",
@@ -1361,85 +1644,6 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Bagian ini adalah bab penutup kitab, ditulis sangat ringkas tanpa catatan kaki: pengurusan jenazah hanya beberapa kalimat, lalu penulis beralih ke ziarah. Bagian ziarah disusun seperti uraian fiqih: pernyataan hukum, empat dalil bernomor (Pertama sampai Keempat) dengan menyebut perawi hadits di dalam teks, lalu adab dan doa. Bab aplikasi tidak punya tempat khusus untuk ziarah, jadi bagian itu ditaruh di bab Pemakaman karena berkaitan dengan kubur beliau."
- },
- {
-  "bab": 78,
-  "kitab": "rahiq",
-  "halaman": "576–577",
-  "judul_dalam_kitab": [
-   {
-    "judul": "Menangani dan Mengubur Jasad Rasulullah",
-    "hlm": "576"
-   }
-  ],
-  "ringkasan": [
-   {
-    "teks": "Sebelum jasad beliau diurus, terjadi perbedaan pendapat tentang pengganti beliau; kaum Muhajirin dan Anshar berdialog dan berdebat di Saqifah Bani Sa'idah, lalu sepakat mengangkat Abu Bakar sebagai khalifah. Hal ini berlangsung sampai malam hari Senin.",
-    "hlm": "576"
-   },
-   {
-    "teks": "Orang-orang sibuk dengan persiapan sampai akhir malam menjelang Subuh, malam Selasa. Selama itu jasad beliau tetap di atas tempat tidur berselubung kain hitam; pintu rumah ditutup dan hanya keluarga yang boleh masuk.",
-    "hlm": "576"
-   },
-   {
-    "teks": "Pada hari Selasa keluarga memandikan jasad beliau tanpa melepas kain yang menyelubunginya. Yang memandikan: al-'Abbas, 'Ali, al-Fadhl dan Qutsam (dua putra al-'Abbas), Syuqran (pembantu Rasulullah ﷺ), Usamah bin Zaid, dan Aus bin Khauli.",
-    "hlm": "576"
-   },
-   {
-    "teks": "Pembagian tugas: al-'Abbas, al-Fadhl, dan Qutsam membalikkan jasad; Syuqran menuangkan air; 'Ali membersihkan; Aus menyandarkan jasad beliau ke dadanya.",
-    "hlm": "576"
-   },
-   {
-    "teks": "Jasad beliau dikafani dengan tiga helai kain putih dari katun, tanpa baju dan tanpa penutup kepala.",
-    "hlm": "576"
-   },
-   {
-    "teks": "Para sahabat berbeda pendapat tentang tempat kubur. Abu Bakar menyampaikan sabda beliau bahwa setiap nabi dikuburkan di tempat ia wafat. Abu Thalhah memindahkan tempat tidur beliau dan menggali liang lahad tepat di bawahnya.",
-    "hlm": "576–577"
-   },
-   {
-    "teks": "Orang masuk ke bilik bergiliran sepuluh-sepuluh untuk menshalati jenazah tanpa imam: pertama keluarga, lalu Muhajirin, lalu Anshar; sesudah kaum laki-laki, giliran kaum perempuan, lalu anak-anak.",
-    "hlm": "577"
-   },
-   {
-    "teks": "Semua itu berlangsung sehari penuh pada Selasa sampai malam Rabu. 'Aisyah berkata mereka baru tahu beliau dikuburkan ketika mendengar suara sekop di tengah malam Rabu. Untuk rinciannya kitab merujuk Shahih al-Bukhari, Bab Maradhun Nabi.",
-    "hlm": "577"
-   }
-  ],
-  "pelajaran": [],
-  "rujukan_kitab": [
-   {
-    "hlm": "577",
-    "rujukan": "Rincian saat kepulangan Rasulullah ﷺ ke pangkuan Kekasih yang Mahatinggi ini silahkan lihat di Shahih Al-Bukhari, Bab Maradhun Nabi ﷺ."
-   }
-  ],
-  "beda_dengan_data_lama": [
-   {
-    "tentang": "Peran para pemandi",
-    "kitab_baru": "Syuqran menuangkan air; 'Ali membersihkan; Aus bin Khauli menyandarkan jasad ke dadanya; Usamah disebut tanpa peran (hlm. 576)",
-    "data_lama": "'Ali menyandarkan beliau ke dadanya; al-'Abbas, al-Fadhl, dan Qutsam membalikkan; Usamah dan Syuqran menuangkan air; Aus bin Khauli meminta bagian dan diizinkan hadir (Ibnu Hisyam, 2/662)"
-   },
-   {
-    "tentang": "Kain penutup jasad sebelum dimandikan",
-    "kitab_baru": "Kain berwarna hitam (hlm. 575–576)",
-    "data_lama": "Senin | Wafat; jenazah ditutup kain hibarah (Thabaqat, 2/231)"
-   },
-   {
-    "tentang": "Kafan",
-    "kitab_baru": "Tiga helai kain putih katun tanpa baju dan penutup kepala; riwayat lain tidak disebut (hlm. 576)",
-    "data_lama": "Dua kain Shuhar dan satu burd hibarah (Ibnu Hisyam, 2/663; Thabaqat, 2/248) | Tiga kain putih Sahul tanpa baju dan serban ('Aisyah, Thabaqat, 2/245–246) | Dua raithah dan burd Najran (Ibnul Musayyab, 2/247); dua kain putih dan burd merah (Ibnu 'Abbas, 2/248); tiga burd Yaman tebal (2/248)"
-   },
-   {
-    "tentang": "Urutan yang menshalati",
-    "kitab_baru": "Bergiliran sepuluh orang: keluarga, Muhajirin, Anshar, lalu perempuan, lalu anak-anak (hlm. 577)",
-    "data_lama": "Lelaki, wanita, anak-anak (Ibnu Hisyam, 2/663; Thabaqat, 2/253–254) | Anak-anak sebelum wanita (Ibnu 'Abbas, 2/253)"
-   }
-  ],
-  "tak_terbaca": [
-   "hlm. 576: OCR menulis 'Syargan' dan 'Aus bin Khaili'; dibaca Syuqran dan Aus bin Khauli (sesuai ejaan data lama)."
-  ],
-  "dikecualikan": [],
-  "catatan_pola": "Pengurusan jenazah dirangkum dalam satu subjudul, berurutan menurut waktu (Senin malam: Saqifah; Selasa: memandikan, mengafani, menentukan kubur, shalat; malam Rabu: penguburan). Penulis menyebut daftar nama beserta pembagian tugas secara padat, menyajikan satu versi tanpa riwayat pembanding, dan merujuk pembaca ke Shahih al-Bukhari untuk rincian."
  },
  {
   "bab": 79,
@@ -2175,5 +2379,90 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-6"]=[
    "hlm. sekitar 497: ciri kulit lelaki Mesir pembunuh 'Utsman (riwayat Ibnu 'Asakir dari Kinanah) tidak dimasukkan karena OCR-nya meragukan."
   ],
   "catatan_pola": "Bagian Khulafa'ur Rasyidin (hlm. 471–513) berada di luar cakupan Bab 80 (Saqifah sampai Riddah): hanya ringkasan butir 1–7 dan pelajaran masa Abu Bakar yang sesuai cakupan bab, sedangkan wasiat kepada 'Umar, masa 'Umar, 'Utsman, dan 'Ali dimasukkan ke sini sesuai arahan karena tidak punya bab sendiri. Polanya tetap seperti bagian sirah: tiap khalifah satu subjudul, kisah ringkas yang disusun per tahun (masa 'Umar dan 'Utsman berupa daftar penaklukan tahunan) atau per peristiwa, lalu bagian \"Beberapa 'Ibrah\" bernomor Pertama sampai Kelima. Sumber hampir seluruhnya al-Bidayah wan Nihayah, Tarikh ath-Thabari, dan Tarikhul Khulafa' dalam catatan kaki, sedangkan Ibnu 'Asakir, al-Baihaqi, al-Bukhari, dan Ibnu Sa'ad disebut di dalam teks. Perbedaan riwayat disebut singkat (pertama atau terakhir membai'at 'Utsman; tempat wafat Khalid; tempat kubur 'Ali), dan 'ibrah-nya banyak berupa pembelaan terhadap para sahabat dan bantahan atas tuduhan penulis modern dan pandangan bahwa khilafah telah ditetapkan nash."
+ },
+ {
+  "bab": 80,
+  "kitab": "ghadban",
+  "halaman": "3/203–3/207",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Perkara Saqifah Bani Sa'idah",
+    "hlm": "3/203"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Ibnu Ishaq meriwayatkan dengan sanad sampai Ibnu 'Abbas dari 'Umar: ketika beliau wafat, Anshar berkumpul dengan para pemukanya di Saqifah Bani Sa'idah, 'Ali bin Abi Thalib, az-Zubair, dan yang bersama keduanya tidak bergabung, sedangkan Muhajirin berkumpul kepada Abu Bakr. Mereka berangkat menemui Anshar, bertemu dua orang saleh yang menyarankan agar mereka tidak mendekat dan memutuskan urusan sendiri, tetapi 'Umar bersikeras datang.",
+    "hlm": "3/203"
+   },
+   {
+    "teks": "Di Saqifah mereka mendapati Sa'd bin 'Ubadah berselimut karena sakit. Khatib Anshar memuji Allah lalu menyatakan bahwa merekalah Anshar Allah dan pasukan Islam, sedangkan Muhajirin adalah kelompok kecil dari mereka; 'Umar menangkap bahwa mereka ingin menyingkirkan Muhajirin dari urusan itu.",
+    "hlm": "3/203"
+   },
+   {
+    "teks": "'Umar telah menyiapkan ucapan, tetapi Abu Bakr memintanya tenang dan berbicara sendiri; menurut 'Umar, Abu Bakr menyampaikan semua yang ia siapkan atau lebih baik secara spontan. Abu Bakr mengakui keutamaan Anshar, menyatakan bahwa orang Arab hanya mengakui urusan ini bagi Quraisy yang paling tengah nasab dan negerinya, lalu menawarkan dua orang, 'Umar dan Abu 'Ubaidah bin al-Jarrah, untuk dibaiat salah satunya. 'Umar berkata ia lebih suka dipenggal daripada memimpin kaum yang di dalamnya ada Abu Bakr.",
+    "hlm": "3/203"
+   },
+   {
+    "teks": "Seorang Anshar mengusulkan satu amir dari Anshar dan satu dari Quraisy. Suara meninggi sampai 'Umar khawatir terjadi perselisihan, lalu ia meminta Abu Bakr mengulurkan tangan dan membaiatnya, disusul Muhajirin, kemudian Anshar.",
+    "hlm": "3/203–3/204"
+   },
+   {
+    "teks": "Dari Anas bin Malik: keesokan harinya Abu Bakr duduk di mimbar dan 'Umar berbicara lebih dahulu, menyatakan bahwa ucapannya kemarin bukan dari Kitab Allah dan bukan pesan dari beliau, tetapi ia mengira beliau akan terus mengatur urusan mereka. Allah telah meninggalkan Kitab-Nya bagi mereka dan menghimpun urusan mereka pada orang terbaik, sahabat beliau dan 'orang kedua dari dua orang' di gua; maka orang-orang membaiat Abu Bakr dengan baiat umum sesudah baiat Saqifah.",
+    "hlm": "3/204"
+   },
+   {
+    "teks": "Penulis menerangkan bahwa ketika beliau masih terbaring tertutup kain dan kabar berkumpulnya Anshar untuk memilih amir sampai ke rumah kenabian, Abu Bakr, 'Umar, dan Abu 'Ubaidah memilih pergi ke Saqifah. Wafat beliau menuntut kaum Muslim sepakat atas satu amir sebelum urusan pecah, karena Musailamah al-Hanafi di al-Yamamah dan al-Aswad al-'Ansi di Yaman telah murtad dan mengaku nabi.",
+    "hlm": "3/206"
+   },
+   {
+    "teks": "Argumen Anshar: negeri itu negeri mereka, beliau berlindung kepada mereka dan memilih mereka, dan Muhajirin mengikuti mereka. Argumen Muhajirin: beliau dari Quraisy dan orang Arab hanya tunduk kepada Quraisy sebagai penjaga Baitul Haram. Karena kedua argumen seimbang, muncul jalan kedua 'satu amir dari kami dan satu dari kalian', yang lebih ditolak Muhajirin karena dua pedang tidak berkumpul dalam satu sarung.",
+    "hlm": "3/206"
+   },
+   {
+    "teks": "Menurut penulis, Abu Bakr menjawab Anshar bahwa merekalah yang pertama menolong dan membantu, maka jangan menjadi yang pertama mengganti dan mengubah. Ucapan itu lebih tajam daripada pedang dan menyadarkan mereka: mereka penolong Allah dan Rasul-Nya ﷺ, maka mengapa tidak menjadi penolong khalifahnya.",
+    "hlm": "3/206"
+   },
+   {
+    "teks": "Mereka juga ingat wasiat beliau menjelang wafat agar Anshar diperlakukan baik, menerima yang baik dari mereka dan memaafkan yang salah, karena mereka telah menunaikan kewajiban dan tinggal hak mereka. Wasiat itu menandakan mereka akan selalu menjadi penolong, sebagaimana riwayat lain bahwa manusia bertambah banyak sedangkan Anshar makin sedikit seperti garam dalam makanan. Langkah ketiga adalah ajakan Abu Bakr membaiat salah satu dari dua orang, lalu baiat justru jatuh kepadanya: baiat khusus Muhajirin dan Anshar di Saqifah, kemudian baiat umum di masjid.",
+    "hlm": "3/206–3/207"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Bila perasaan yang berkuasa, para sahabat pertama seharusnya tinggal di sisi jasad beliau sampai dimandikan, dikafani, dan dimakamkan; tetapi ketika logika akidah yang mengendalikan perasaan, gambarannya berbeda: kesepakatan atas satu amir harus didahulukan sebelum urusan pecah.",
+    "hlm": "3/206"
+   },
+   {
+    "teks": "Mereka bergegas ke Saqifah sebelum Anshar memutuskan sendiri dan baiat terlanjur diikat, karena membatalkan baiat jauh lebih buruk dan pahit daripada mengikatnya sejak awal.",
+    "hlm": "3/206"
+   },
+   {
+    "teks": "Memilih pemimpin di antara orang-orang yang setara adalah perkara paling rumit, apalagi sesudah wafatnya pemimpin terbaik penduduk bumi; cepatnya pemilihan khalifah, tidak lebih dari beberapa jam sesudah wafat beliau, menunjukkan kekuatan, keselamatan, dan kepaduan barisan itu. Makin lemah dan tercerai-berai suatu barisan, makin sulit pemilihan pemimpinnya.",
+    "hlm": "3/207"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "3/203",
+    "rujukan": "Ibnu Ishaq, dari 'Abdullah bin Abi Bakr, dari Ibnu Syihab az-Zuhri, dari 'Abdullah bin 'Abdullah bin 'Utbah bin Mas'ud, dari Ibnu 'Abbas, dari 'Umar (disebut dalam teks)"
+   },
+   {
+    "hlm": "3/204",
+    "rujukan": "Riwayat Anas bin Malik tentang baiat umum (disebut dalam teks, tanpa halaman)"
+   },
+   {
+    "hlm": "3/205",
+    "rujukan": "As-Sirah karya Ibnu Hisyam, 651 dan 656–658 (juz tidak disebut)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 3/206: ucapan Abu Bakr kepada Anshar tentang 'yang pertama menolong, jangan yang pertama mengubah' disebut penulis tanpa sumber; tidak terdapat dalam riwayat Ibnu Ishaq yang ia salin di hlm. 3/203–3/204."
+  ],
+  "dikecualikan": [
+   "komentar penulis tentang sistem demokrasi masa kini dan tentang gerakan masa kini (pergantian kepemimpinan sesudah krisis), hlm. 3/207"
+  ],
+  "catatan_pola": "Riwayat Saqifah disalin dari Ibnu Ishaq (melalui 'Umar) dan riwayat baiat umum dari Anas, langsung sesudah riwayat wafat dalam ciri kedelapan belas. Pelajarannya diletakkan penulis sesudah pelajaran tentang wafat (hlm. 3/206–3/207) dan disusun sebagai 'langkah-langkah' menuju baiat. Bagian ini dipisahkan dari bab 77 dan ditaruh di bab 80."
  }
 ];

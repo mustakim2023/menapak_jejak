@@ -48,6 +48,107 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
   "catatan_pola": "Bab pembuka berupa uraian tematik tanpa kisah dan tanpa bagian \"Beberapa 'Ibrah\". Penulis menyusun tujuan kajian dalam daftar bernomor (lima sasaran) dan berdalil dengan satu ayat (al-Ahzab: 21); tidak ada catatan kaki rujukan di bagian ini."
  },
  {
+  "bab": 1,
+  "kitab": "ghadban",
+  "halaman": "1/7–1/16; 3/208–3/209",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Pengantar penelitian",
+    "hlm": "1/7"
+   },
+   {
+    "judul": "Apa yang kami maksud dengan manhaj haraki",
+    "hlm": "1/15"
+   },
+   {
+    "judul": "Penutup",
+    "hlm": "3/208"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Penulis menuturkan bahwa ia akrab dengan sirah sejak kecil, mengumpulkan hampir semua kitab dan sumbernya, dan bertahun-tahun menulis tentang bagian-bagiannya. Gagasan kitab ini muncul ketika ia merenungkan pertanyaan tentang tahap-tahap gerak dakwah dan sarana yang sesuai untuk tiap tahap.",
+    "hlm": "1/7–1/8"
+   },
+   {
+    "teks": "Menurutnya, jawaban atas pertanyaan itu hanya dapat diperoleh dengan mempelajari sirah secara jelas: memilah tahap-tahapnya yang berurutan dan ciri setiap tahap, karena sirah adalah penerapan nyata ajaran Islam.",
+    "hlm": "1/9"
+   },
+   {
+    "teks": "Penulis mengibaratkan pembaca sirah tanpa peta tahapan seperti orang yang tersesat di kota besar tanpa melihat denahnya. Ia ingin agar setiap rincian sirah ditempatkan pada tahapnya sehingga ciri tahap itu tidak hilang di antara rincian yang berserakan.",
+    "hlm": "1/11–1/12"
+   },
+   {
+    "teks": "Penulis memohon maaf lebih dahulu atas kemungkinan salah paham, terutama dalam perbandingan yang ia buat, dan berharap ada penulis sesudahnya yang memperdalam garis-garis tahapan ini.",
+    "hlm": "1/13"
+   },
+   {
+    "teks": "Yang dimaksud manhaj haraki ialah langkah-langkah bertahap yang ditempuh Nabi ﷺ sejak diutus sampai wafat. Mengikuti langkah itu dipandang sebagai ibadah, berdasar al-Ahzab ayat 21, sekaligus penerang jalan bagi gerakan dakwah.",
+    "hlm": "1/15"
+   },
+   {
+    "teks": "Penulis membagi sirah menjadi lima tahap: (1) dakwah rahasia dan organisasi rahasia, sejak diutus sampai turun asy-Syu'ara ayat 214; (2) dakwah terang-terangan dengan organisasi tetap rahasia, berakhir pada tahun kesepuluh kenabian; (3) upaya mendirikan negara, berakhir awal tahun pertama Hijriah; (4) pengukuhan negara, berakhir dengan Perjanjian Hudaibiyah; (5) penyebaran dakwah ke seluruh negeri, berakhir dengan wafatnya Rasulullah ﷺ. Akhir setiap tahap adalah awal tahap berikutnya.",
+    "hlm": "1/16"
+   },
+   {
+    "teks": "Ciri-ciri manhaj ini dalam dua periode dan tahap-tahapnya diambil dari kenyataan setiap tahap, dan mata rantainya saling terkait sehingga pada akhirnya membentuk satu kesatuan utuh yang menggambarkan hakikat tahap itu.",
+    "hlm": "3/208"
+   },
+   {
+    "teks": "Sebagian ciri bisa berulang dari satu tahap ke tahap lain; pengulangan itu menandakan ciri tersebut bersifat tetap, melampaui satu tahap, dan menjadi pokok di seluruh atau sebagian besar perjalanan.",
+    "hlm": "3/208"
+   },
+   {
+    "teks": "Tujuan penyajian manhaj ini adalah agar gerakan Islam masa kini memiliki pedoman kerja dan menyusun rencananya mengikuti langkah-langkahnya. Namun itu tidak berarti tahap-tahap gerakan masa kini harus sama persis dengan tahap-tahap dalam sirah; yang dimaksud umumnya keserupaan dan kedekatan, karena keadaan, orang, dan hal-ihwal berbeda.",
+    "hlm": "3/208"
+   },
+   {
+    "teks": "Harapan terbesar penulis adalah agar para dai mampu membedakan dasar-dasar yang tetap dari langkah-langkah bertahap, dan tidak menempatkan hukum tahap sempurnanya agama dan kemenangan Islam di tempat hukum tahap rahasia; bila mereka memilih keserupaan yang tepat dari tahap yang sesuai, tujuan manhaj ini tercapai.",
+    "hlm": "3/208"
+   },
+   {
+    "teks": "Penulis menegaskan bahwa ciri dan hukum yang ia simpulkan bersifat dugaan, kadang diwarnai pandangan pribadi dan dorongan perasaan, sehingga ia bisa keliru dalam diagnosis, kesimpulan, atau penilaian. Ia mengajak para pengelola gerakan Islam menguji pengalaman ini dan memberinya masukan agar kesalahan dapat diperbaiki melalui dialog.",
+    "hlm": "3/208–3/209"
+   },
+   {
+    "teks": "Kitab ditutup dengan doa agar amal ini diterima dan ikhlas, harapan memperoleh syafaat Nabi ﷺ dan doa dari pembaca, serta doa penutup surat al-Baqarah.",
+    "hlm": "3/209"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Lama waktu suatu tahap berkaitan dengan takdir Allah dan sunnah-Nya dalam memberi kemenangan, sedangkan urutan tahap dan cirinya patut diteladani karena kaum muslimin diperintah meneladani Rasulullah ﷺ (al-Ahzab ayat 21).",
+    "hlm": "1/10"
+   },
+   {
+    "teks": "Rincian sirah hanya dipahami utuh bila ditempatkan pada tahapnya; tanpa itu, ciri tiap tahap hilang dalam rincian yang berserakan.",
+    "hlm": "1/12"
+   },
+   {
+    "teks": "Langkah-langkah Nabi ﷺ dalam berdakwah dibimbing oleh Allah, bukan sekadar reaksi terhadap keadaan yang datang tiba-tiba.",
+    "hlm": "1/15"
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "1/8",
+    "rujukan": "Sayyid Quthb, Ma'alim fith-Thariq, hlm. 58 (dikutip penulis)"
+   },
+   {
+    "hlm": "1/12",
+    "rujukan": "al-Khalidi, asy-Syahid al-Hayy Sayyid Quthb, hlm. 242–243 (dikutip penulis)"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [],
+  "dikecualikan": [
+   "komentar penulis tentang gerakan masa kini, hlm. 1/9–1/10",
+   "komentar penulis tentang tokoh dan karya pemikir masa kini (Sayyid Quthb, Muhammad Quthb, Fi Zhilal al-Qur'an) sebagai latar penulisan, hlm. 1/7–1/12",
+   "komentar penulis tentang gerakan masa kini dan pengalamannya sendiri di dalamnya (butir 8–10 penutup), hlm. 3/209"
+  ],
+  "catatan_pola": "Bagian ini adalah pengantar umum kitab: alasan penulisan, pengertian manhaj haraki, dan pembagian sirah menjadi lima tahap beserta batasnya. Karena tidak terkait satu peristiwa, bagian ini dimasukkan ke Bab 1 (kedudukan ilmu sirah). Peristiwa baru dibahas mulai tahap pertama (Bab 23). Penutup kitab berupa sepuluh butir bernomor tentang sifat dan tujuan manhaj haraki, disusul doa. Karena tidak terkait satu peristiwa dan merupakan pasangan pengantar umum kitab, bagian ini dimasukkan ke bab 1 seperti pengantarnya. Butir 1–7 diringkas; butir 8–10 berisi pengalaman penulis dalam gerakan masa kini sehingga dikecualikan."
+ },
+ {
   "bab": 2,
   "kitab": "buthy",
   "halaman": "5–7",
@@ -124,101 +225,6 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Bagian tematik tanpa kisah dan tanpa \"Beberapa 'Ibrah\". Disusun dengan tiga subjudul bernomor (Pertama, Kedua, Ketiga) dan diakhiri penilaian penulis terhadap mutu tiap sumber. Tahun wafat tokoh diberi dalam kurung; sumber penilaian (Ibnu Sayyidin-Nas, Ibnu Khallikan) diletakkan di catatan kaki."
- },
- {
-  "bab": 4,
-  "kitab": "buthy",
-  "halaman": "8–13",
-  "judul_dalam_kitab": [
-   {
-    "judul": "Rahasia Dipilihnya Jazirah Arabia sebagai Tempat Kelahiran dan Pertumbuhan Islam",
-    "hlm": "8"
-   }
-  ],
-  "ringkasan": [
-   {
-    "teks": "Sebelum membahas sirah, penulis menjelaskan hikmah Ilahi di balik diutusnya Rasulullah ﷺ di Jazirah Arab dan tumbuhnya dakwah di tangan bangsa Arab. Untuk itu ia menggambarkan watak bangsa Arab, letak geografis mereka, dan keadaan bangsa-bangsa sekitarnya: Persia, Romawi, Yunani, dan India.",
-    "hlm": "8"
-   },
-   {
-    "teks": "Saat itu dunia dikuasai dua adidaya, Persia dan Romawi, disusul India dan Yunani. Persia dipenuhi khurafat agama dan filsafat yang saling bertentangan; di antaranya Zoroaster yang dianut penguasa, yang membenarkan pernikahan dengan ibu, anak perempuan, atau saudari, sampai seorang raja Persia pada pertengahan abad ke-5 M menikahi putrinya sendiri.",
-    "hlm": "8"
-   },
-   {
-    "teks": "Di Persia juga ada ajaran Mazdakiyah yang, menurut asy-Syahrastani, menghalalkan perempuan dan harta serta menjadikan manusia berserikat padanya seperti berserikat pada air, api, dan rumput; ajaran ini disambut para pengumbar hawa nafsu.",
-    "hlm": "9"
-   },
-   {
-    "teks": "Romawi dikuasai semangat kolonial, terlibat pertentangan agama dengan kaum Nasrani, mengandalkan kekuatan militer untuk menyebarkan agama Kristen sesuai hawa nafsunya, serta dilanda kebejatan moral dan pemerasan ekonomi akibat pajak yang menumpuk. Yunani tenggelam dalam khurafat dan mitos. India, menurut Abul Hasan an-Nadawi, berada di puncak kerusakan agama, akhlak, dan sosial sejak awal abad ke-6 M.",
-    "hlm": "9"
-   },
-   {
-    "teks": "Penulis menyimpulkan sebab utama kemerosotan bangsa-bangsa itu: peradaban yang dibangun di atas nilai materi semata tanpa nilai moral yang mengarahkannya. Peradaban hanyalah alat; di tangan orang tanpa pemikiran dan nilai yang benar, ia berubah menjadi alat kesengsaraan.",
-    "hlm": "9"
-   },
-   {
-    "teks": "Bangsa Arab hidup tenang di jazirahnya, jauh dari guncangan itu: tidak punya kemewahan Persia, kekuatan militer Romawi, atau dialektika filsafat Yunani. Watak mereka seperti bahan mentah yang masih menampakkan fitrah: setia, suka menolong, dermawan, punya harga diri dan menjaga kesucian.",
-    "hlm": "9–10"
-   },
-   {
-    "teks": "Namun mereka tidak punya pengetahuan yang menunjukkan jalan ke arah nilai-nilai itu, sehingga tersesat: membunuh anak dengan dalih kehormatan, menghamburkan harta dengan dalih kedermawanan, dan berperang dengan dalih harga diri. Allah menyebut keadaan ini \"sesat\" (al-Baqarah: 198).",
-    "hlm": "10"
-   },
-   {
-    "teks": "Kesesatan bangsa Arab, dibanding bangsa lain, lebih tepat dipandang sebagai uzur daripada celaan, karena bangsa-bangsa lain menyimpang dengan sadar, terencana, dan \"dibimbing\" peradaban mereka. Secara geografis, mengutip Muhammad al-Mubarak, jazirah Arab terletak di antara peradaban Barat yang materialistis dan peradaban spiritual penuh khayalan di Timur (India, Cina, dan sekitarnya).",
-    "hlm": "10"
-   },
-   {
-    "teks": "Penulis menolak anggapan bahwa Arab dipilih hanya karena lebih mudah diluruskan daripada bangsa yang bangga dengan peradaban palsunya. Kalau Allah menghendaki dakwah terbit di Persia, Romawi, atau India, Dia mampu menyiapkan sarananya di sana. Hikmah pilihan ini sama dengan hikmah dijadikannya Rasulullah ﷺ seorang ummi: agar manusia tidak punya alasan meragukan kenabiannya.",
-    "hlm": "11"
-   },
-   {
-    "teks": "Lingkungan tempat beliau diutus juga dijadikan lingkungan ummi, tak tersentuh peradaban dan filsafat tetangganya. Sebab, bila Nabi ﷺ terpelajar dan akrab dengan kitab dan sejarah, atau dakwah muncul di tengah bangsa berperadaban seperti Persia, Yunani, atau Romawi, orang akan menuduh Islam sekadar mata rantai pengalaman budaya dan filsafat. Hikmah ini dijelaskan al-Jumu'ah: 2.",
-    "hlm": "11–12"
-   },
-   {
-    "teks": "Hikmah lain: (1) Allah menjadikan Baitul Haram tempat berkumpul dan aman bagi manusia (al-Baqarah: 125), rumah ibadah pertama, dan tempat dakwah Ibrahim; maka wajar lembah itu pula tempat lahir dakwah Islam yang merupakan millah Ibrahim, dan Nabi ﷺ adalah keturunannya; (2) letak geografis jazirah di tengah bangsa-bangsa memudahkan penyebaran dakwah, sebagaimana terbukti pada masa awal Islam dan para khalifah; (3) bahasa Arab dipilih sebagai bahasa dakwah dan media firman Allah karena keistimewaannya dibanding bahasa lain, sehingga layak menjadi bahasa pertama kaum Muslimin.",
-    "hlm": "12–13"
-   }
-  ],
-  "pelajaran": [
-   {
-    "teks": "Pilihan Allah atas Jazirah Arab bukan karena alasan kemudahan semata, tetapi agar mukjizat kenabian dan syariat Islam tampak jelas dan tidak tercampur dengan dakwah buatan manusia; penulis memandangnya sebagai rahmat besar bagi hamba-hamba-Nya.",
-    "hlm": "12",
-    "tema": [
-     "akidah"
-    ]
-   },
-   {
-    "teks": "Peradaban dan kebudayaan hanya menjadi sarana kebahagiaan bila pemegangnya memiliki pemikiran yang benar, dan pemikiran yang benar hanya diperoleh lewat wahyu Ilahi.",
-    "hlm": "9",
-    "tema": [
-     "akidah"
-    ]
-   }
-  ],
-  "rujukan_kitab": [
-   {
-    "hlm": "9",
-    "rujukan": "3) Al-Milal wan-Nihal, asy-Syahrastani, II/86–87"
-   },
-   {
-    "hlm": "9",
-    "rujukan": "4) Madza Khasira al-'Alam bi Inhithath al-Muslimin, Abul Hasan an-Nadawi, hal. 28"
-   },
-   {
-    "hlm": "10",
-    "rujukan": "5) Al-Ummah al-'Arabiyah fi Ma'rakati Tahqiq adz-Dzat, hal. 147"
-   }
-  ],
-  "beda_dengan_data_lama": [],
-  "tak_terbaca": [
-   "hlm. 8: nama raja Persia yang menikahi putrinya terbaca \"Yazdasir II\" (ejaan rusak; tidak ditulis di ringkasan).",
-   "hlm. 8–13: penanda halaman dalam teks (hlm. 8–12 \"perkiraan\") tertinggal dari kaki halaman cetak; halaman di sini mengikuti angka kaki halaman yang terbaca (9, 10, 12) sehingga bisa bergeser satu halaman.",
-   "hlm. 9: sebagian kalimat tentang India terulang/rusak karena OCR."
-  ],
-  "dikecualikan": [],
-  "catatan_pola": "Bab muqaddimah bergaya analisis peradaban: dimulai dengan gambaran keadaan Persia, Romawi, Yunani, dan India, lalu bangsa Arab, kemudian hikmah Ilahi dalam daftar bernomor. Penulis memakai kutipan tokoh modern (an-Nadawi, Muhammad al-Mubarak) dan klasik (asy-Syahrastani) di catatan kaki, serta membantah pendapat yang dianggapnya keliru. Tidak ada subjudul \"Beberapa 'Ibrah\"; pelajaran menyatu dalam uraian."
  },
  {
   "bab": 4,
@@ -489,6 +495,101 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
   "catatan_pola": "Kitab menyusun bagian ini secara tematik-geografis: definisi dan letak jazirah, silsilah kaum Arab, lalu kekuasaan per wilayah (Yaman, Hirah, Syam, Hijaz) dengan tahapan bertahun Masehi/SM, ditutup kondisi politik. Sumbernya kebanyakan karya modern (al-Khadhri, Qalbu Jaziratil-Arab, Tarikhu Ardhil-Qur'an, Rahmatun lil-'Alamin) dalam catatan kaki, dengan Ibnu Hisyam sesekali. Perbedaan riwayat diakui secara umum ('ada perbedaan mencolok dalam referensi') lalu penulis menyampaikan kesimpulannya sendiri; pendapat lain kadang disebut di tengah narasi (mis. an-Nadwi). Narasi diselingi penilaian penulis tentang makna geografis dan kemerosotan politik."
  },
  {
+  "bab": 4,
+  "kitab": "buthy",
+  "halaman": "8–13",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Rahasia Dipilihnya Jazirah Arabia sebagai Tempat Kelahiran dan Pertumbuhan Islam",
+    "hlm": "8"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Sebelum membahas sirah, penulis menjelaskan hikmah Ilahi di balik diutusnya Rasulullah ﷺ di Jazirah Arab dan tumbuhnya dakwah di tangan bangsa Arab. Untuk itu ia menggambarkan watak bangsa Arab, letak geografis mereka, dan keadaan bangsa-bangsa sekitarnya: Persia, Romawi, Yunani, dan India.",
+    "hlm": "8"
+   },
+   {
+    "teks": "Saat itu dunia dikuasai dua adidaya, Persia dan Romawi, disusul India dan Yunani. Persia dipenuhi khurafat agama dan filsafat yang saling bertentangan; di antaranya Zoroaster yang dianut penguasa, yang membenarkan pernikahan dengan ibu, anak perempuan, atau saudari, sampai seorang raja Persia pada pertengahan abad ke-5 M menikahi putrinya sendiri.",
+    "hlm": "8"
+   },
+   {
+    "teks": "Di Persia juga ada ajaran Mazdakiyah yang, menurut asy-Syahrastani, menghalalkan perempuan dan harta serta menjadikan manusia berserikat padanya seperti berserikat pada air, api, dan rumput; ajaran ini disambut para pengumbar hawa nafsu.",
+    "hlm": "9"
+   },
+   {
+    "teks": "Romawi dikuasai semangat kolonial, terlibat pertentangan agama dengan kaum Nasrani, mengandalkan kekuatan militer untuk menyebarkan agama Kristen sesuai hawa nafsunya, serta dilanda kebejatan moral dan pemerasan ekonomi akibat pajak yang menumpuk. Yunani tenggelam dalam khurafat dan mitos. India, menurut Abul Hasan an-Nadawi, berada di puncak kerusakan agama, akhlak, dan sosial sejak awal abad ke-6 M.",
+    "hlm": "9"
+   },
+   {
+    "teks": "Penulis menyimpulkan sebab utama kemerosotan bangsa-bangsa itu: peradaban yang dibangun di atas nilai materi semata tanpa nilai moral yang mengarahkannya. Peradaban hanyalah alat; di tangan orang tanpa pemikiran dan nilai yang benar, ia berubah menjadi alat kesengsaraan.",
+    "hlm": "9"
+   },
+   {
+    "teks": "Bangsa Arab hidup tenang di jazirahnya, jauh dari guncangan itu: tidak punya kemewahan Persia, kekuatan militer Romawi, atau dialektika filsafat Yunani. Watak mereka seperti bahan mentah yang masih menampakkan fitrah: setia, suka menolong, dermawan, punya harga diri dan menjaga kesucian.",
+    "hlm": "9–10"
+   },
+   {
+    "teks": "Namun mereka tidak punya pengetahuan yang menunjukkan jalan ke arah nilai-nilai itu, sehingga tersesat: membunuh anak dengan dalih kehormatan, menghamburkan harta dengan dalih kedermawanan, dan berperang dengan dalih harga diri. Allah menyebut keadaan ini \"sesat\" (al-Baqarah: 198).",
+    "hlm": "10"
+   },
+   {
+    "teks": "Kesesatan bangsa Arab, dibanding bangsa lain, lebih tepat dipandang sebagai uzur daripada celaan, karena bangsa-bangsa lain menyimpang dengan sadar, terencana, dan \"dibimbing\" peradaban mereka. Secara geografis, mengutip Muhammad al-Mubarak, jazirah Arab terletak di antara peradaban Barat yang materialistis dan peradaban spiritual penuh khayalan di Timur (India, Cina, dan sekitarnya).",
+    "hlm": "10"
+   },
+   {
+    "teks": "Penulis menolak anggapan bahwa Arab dipilih hanya karena lebih mudah diluruskan daripada bangsa yang bangga dengan peradaban palsunya. Kalau Allah menghendaki dakwah terbit di Persia, Romawi, atau India, Dia mampu menyiapkan sarananya di sana. Hikmah pilihan ini sama dengan hikmah dijadikannya Rasulullah ﷺ seorang ummi: agar manusia tidak punya alasan meragukan kenabiannya.",
+    "hlm": "11"
+   },
+   {
+    "teks": "Lingkungan tempat beliau diutus juga dijadikan lingkungan ummi, tak tersentuh peradaban dan filsafat tetangganya. Sebab, bila Nabi ﷺ terpelajar dan akrab dengan kitab dan sejarah, atau dakwah muncul di tengah bangsa berperadaban seperti Persia, Yunani, atau Romawi, orang akan menuduh Islam sekadar mata rantai pengalaman budaya dan filsafat. Hikmah ini dijelaskan al-Jumu'ah: 2.",
+    "hlm": "11–12"
+   },
+   {
+    "teks": "Hikmah lain: (1) Allah menjadikan Baitul Haram tempat berkumpul dan aman bagi manusia (al-Baqarah: 125), rumah ibadah pertama, dan tempat dakwah Ibrahim; maka wajar lembah itu pula tempat lahir dakwah Islam yang merupakan millah Ibrahim, dan Nabi ﷺ adalah keturunannya; (2) letak geografis jazirah di tengah bangsa-bangsa memudahkan penyebaran dakwah, sebagaimana terbukti pada masa awal Islam dan para khalifah; (3) bahasa Arab dipilih sebagai bahasa dakwah dan media firman Allah karena keistimewaannya dibanding bahasa lain, sehingga layak menjadi bahasa pertama kaum Muslimin.",
+    "hlm": "12–13"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Pilihan Allah atas Jazirah Arab bukan karena alasan kemudahan semata, tetapi agar mukjizat kenabian dan syariat Islam tampak jelas dan tidak tercampur dengan dakwah buatan manusia; penulis memandangnya sebagai rahmat besar bagi hamba-hamba-Nya.",
+    "hlm": "12",
+    "tema": [
+     "akidah"
+    ]
+   },
+   {
+    "teks": "Peradaban dan kebudayaan hanya menjadi sarana kebahagiaan bila pemegangnya memiliki pemikiran yang benar, dan pemikiran yang benar hanya diperoleh lewat wahyu Ilahi.",
+    "hlm": "9",
+    "tema": [
+     "akidah"
+    ]
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "9",
+    "rujukan": "3) Al-Milal wan-Nihal, asy-Syahrastani, II/86–87"
+   },
+   {
+    "hlm": "9",
+    "rujukan": "4) Madza Khasira al-'Alam bi Inhithath al-Muslimin, Abul Hasan an-Nadawi, hal. 28"
+   },
+   {
+    "hlm": "10",
+    "rujukan": "5) Al-Ummah al-'Arabiyah fi Ma'rakati Tahqiq adz-Dzat, hal. 147"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 8: nama raja Persia yang menikahi putrinya terbaca \"Yazdasir II\" (ejaan rusak; tidak ditulis di ringkasan).",
+   "hlm. 8–13: penanda halaman dalam teks (hlm. 8–12 \"perkiraan\") tertinggal dari kaki halaman cetak; halaman di sini mengikuti angka kaki halaman yang terbaca (9, 10, 12) sehingga bisa bergeser satu halaman.",
+   "hlm. 9: sebagian kalimat tentang India terulang/rusak karena OCR."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Bab muqaddimah bergaya analisis peradaban: dimulai dengan gambaran keadaan Persia, Romawi, Yunani, dan India, lalu bangsa Arab, kemudian hikmah Ilahi dalam daftar bernomor. Penulis memakai kutipan tokoh modern (an-Nadawi, Muhammad al-Mubarak) dan klasik (asy-Syahrastani) di catatan kaki, serta membantah pendapat yang dianggapnya keliru. Tidak ada subjudul \"Beberapa 'Ibrah\"; pelajaran menyatu dalam uraian."
+ },
+ {
   "bab": 5,
   "kitab": "rahiq",
   "halaman": "2–9; 15–22",
@@ -755,106 +856,6 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
  },
  {
   "bab": 6,
-  "kitab": "buthy",
-  "halaman": "19–26",
-  "judul_dalam_kitab": [
-   {
-    "judul": "Jahiliyah dan Sisa-sisa Hanifiyah",
-    "hlm": "19"
-   }
-  ],
-  "ringkasan": [
-   {
-    "teks": "Penulis memandang bahasan ini muqaddimah penting karena menyangkut hakikat yang sering dipalsukan musuh Islam: Islam adalah kelanjutan millah hanifiyah yang dibawa Ibrahim, bapak para nabi, sebagaimana ditegaskan al-Hajj: 78 dan Ali 'Imran: 95.",
-    "hlm": "19"
-   },
-   {
-    "teks": "Bangsa Arab adalah keturunan Isma'il; mereka mewarisi manhaj ayahnya: tauhid, ibadah kepada Allah, menaati hukum-Nya, mengagungkan Baitul Haram dan syiar-syiar-Nya. Seiring waktu kebenaran itu tercampur kebatilan; karena kebodohan dan masuknya para penyihir dan ahli kebatilan, mereka kembali menyembah berhala, tradisi buruk menyebar, dan mereka hidup dalam jahiliyah beberapa abad sampai diutusnya Muhammad ﷺ.",
-    "hlm": "19–20"
-   },
-   {
-    "teks": "Orang pertama yang memasukkan kemusyrikan dan penyembahan berhala kepada mereka adalah 'Amr bin Luhay bin Qam'ah, leluhur Bani Khuza'ah.",
-    "hlm": "20"
-   },
-   {
-    "teks": "Ibnu Ishaq meriwayatkan dari Muhammad bin Ibrahim bin al-Harits at-Taimi, dari (Abu) Shalih as-Samman, dari Abu Hurairah: Rasulullah ﷺ berkata kepada Aktsam bin al-Jaun al-Khuza'i bahwa beliau melihat 'Amr bin Luhay ditarik ususnya di neraka. Ketika Aktsam bertanya apakah kemiripan dengannya membahayakan, beliau menjawab tidak, karena Aktsam mukmin sedangkan 'Amr kafir; 'Amr adalah orang pertama yang mengubah agama Isma'il, membuat patung, memotong telinga ternak untuk thaghut, menyembelih untuk tuhan-tuhan mereka, dan melepas unta untuk sesembahan.",
-    "hlm": "20"
-   },
-   {
-    "teks": "Ibnu Hisyam meriwayatkan bahwa 'Amr bin Luhay pergi dari Makkah ke Syam. Di Ma'ab, daerah al-Balqa', ia melihat keturunan 'Imliq bin Laudz bin Sam bin Nuh menyembah berhala yang mereka mintai hujan dan pertolongan. Ia meminta satu berhala, diberi Hubal, lalu membawanya ke Makkah, memasangnya, dan menyuruh orang menyembah dan mengagungkannya.",
-    "hlm": "20"
-   },
-   {
-    "teks": "Sejak itu penyembahan berhala menyebar di Jazirah Arab; mereka meninggalkan tauhid dan agama Ibrahim, menganut keyakinan keliru dan perbuatan buruk, karena kebodohan, keummian, dan meniru kabilah serta bangsa sekitarnya.",
-    "hlm": "20–21"
-   },
-   {
-    "teks": "Meski begitu, masih ada segelintir orang yang berpegang pada tauhid dan ajaran hanif, meyakini kebangkitan dan balasan, membenci penyembahan berhala, dan mengecam kesesatan; di antaranya Qais bin Sa'idah al-Iyadi.",
-    "hlm": "21"
-   },
-   {
-    "teks": "Tradisi mereka juga masih menyimpan sisa syiar hanif dalam bentuk yang tercemar: pengagungan Ka'bah, thawaf, haji, umrah, wukuf di Arafah, dan kurban, yang semuanya warisan sejak Ibrahim. Mereka menambahinya, misalnya talbiyah: Kinanah dan Quraisy bertalbiyah dengan menyebut \"sekutu yang memang milik-Mu\", serta memasuki Ka'bah dengan berhala mereka.",
-    "hlm": "21"
-   },
-   {
-    "teks": "Kesimpulan penulis: sejarah Arab tumbuh di bawah naungan hanifiyah Ibrahim yang mula-mula disinari tauhid, lalu sedikit demi sedikit menjauh hingga gelap oleh syirik, walau sisa rambu-rambu lama masih ada. Ketika agama hanif bersinar kembali dengan diutusnya Nabi ﷺ, wahyu menghapus kegelapan itu dan menghidupkan kembali sisa-sisa hanifiyah.",
-    "hlm": "21–22"
-   },
-   {
-    "teks": "Penulis membantah pendapat bahwa jahiliyah telah \"sadar\" menjelang bi'tsah dan kenabian adalah puncak kebangkitan pemikiran Arab. Menurutnya, masa bi'tsah justru masa jahiliyah yang paling jauh dari hidayah; sisa hanifiyah saat itu tak sampai sepersepuluh dari yang tampak beberapa abad sebelumnya, sehingga bila teori itu benar, kenabian semestinya datang berabad-abad lebih awal.",
-    "hlm": "22–23"
-   },
-   {
-    "teks": "Ia juga membantah tuduhan bahwa Muhammad ﷺ hanya membungkus tradisi dan keyakinan Arab (termasuk thawaf dan syiar haji) dengan baju agama. Tuduhan ini bertolak dari dua hipotesis: beliau bukan nabi, dan sisa ajaran Ibrahim hanyalah ciptaan bangsa Arab sendiri; untuk mempertahankannya, mereka terpaksa menolak semua bukti kenabian dan fakta sejarah bahwa Ibrahim membangun Ka'bah atas perintah wahyu.",
-    "hlm": "23–24"
-   },
-   {
-    "teks": "Sebagai contoh, penulis mengkritik buku orientalis Inggris H.A.R. Gibb (dalam terjemahan Arab berjudul \"Sistem Pemikiran Agama\") yang menganggap Islam hasil renungan Muhammad atas kepercayaan Arab lalu dibungkus agama, tanpa satu argumen pun.",
-    "hlm": "24"
-   },
-   {
-    "teks": "Gibb, dalam pengantarnya, berdalih pemikirannya diambil dari para ulama Muslim dan menyebut Syah Waliyullah ad-Dahlawi. Penulis menunjukkan bahwa Gibb mengubah teks Hujjatullah al-Balighah: teks aslinya menyatakan Nabi ﷺ diutus membawa hanifiyah Isma'il untuk meluruskan penyimpangannya, menetapkan yang sesuai dengan millah Isma'il dan syiar Allah, serta membatalkan yang merupakan syiar syirik, dan bahwa penyimpangan itu dimulai 'Amr bin Luhay.",
-    "hlm": "24–26"
-   }
-  ],
-  "pelajaran": [
-   {
-    "teks": "Hubungan Islam dengan masa jahiliyah menjelaskan mengapa Rasulullah ﷺ menetapkan sebagian tradisi dan prinsip yang sudah dikenal bangsa Arab, sekaligus menghapus dan memerangi yang lain: yang ditetapkan adalah sisa millah Ibrahim, yang dihapus adalah tambahan syirik.",
-    "hlm": "26",
-    "tema": [
-     "akidah"
-    ]
-   },
-   {
-    "teks": "Penulis mengingatkan pembaca agar menilai sejauh mana metodologi dan objektivitas kajian orientalis yang diagungkan sebagian orang, dengan contoh pemalsuan kutipan oleh Gibb; orang yang mendahulukan hawa nafsu di atas akidah membelenggu akalnya sendiri.",
-    "hlm": "22; 26",
-    "tema": [
-     "metode"
-    ]
-   }
-  ],
-  "rujukan_kitab": [
-   {
-    "hlm": "25",
-    "rujukan": "Syah Waliyullah ad-Dahlawi, Hujjatullah al-Balighah (I:122)"
-   },
-   {
-    "hlm": "25",
-    "rujukan": "6) Lihat buku Sistem Pemikiran Agama karangan Gibb, hal. 58"
-   }
-  ],
-  "beda_dengan_data_lama": [],
-  "tak_terbaca": [
-   "hlm. 21: nama tokoh hanif kedua sesudah Qais bin Sa'idah al-Iyadi rusak (terbaca \"Ri'ab ...svani\"); daftar tokoh lainnya tidak terbaca.",
-   "hlm. 21: lafal talbiyah syirik dalam huruf Arab rusak; hanya terjemahannya yang dipakai.",
-   "hlm. 20: perawi dari Abu Hurairah terbaca \"Shalih as-Saman\" (tanpa \"Abu\"); data lama menulis Abu Shalih as-Samman.",
-   "hlm. 24–26: beberapa baris kutipan Hujjatullah al-Balighah (versi Gibb dan versi asli) rusak."
-  ],
-  "dikecualikan": [],
-  "catatan_pola": "Bab muqaddimah berbentuk argumentasi: tesis (Islam kelanjutan hanifiyah Ibrahim), bukti ayat, kisah 'Amr bin Luhay dari Ibnu Ishaq dan Ibnu Hisyam dengan sanad disebut di badan teks, lalu bantahan panjang terhadap dua pandangan keliru dan kritik metodologis terhadap orientalis (Gibb) dengan membandingkan kutipan palsu dan teks asli. Tidak ada subjudul \"Beberapa 'Ibrah\"; kesimpulan pelajaran ditaruh di akhir."
- },
- {
-  "bab": 6,
   "kitab": "rahiq",
   "halaman": "23–32",
   "judul_dalam_kitab": [
@@ -1051,6 +1052,106 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["tambahan_jilid-1"]=[
   ],
   "dikecualikan": [],
   "catatan_pola": "Kitab memulai dari asal tauhid lalu menelusuri titik awal kemusyrikan pada satu tokoh ('Amr bin Luhay), kemudian merinci praktik syirik dalam daftar bernomor yang tiap butirnya dikuatkan ayat Al-Qur'an. Sesudah itu agama-agama lain (Yahudi, Nasrani, Majusi, Shabi'ah) dibahas dengan latar sejarah bertahun, dan bagian ditutup dengan penilaian penulis tentang rusaknya semua agama itu. Sumber disebut di catatan kaki (Mukhtashar Siratir-Rasul, al-Bukhari, Ibnu Hisyam, karya modern); perbedaan riwayat hanya disinggung singkat ('ada penafsiran lain', 'ada yang mengisahkan')."
+ },
+ {
+  "bab": 6,
+  "kitab": "buthy",
+  "halaman": "19–26",
+  "judul_dalam_kitab": [
+   {
+    "judul": "Jahiliyah dan Sisa-sisa Hanifiyah",
+    "hlm": "19"
+   }
+  ],
+  "ringkasan": [
+   {
+    "teks": "Penulis memandang bahasan ini muqaddimah penting karena menyangkut hakikat yang sering dipalsukan musuh Islam: Islam adalah kelanjutan millah hanifiyah yang dibawa Ibrahim, bapak para nabi, sebagaimana ditegaskan al-Hajj: 78 dan Ali 'Imran: 95.",
+    "hlm": "19"
+   },
+   {
+    "teks": "Bangsa Arab adalah keturunan Isma'il; mereka mewarisi manhaj ayahnya: tauhid, ibadah kepada Allah, menaati hukum-Nya, mengagungkan Baitul Haram dan syiar-syiar-Nya. Seiring waktu kebenaran itu tercampur kebatilan; karena kebodohan dan masuknya para penyihir dan ahli kebatilan, mereka kembali menyembah berhala, tradisi buruk menyebar, dan mereka hidup dalam jahiliyah beberapa abad sampai diutusnya Muhammad ﷺ.",
+    "hlm": "19–20"
+   },
+   {
+    "teks": "Orang pertama yang memasukkan kemusyrikan dan penyembahan berhala kepada mereka adalah 'Amr bin Luhay bin Qam'ah, leluhur Bani Khuza'ah.",
+    "hlm": "20"
+   },
+   {
+    "teks": "Ibnu Ishaq meriwayatkan dari Muhammad bin Ibrahim bin al-Harits at-Taimi, dari (Abu) Shalih as-Samman, dari Abu Hurairah: Rasulullah ﷺ berkata kepada Aktsam bin al-Jaun al-Khuza'i bahwa beliau melihat 'Amr bin Luhay ditarik ususnya di neraka. Ketika Aktsam bertanya apakah kemiripan dengannya membahayakan, beliau menjawab tidak, karena Aktsam mukmin sedangkan 'Amr kafir; 'Amr adalah orang pertama yang mengubah agama Isma'il, membuat patung, memotong telinga ternak untuk thaghut, menyembelih untuk tuhan-tuhan mereka, dan melepas unta untuk sesembahan.",
+    "hlm": "20"
+   },
+   {
+    "teks": "Ibnu Hisyam meriwayatkan bahwa 'Amr bin Luhay pergi dari Makkah ke Syam. Di Ma'ab, daerah al-Balqa', ia melihat keturunan 'Imliq bin Laudz bin Sam bin Nuh menyembah berhala yang mereka mintai hujan dan pertolongan. Ia meminta satu berhala, diberi Hubal, lalu membawanya ke Makkah, memasangnya, dan menyuruh orang menyembah dan mengagungkannya.",
+    "hlm": "20"
+   },
+   {
+    "teks": "Sejak itu penyembahan berhala menyebar di Jazirah Arab; mereka meninggalkan tauhid dan agama Ibrahim, menganut keyakinan keliru dan perbuatan buruk, karena kebodohan, keummian, dan meniru kabilah serta bangsa sekitarnya.",
+    "hlm": "20–21"
+   },
+   {
+    "teks": "Meski begitu, masih ada segelintir orang yang berpegang pada tauhid dan ajaran hanif, meyakini kebangkitan dan balasan, membenci penyembahan berhala, dan mengecam kesesatan; di antaranya Qais bin Sa'idah al-Iyadi.",
+    "hlm": "21"
+   },
+   {
+    "teks": "Tradisi mereka juga masih menyimpan sisa syiar hanif dalam bentuk yang tercemar: pengagungan Ka'bah, thawaf, haji, umrah, wukuf di Arafah, dan kurban, yang semuanya warisan sejak Ibrahim. Mereka menambahinya, misalnya talbiyah: Kinanah dan Quraisy bertalbiyah dengan menyebut \"sekutu yang memang milik-Mu\", serta memasuki Ka'bah dengan berhala mereka.",
+    "hlm": "21"
+   },
+   {
+    "teks": "Kesimpulan penulis: sejarah Arab tumbuh di bawah naungan hanifiyah Ibrahim yang mula-mula disinari tauhid, lalu sedikit demi sedikit menjauh hingga gelap oleh syirik, walau sisa rambu-rambu lama masih ada. Ketika agama hanif bersinar kembali dengan diutusnya Nabi ﷺ, wahyu menghapus kegelapan itu dan menghidupkan kembali sisa-sisa hanifiyah.",
+    "hlm": "21–22"
+   },
+   {
+    "teks": "Penulis membantah pendapat bahwa jahiliyah telah \"sadar\" menjelang bi'tsah dan kenabian adalah puncak kebangkitan pemikiran Arab. Menurutnya, masa bi'tsah justru masa jahiliyah yang paling jauh dari hidayah; sisa hanifiyah saat itu tak sampai sepersepuluh dari yang tampak beberapa abad sebelumnya, sehingga bila teori itu benar, kenabian semestinya datang berabad-abad lebih awal.",
+    "hlm": "22–23"
+   },
+   {
+    "teks": "Ia juga membantah tuduhan bahwa Muhammad ﷺ hanya membungkus tradisi dan keyakinan Arab (termasuk thawaf dan syiar haji) dengan baju agama. Tuduhan ini bertolak dari dua hipotesis: beliau bukan nabi, dan sisa ajaran Ibrahim hanyalah ciptaan bangsa Arab sendiri; untuk mempertahankannya, mereka terpaksa menolak semua bukti kenabian dan fakta sejarah bahwa Ibrahim membangun Ka'bah atas perintah wahyu.",
+    "hlm": "23–24"
+   },
+   {
+    "teks": "Sebagai contoh, penulis mengkritik buku orientalis Inggris H.A.R. Gibb (dalam terjemahan Arab berjudul \"Sistem Pemikiran Agama\") yang menganggap Islam hasil renungan Muhammad atas kepercayaan Arab lalu dibungkus agama, tanpa satu argumen pun.",
+    "hlm": "24"
+   },
+   {
+    "teks": "Gibb, dalam pengantarnya, berdalih pemikirannya diambil dari para ulama Muslim dan menyebut Syah Waliyullah ad-Dahlawi. Penulis menunjukkan bahwa Gibb mengubah teks Hujjatullah al-Balighah: teks aslinya menyatakan Nabi ﷺ diutus membawa hanifiyah Isma'il untuk meluruskan penyimpangannya, menetapkan yang sesuai dengan millah Isma'il dan syiar Allah, serta membatalkan yang merupakan syiar syirik, dan bahwa penyimpangan itu dimulai 'Amr bin Luhay.",
+    "hlm": "24–26"
+   }
+  ],
+  "pelajaran": [
+   {
+    "teks": "Hubungan Islam dengan masa jahiliyah menjelaskan mengapa Rasulullah ﷺ menetapkan sebagian tradisi dan prinsip yang sudah dikenal bangsa Arab, sekaligus menghapus dan memerangi yang lain: yang ditetapkan adalah sisa millah Ibrahim, yang dihapus adalah tambahan syirik.",
+    "hlm": "26",
+    "tema": [
+     "akidah"
+    ]
+   },
+   {
+    "teks": "Penulis mengingatkan pembaca agar menilai sejauh mana metodologi dan objektivitas kajian orientalis yang diagungkan sebagian orang, dengan contoh pemalsuan kutipan oleh Gibb; orang yang mendahulukan hawa nafsu di atas akidah membelenggu akalnya sendiri.",
+    "hlm": "22; 26",
+    "tema": [
+     "metode"
+    ]
+   }
+  ],
+  "rujukan_kitab": [
+   {
+    "hlm": "25",
+    "rujukan": "Syah Waliyullah ad-Dahlawi, Hujjatullah al-Balighah (I:122)"
+   },
+   {
+    "hlm": "25",
+    "rujukan": "6) Lihat buku Sistem Pemikiran Agama karangan Gibb, hal. 58"
+   }
+  ],
+  "beda_dengan_data_lama": [],
+  "tak_terbaca": [
+   "hlm. 21: nama tokoh hanif kedua sesudah Qais bin Sa'idah al-Iyadi rusak (terbaca \"Ri'ab ...svani\"); daftar tokoh lainnya tidak terbaca.",
+   "hlm. 21: lafal talbiyah syirik dalam huruf Arab rusak; hanya terjemahannya yang dipakai.",
+   "hlm. 20: perawi dari Abu Hurairah terbaca \"Shalih as-Saman\" (tanpa \"Abu\"); data lama menulis Abu Shalih as-Samman.",
+   "hlm. 24–26: beberapa baris kutipan Hujjatullah al-Balighah (versi Gibb dan versi asli) rusak."
+  ],
+  "dikecualikan": [],
+  "catatan_pola": "Bab muqaddimah berbentuk argumentasi: tesis (Islam kelanjutan hanifiyah Ibrahim), bukti ayat, kisah 'Amr bin Luhay dari Ibnu Ishaq dan Ibnu Hisyam dengan sanad disebut di badan teks, lalu bantahan panjang terhadap dua pandangan keliru dan kritik metodologis terhadap orientalis (Gibb) dengan membandingkan kutipan palsu dan teks asli. Tidak ada subjudul \"Beberapa 'Ibrah\"; kesimpulan pelajaran ditaruh di akhir."
  },
  {
   "bab": 7,
