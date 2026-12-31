@@ -25,3 +25,4 @@ Font dimuat dari internet. Tanpa internet, huruf tetap tampil dengan font bawaan
 - Baca Ar-Rahiq dan al-Buthy dari awal menurut urutan halaman kitab.
 - Halaman awal tidak diubah dan tetap pas satu layar.
 - Baru di 6.1: simulasi 15 perang lain dipasang. Tiga denah (Bani Qainuqa', Bani Nadhir, persiapan Tabuk) dibalik atas-bawah agar sesuai arah di Ar-Rahiq. Paragraf bahasa Indonesia rata kanan-kiri; teks Arab tetap rata kanan.
+- Baru di 7.1: 16 simulasi kini bergerak. Titik pasukan (perkiraan jumlah dari kitab), panji, panah gerakan, papan angka, dan keterangan per kejadian; pilihan Ringkas atau Lengkap, bingkai Tegak (HP) atau Lebar. Tokoh ditandai titik, panji, dan nama, tanpa gambar sosok. Denah per kejadian yang lama tetap bisa dibuka dari tombol "Lihat denah per kejadian".

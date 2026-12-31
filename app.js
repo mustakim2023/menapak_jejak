@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=7.0';
+  s.src = 'data/' + nama + '.js?v=7.1';
   s.onload = () => { if (!/^narasi_/.test(nama)) S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); }; // narasi sudah bernomor baru
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
@@ -334,7 +334,7 @@ function pilihLapis(lapis, gulir) {
 function halamanSimulasi() {
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Simulasi Peperangan']])}
     <h1 class="h1">Simulasi Peperangan</h1>
-    <p class="status">Enam belas simulasi peperangan dan ekspedisi. Semua denah skematis dengan atas = utara; dasar arah tiap peta ditulis di bawah kisahnya.</p>
+    <p class="status">Enam belas simulasi peperangan dan ekspedisi, kini bergerak dengan titik pasukan dan papan angka. Semua denah skematis dengan atas = utara; denah per kejadian tetap bisa dibuka dari halaman tiap simulasi.</p>
     <ol class="daftar-bab">${simMenu.map(liSim).join('')}</ol>
   </div>`;
 }
@@ -346,11 +346,23 @@ const adaSim = id => SIM_ADA.includes(id);
 const liSim = s => adaSim(s.id)
   ? `<li><a href="#simulasi-${E(s.id)}"><span class="no">Bab ${E(s.bab)}</span><span class="nm">${E(s.nama)}</span><span class="tg">${E(s.jumlah_kejadian)} kejadian</span></a></li>`
   : `<li><div class="mati"><span class="no">Bab ${E(s.bab)}</span><span class="nm">${E(s.nama)}</span><span class="tg abu">Belum ada</span></div></li>`;
+/* v7.1: simulasi bergerak (titik pasukan, panji, papan angka). Denah per kejadian tetap bisa dibuka. */
+let simDenah = false;
+function halamanSimHidup(id) {
+  const p = S['sim_' + id].perang;
+  isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], ['simulasi', 'Simulasi Peperangan'], [null, p.nama]])}
+    <header class="kepala-sim"><h1 class="h1">${E(p.nama)}</h1><p class="lbl">${E(p.waktu)} · <a href="#bab-${E(p.bab)}">Bab ${E(p.bab)}</a> · ${p.adegan.length} kejadian · versi bergerak</p>
+    <p><button type="button" class="tombol" id="s-denah">Lihat denah per kejadian</button></p></header>
+    <div id="s-gerak" class="sh-akar"></div></div>`;
+  $('s-denah').onclick = () => { simStop(); simDenah = true; halamanSim(id); };
+  window.SimHidup.mulai($('s-gerak'), p, { bingkai: innerWidth > 900 ? 'lebar' : 'tegak' });
+}
 async function halamanSim(id) {
   const hash = '#simulasi-' + id, kunci = 'sim_' + id;
   isi.innerHTML = `<div class="lebar"><p class="muat">Memuat simulasi…</p></div>`;
   try { await muat(kunci); } catch (e) { return gagalMuat(e); }
   if (location.hash !== hash) return;
+  if (!simDenah) return halamanSimHidup(id);
   const D = S[kunci], p = D.perang, K = D.skala_ikon_unit;
   const kompasPeta = k => (p.peta[k].kompas || (p.id === 'badar' && KOMPAS[k]) || [170, 12]).slice(0, 2);
   const arahPeta = k => p.peta[k].arah_penyusun || (p.id === 'badar' && ARAH[k]) || 'Atas = utara.';
@@ -416,7 +428,7 @@ async function halamanSim(id) {
     requestAnimationFrame(() => g.querySelectorAll('.u').forEach(e => { const q = T0.unit[e.dataset.i]; e.style.transform = `translate(${q.x}px,${q.y}px)`; }));
   }
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], ['simulasi', 'Simulasi Peperangan'], [null, p.nama]])}
-    <header class="kepala-sim"><h1 class="h1">${E(p.nama)}</h1><p class="lbl">${E(p.waktu)} · <a href="#bab-${E(p.bab)}">Bab ${E(p.bab)}</a> · ${p.adegan.length} kejadian · denah skematis</p></header>
+    <header class="kepala-sim"><h1 class="h1">${E(p.nama)}</h1><p class="lbl">${E(p.waktu)} · <a href="#bab-${E(p.bab)}">Bab ${E(p.bab)}</a> · ${p.adegan.length} kejadian · denah skematis</p><p><button type="button" class="tombol" id="s-hidup">Lihat versi bergerak</button></p></header>
     <div class="sim">
       <section class="sim-peta"><div class="pj" id="s-pj"></div><div class="peta"><svg id="s-s" viewBox="0 0 180 120" role="img"></svg></div>
         <div class="kendali"><button id="s-a">Sebelumnya</button><button id="s-b">Berikutnya</button><button id="s-c">Putar</button><span id="s-h"></span></div>
@@ -424,6 +436,7 @@ async function halamanSim(id) {
       <section class="sim-kisah" id="s-d" aria-live="polite"></section>
       <section class="sim-daftar"><h2>Daftar kejadian</h2><div id="s-dk"></div></section>
     </div></div>`;
+  $('s-hidup').onclick = () => { simDenah = false; halamanSim(id); };
   $('s-l').innerHTML = [['prajurit-muslim-siaga', 'Prajurit Muslim'], ['prajurit-kafir-siaga', 'Prajurit kafir'], ['pasukan-muslim-siaga', 'Pasukan'], ['pasukan-berkuda-kafir', 'Pasukan berkuda'], ['pasukan-muslim-busur', 'Pasukan pemanah'], ['orang-netral', 'Orang tanpa senjata'], ['perempuan-muslim', 'Perempuan'], ['tawanan-kafir', 'Tawanan'], ['komando', 'Rasulullah ﷺ (panji dan kemah)'], ['gugur-muslim', 'Gugur atau terbunuh']]
     .filter(([i]) => UK[i]).map(([i, n]) => `<span><svg viewBox="${-UK[i][0] / 2} ${3 - UK[i][1]} ${UK[i][0]} ${UK[i][1]}" aria-hidden="true"><use href="#${i}" x="${-UK[i][0] / 2}" y="${3 - UK[i][1]}" width="${UK[i][0]}" height="${UK[i][1]}"/></svg>${E(n)}</span>`).join('');
   const kajianSeri = p.seri ? ` Tambahan Keterangan diambil dari transkrip kajian seri ${E(p.seri)}.` : '';
