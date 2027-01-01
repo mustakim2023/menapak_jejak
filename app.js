@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=7.1';
+  s.src = 'data/' + nama + '.js?v=7.2';
   s.onload = () => { if (!/^narasi_/.test(nama)) S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); }; // narasi sudah bernomor baru
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
@@ -481,7 +481,7 @@ const PINTU = [
   ['peristiwa', 'Peristiwa dan Peta', 'Garis waktu per tahun, peperangan, rute perjalanan, dan simulasi.', 'peta'],
   ['tokoh', 'Tokoh dan Tempat', 'Kartu tokoh dan tempat dengan nama Arab berharakat dan rujukan.', 'orang'],
   ['pelajaran', 'Pelajaran dan Fiqh', 'Butir pelajaran dari Ar-Rahiq dan al-Buthy, dikelompokkan per tema.', 'lampu'],
-  ['sumber', 'Perbandingan Sumber', 'Kitab-kitab rujukan, pola penjelasannya, perbedaan riwayat, dan kutipan Arab.', 'rak']
+  ['sumber', 'Perbandingan Sumber', 'Daftar pustaka, perbedaan riwayat, dan kutipan Arab.', 'rak']
 ];
 const IKON = {
   buku: '<path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v15H5.5C4.7 19 4 18.3 4 17.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v12c0 .8-.7 1.5-1.5 1.5H13z"/>',
@@ -600,8 +600,8 @@ async function halamanPelajaran() {
   const li = [...isi.querySelectorAll('.plj')].map(el => [el, RINGKAS(el.textContent)]);
   let tema = '';
   const saring = () => {
-    const q = RINGKAS($('cari').value.trim()), k = $('kt').value; let n = 0;
-    li.forEach(([el, t]) => { const ok = (!tema || el.dataset.tema === tema) && (!k || el.dataset.kitab === k) && (!q || t.includes(q)); el.hidden = !ok; if (ok) n++; });
+    const cocok = saringKata($('cari').value.trim()), k = $('kt').value; let n = 0;
+    li.forEach(([el, t]) => { const ok = (!tema || el.dataset.tema === tema) && (!k || el.dataset.kitab === k) && cocok(t); el.hidden = !ok; if (ok) n++; });
     $('jml').textContent = n + ' butir';
   };
   isi.querySelector('.tema-grid').addEventListener('click', e => {
@@ -616,9 +616,6 @@ async function halamanPelajaran() {
 function halamanSumber() {
   const L = [
     ['pustaka', 'Daftar Pustaka', 'Kitab-kitab Arab klasik dari Maktabah Syamilah yang menjadi bahan aplikasi.', 'rak'],
-    ['kitab-tambahan', 'Kitab Rujukan Tambahan', 'Ar-Rahiq al-Makhtum, al-Buthy, al-Ghadban: edisi, pola penjelasan, dan bab yang memuatnya.', 'buku'],
-    ['kitab-rahiq', 'Baca Ar-Rahiq al-Makhtum', 'Pokok isi menurut urutan halaman kitab.', 'buku'],
-    ['kitab-buthy', 'Baca Fiqhus Sirah (al-Buthy)', 'Pokok isi dan \'ibrah menurut urutan halaman kitab.', 'buku'],
     ['perbedaan', 'Perbedaan Riwayat', 'Semua versi riwayat per bab, tanpa memilih salah satu.', 'jalur'],
     ['kutipan', 'Kutipan Arab dan Terjemahan', 'Teks Arab berharakat dari kitab dengan terjemahan penyusun.', 'lampu']
   ];
@@ -650,8 +647,8 @@ async function halamanKitab(kitab) {
   const li = [...isi.querySelectorAll('.kartu-i')].map(el => [el, RINGKAS(el.textContent)]);
   $('jml').textContent = li.length + ' butir';
   $('cari').addEventListener('input', e => {
-    const q = RINGKAS(e.target.value.trim()); let n = 0;
-    li.forEach(([el, t]) => { const ok = !q || t.includes(q); el.hidden = !ok; if (ok) n++; });
+    const cocok = saringKata(e.target.value.trim()); let n = 0;
+    li.forEach(([el, t]) => { const ok = cocok(t); el.hidden = !ok; if (ok) n++; });
     isi.querySelectorAll('.kitab-b').forEach(g => { g.hidden = !g.querySelector('.kartu-i:not([hidden])'); });
     $('jml').textContent = n + ' butir';
   });
@@ -683,12 +680,123 @@ async function bangunIndeks() {
   S.tempat.forEach(t => I.push({ j: 'Tempat', h: '#tempat', t: t.nama, s: [t.nama, t.nama_arab_berharakat, ...(t.entri || []).map(e => e.keterangan_lokasi_menurut_kitab)].filter(Boolean).join(' ') }));
   S.peristiwa.forEach(x => I.push({ j: 'Peristiwa', h: '#peristiwa/waktu', t: x.judul, s: [x.judul, x.tanggal_hijriah, x.tempat, x.catatan_perbedaan].filter(Boolean).join(' ') }));
   S.kutipan_arab.forEach(x => I.push({ j: 'Kutipan Arab', h: `#bab-${x.bab}/data`, t: `Bab ${x.bab} · ${x.kode} ${x.keterangan || ''}`, s: [x.keterangan, x.arab, x.terjemahan].filter(Boolean).join(' ') }));
-  I.forEach(e => { e.n = CARI_N(e.t + ' ' + e.s); });
+  I.forEach((e, no) => { e.no = no; e.kj = kataKata(e.t, 1).map(k => k[0]); e.k = [...e.kj, ...kataKata(e.s, 1).map(k => k[0])]; });
   return (INDEKS = I);
 }
-// Penyamaan untuk pencarian: huruf kecil, harakat dan tanda petik dibuang.
-const CARI_N = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064B-\u065F\u0670\u0640'‘’ʼ`ʿʾ-]/g, '').replace(/\s+/g, ' ');
-const potong = (s, q) => { const t = String(s || '').replace(/\s+/g, ' '), i = CARI_N(t).indexOf(q.split(' ')[0]); const a = Math.max(0, i - 70); return (a ? '… ' : '') + t.slice(a, a + 220) + (t.length > a + 220 ? ' …' : ''); };
+/* Mesin cari v7.2: dicocokkan per kata, bukan potongan huruf di tengah kata.
+   Latin: huruf kecil, tanda baca dan 'ain/hamzah (' ‘ ’ ʿ ʾ) dibuang, huruf bertanda (ā, ī) disamakan, ejaan transliterasi disamakan
+   (sy/sh/ts → s, th → t, dh → d, dz/zh → z, kh → k, gh → g, q → k, oe/o → u, huruf ganda → satu, h di akhir kata dibuang).
+   Arab: harakat dan tatwil dibuang, أ إ آ ٱ → ا, ى → ي, ة di akhir kata boleh ditulis ه, awalan و ف ب ك ل dan ال dilepas.
+   Tingkat cocok: 3 = kata sama; 2,5 = kata sama dengan akhiran idafah (mis. 'Udwah → 'Udwatud); 1 = awal kata (dipakai bila tidak ada
+   yang sama persis); 0,5 = ejaan mirip satu-dua huruf (dipakai hanya bila tidak ada hasil lain, dan diberi keterangan). */
+const HR = '\u0621-\u064A\u0671-\u06D3\u06FA-\u06FF';
+const KATA_RE = new RegExp(`[A-Za-z\\u00C0-\\u024F\\u1E00-\\u1EFF'‘’ʼʿʾ\`\\u0300-\\u036f]+|[${HR}\\u064B-\\u065F\\u0670\\u0640]+|[0-9]+`, 'g');
+const AKHIRAN = /^(nya|lah|kah|pun|ku|mu)$/;
+const lipatLatin = w => {
+  let x = w.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'‘’ʼʿʾ`]/g, '');
+  x = x.replace(/oe/g, 'u').replace(/o/g, 'u').replace(/sy|sh|ts/g, 's').replace(/th/g, 't').replace(/dh/g, 'd').replace(/dz|zh/g, 'z')
+       .replace(/kh/g, 'k').replace(/gh/g, 'g').replace(/q/g, 'k').replace(/(.)\1+/g, '$1');
+  return x.length > 2 ? x.replace(/([aiu])h$/, '$1') : x;
+};
+const lipatArab = w => {
+  let x = w.replace(/[\u064B-\u065F\u0670\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي');
+  if (x.length > 3) x = x.replace(/^[وف](?=.{3})/, '');
+  if (x.length > 3) x = x.replace(/^لل(?=.{2})/, 'ال').replace(/^[بكل](?=ال.{2})/, '');
+  if (x.length > 4) x = x.replace(/^ال(?=.{2})/, '');
+  return x;
+};
+const ARAB1 = new RegExp(`[${HR}]`);
+const lipat = w => ARAB1.test(w) ? lipatArab(w) : lipatLatin(w);
+// Pecah teks jadi kata beserta letaknya, supaya sorotan tepat di teks asli.
+const ASLI = new Map(); // bentuk lipatan → ejaan asli pertama di teks (untuk keterangan ejaan mirip)
+const kataKata = (s, catat) => { const r = []; String(s || '').replace(KATA_RE, (m, i) => { const f = lipat(m); if (f) { r.push([f, i, i + m.length]); if (catat && !ASLI.has(f)) ASLI.set(f, m.replace(/^['‘’ʼʿʾ`]+|['‘’ʼʿʾ`]+$/g, '')); } return m; }); return r; };
+const CARI_N = s => kataKata(s).map(k => k[0]).join(' ');
+const RINGKAS = CARI_N;
+// Jarak ejaan (Damerau sederhana), berhenti bila sudah melewati batas.
+const jarak = (a, b, maks) => {
+  if (Math.abs(a.length - b.length) > maks) return maks + 1;
+  let p2 = null, p = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const c = [i]; let kecil = i;
+    for (let j = 1; j <= b.length; j++) {
+      let v = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (p2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, p2[j - 2] + 1);
+      c.push(v); if (v < kecil) kecil = v;
+    }
+    if (kecil > maks) return maks + 1;
+    p2 = p; p = c;
+  }
+  return p[b.length];
+};
+// Nilai satu kata teks (w) terhadap satu kata cari (q).
+const nilaiKata = (w, q, longgar) => {
+  if (w === q) return 3;
+  const arab = ARAB1.test(q);
+  if (arab && w.replace(/ة$/, 'ه') === q.replace(/ة$/, 'ه')) return 3;
+  if (w.startsWith(q)) {
+    const sisa = w.slice(q.length);
+    if (arab ? /^(ه|ها|هم|هما|كم|نا|ي|ك)$/.test(sisa) : AKHIRAN.test(sisa)) return 3;
+  }
+  if (!arab) {
+    const akar = /a$/.test(q) ? q : /at$/.test(q) ? q.slice(0, -1) : null; // ta marbuthah: 'udwah, 'udwat → 'udwatud, 'udwatul
+    if (akar && akar.length >= 3 && w.startsWith(akar) && /^t[uia]?[a-z]{0,2}$/.test(w.slice(akar.length))) return 2.5;
+  }
+  if (q.length >= 3 && w.startsWith(q)) return 1;
+  if (longgar && q.length >= 4) {
+    const maks = q.length >= 8 ? 2 : 1;
+    const potongan = w.length > q.length ? w.slice(0, q.length) : w;
+    if (jarak(potongan, q, maks) <= maks || jarak(w, q, maks) <= maks) { let n = 0; while (n < q.length && w[n] === q[n]) n++; return 0.5 + n / 100; }
+  }
+  return 0;
+};
+// Cari di indeks: setiap kata cari harus ada. Kembali: [{e, skor, cocok:Set kata teks}], dan keterangan bila memakai ejaan mirip.
+function cariIndeks(I, teks) {
+  const qs = [...new Set(kataKata(teks).map(k => k[0]))];
+  if (!qs.length) return { r: [], qs, mirip: [] };
+  if (!I.kosakata) { const m = new Map(); I.forEach((e, n) => e.k.forEach(w => { let s = m.get(w); if (!s) m.set(w, s = []); if (s[s.length - 1] !== n) s.push(n); })); I.kosakata = m; }
+  const V = I.kosakata, mirip = [];
+  // Untuk tiap kata cari: kata-kata teks yang cocok dan nilainya, dari tingkat tertinggi yang ada.
+  const per = qs.map(q => {
+    let cocok = new Map();
+    V.forEach((_, w) => { const v = nilaiKata(w, q, false); if (v) cocok.set(w, v); });
+    const tinggi = [...cocok.values()].some(v => v >= 2.5);
+    if (tinggi) cocok = new Map([...cocok].filter(([, v]) => v >= 2.5));
+    if (!cocok.size) {
+      V.forEach((_, w) => { const v = nilaiKata(w, q, true); if (v) cocok.set(w, v); });
+      // Ejaan mirip: ambil yang awal hurufnya paling panjang sama dengan kata cari.
+      const top = Math.max(0, ...cocok.values());
+      cocok = new Map([...cocok].filter(([, v]) => v >= top - 0.001));
+      if (cocok.size) mirip.push(q);
+    }
+    return cocok;
+  });
+  let calon = null;
+  per.forEach(c => { const s = new Set(); c.forEach((_, w) => V.get(w).forEach(n => s.add(n))); calon = calon ? new Set([...calon].filter(n => s.has(n))) : s; });
+  const r = [...(calon || [])].map(n => {
+    const e = I[n]; let skor = 0; const kena = new Set();
+    per.forEach(c => { let best = 0, jml = 0; e.k.forEach(w => { const v = c.get(w); if (v) { kena.add(w); jml++; if (v > best) best = v; } }); skor += best * 10 + Math.min(jml, 5); });
+    if (per.every(c => e.kj.some(w => c.has(w)))) skor += 15; // kata ada di judul
+    if (qs.length > 1) { const urut = e.k.join(' '); if (urut.includes(qs.join(' '))) skor += 20; }
+    return { e, skor, kena };
+  }).sort((a, b) => b.skor - a.skor || a.e.no - b.e.no);
+  return { r, qs, mirip };
+}
+// Cuplikan di sekitar kata yang cocok, kata itu disorot.
+const SOROT = ['\uE000', '\uE001'];
+const sorot = (s, kena) => { let o = '', a = 0; kataKata(s).forEach(([f, i, j]) => { if (kena.has(f)) { o += s.slice(a, i) + SOROT[0] + s.slice(i, j) + SOROT[1]; a = j; } }); return o + s.slice(a); };
+const potong = (s, kena) => {
+  const t = String(s || '').replace(/\s+/g, ' '), k = kataKata(t), x = k.find(([f]) => kena.has(f));
+  let a = x ? Math.max(0, x[1] - 80) : 0;
+  if (a) { const sp = t.lastIndexOf(' ', x[1] - 60); a = sp > a ? sp + 1 : a; }
+  let b = Math.min(t.length, a + 240); if (b < t.length) { const sp = t.indexOf(' ', b); b = sp > 0 && sp < b + 30 ? sp : b; }
+  return (a ? '… ' : '') + sorot(t.slice(a, b), kena) + (b < t.length ? ' …' : '');
+};
+const TM = s => T(s).replace(/\uE000/g, '<mark>').replace(/\uE001/g, '</mark>');
+// Saringan untuk halaman daftar (Pelajaran, kitab, Tokoh, Tempat, dan lain-lain): semua kata cari harus ada sebagai kata.
+const saringKata = q => {
+  const qs = kataKata(q).map(k => k[0]); if (!qs.length) return () => true;
+  return t => { const ws = t.split(' '); return qs.every(x => ws.some(w => nilaiKata(w, x, false) >= 1)); };
+};
 async function halamanCari(awal) {
   isi.innerHTML = `<div class="lebar">${jejak([['beranda', 'Beranda'], [null, 'Cari']])}
     <h1 class="h1">Cari di Seluruh Isi</h1>
@@ -701,14 +809,14 @@ async function halamanCari(awal) {
   $('jml').textContent = I.length.toLocaleString('id') + ' entri siap dicari';
   let tunda;
   const jalan = () => {
-    const q = CARI_N(inp.value.trim());
-    try { history.replaceState(null, '', '#cari' + (inp.value.trim() ? '/' + encodeURIComponent(inp.value.trim()) : '')); } catch (e) {}
-    if (q.length < 2) { $('hasil').innerHTML = ''; return; }
-    const kata = q.split(' ').filter(Boolean);
-    const r = I.filter(e => kata.every(k => e.n.includes(k)));
-    const g = kelompok(r, e => e.j);
+    const mentah = inp.value.trim();
+    try { history.replaceState(null, '', '#cari' + (mentah ? '/' + encodeURIComponent(mentah) : '')); } catch (e) {}
+    if (CARI_N(mentah).replace(/ /g, '').length < 2) { $('hasil').innerHTML = ''; $('jml').textContent = ''; return; }
+    const { r, mirip } = cariIndeks(I, mentah);
+    const g = kelompok(r, x => x.e.j).sort((a, b) => b[1][0].skor - a[1][0].skor);
     $('jml').textContent = r.length.toLocaleString('id') + ' hasil';
-    $('hasil').innerHTML = g.length ? g.map(([j, es]) => `<section class="grup"><h2>${E(j)} <span class="lbl">(${es.length})</span></h2><ul class="hasil-l">${es.slice(0, 40).map(e => `<li><a href="${E(e.h)}"><b>${T(e.t)}</b><span>${T(potong(e.s, q))}</span></a></li>`).join('')}</ul>${es.length > 40 ? `<p class="lbl">${es.length - 40} hasil lain; tambah kata supaya lebih sempit.</p>` : ''}</section>`).join('') : '<p>Tidak ada yang cocok. Coba ejaan lain, misalnya tanpa tanda petik atau dengan nama pendek.</p>';
+    const ket = mirip.length && r.length ? `<p class="cari-ket">Tidak ada kata yang persis sama. Ditampilkan ejaan yang mirip: ${[...new Set(r.flatMap(x => [...x.kena]).map(w => ASLI.get(w) || w))].slice(0, 8).map(w => `<b>${E(w)}</b>`).join(', ')}.</p>` : '';
+    $('hasil').innerHTML = g.length ? ket + g.map(([j, es]) => `<section class="grup"><h2>${E(j)} <span class="lbl">(${es.length})</span></h2><ul class="hasil-l">${es.slice(0, 40).map(x => `<li><a href="${E(x.e.h)}"><b>${TM(sorot(x.e.t, x.kena))}</b><span>${TM(potong(x.e.s, x.kena))}</span></a></li>`).join('')}</ul>${es.length > 40 ? `<p class="lbl">${es.length - 40} hasil lain; tambah kata supaya lebih sempit.</p>` : ''}</section>`).join('') : '<p>Tidak ada yang cocok. Coba ejaan lain atau nama pendek, misalnya Umar, Badar, Khandaq.</p>';
   };
   inp.addEventListener('input', () => { clearTimeout(tunda); tunda = setTimeout(jalan, 160); });
   if (awal) jalan();
@@ -747,7 +855,6 @@ RENDER.kitab_tambahan = d => d.map(k => kartu(`<h3>${T(k.judul)}</h3><p class="l
   ${baris('Edisi', k.edisi)}${baris('Cara merujuk', k.cara_rujuk)}${baris('Keadaan bahan', k.status)}${baris('Latar', k.latar)}
   <p class="lbl-k">Pola penjelasan kitab:</p><ul>${(k.pola || []).map(p => `<li>${T(p)}</li>`).join('')}</ul>
   ${(k.peta_bab || []).length ? `<details class="tmb-d"><summary>Bab yang memuat ringkasannya (${k.peta_bab.length} bab)</summary><div class="scroll"><table><thead><tr><th>Bab aplikasi</th><th>Halaman kitab</th><th>Butir</th><th>Beda dengan bahan lama</th></tr></thead><tbody>${k.peta_bab.map(p => `<tr><td>${babLink(p.bab)}</td><td>${E(p.halaman)}</td><td>${E(p.butir)}</td><td>${E(p.beda)}</td></tr>`).join('')}</tbody></table></div></details>` : ''}`)).join('');
-const RINGKAS = s => String(s).toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g, '');
 async function halamanData(h) {
   const [, nama, ket, berkas] = MENU_LAIN.find(x => x[0] === h);
   isi.innerHTML = `<div class="lebar"><p class="muat">Memuat ${E(nama)}…</p></div>`;
@@ -762,8 +869,8 @@ async function halamanData(h) {
   const kartuL = [...isi.querySelectorAll('.kartu')].map(el => [el, RINGKAS(el.textContent)]);
   $('jml').textContent = kartuL.length + ' tampil';
   $('cari').addEventListener('input', e => {
-    const q = RINGKAS(e.target.value.trim()); let n = 0;
-    kartuL.forEach(([el, t]) => { const ok = !q || t.includes(q); el.hidden = !ok; if (ok) n++; });
+    const cocok = saringKata(e.target.value.trim()); let n = 0;
+    kartuL.forEach(([el, t]) => { const ok = cocok(t); el.hidden = !ok; if (ok) n++; });
     isi.querySelectorAll('.grup').forEach(g => { g.hidden = !g.querySelector('.kartu:not([hidden])'); });
     $('jml').textContent = n + ' tampil';
   });
