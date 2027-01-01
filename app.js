@@ -31,7 +31,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=7.2';
+  s.src = 'data/' + nama + '.js?v=7.3';
   s.onload = () => { if (!/^narasi_/.test(nama)) S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); }; // narasi sudah bernomor baru
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
@@ -504,7 +504,7 @@ function halamanJelajah() {
     <h1 class="h1">Jelajah Sirah</h1><p class="lbl">Enam pintu masuk.</p>
     <div class="pintu-grid">${PINTU.map(kartuPintu).join('')}</div>
     <h2 class="judul-bagian">Daftar Data</h2>
-    <ul class="daftar-bab">${MENU_LAIN.map(([h, n, k]) => `<li><a href="#${h}"><span class="nm"><b>${E(n)}</b><br><small>${E(k)}</small></span></a></li>`).join('')}</ul></div>`;
+    <ul class="daftar-bab">${MENU_LAIN.filter(([h]) => h !== 'kitab-tambahan').map(([h, n, k]) => `<li><a href="#${h}"><span class="nm"><b>${E(n)}</b><br><small>${E(k)}</small></span></a></li>`).join('')}</ul></div>`;
 }
 
 function halamanBaca() {
