@@ -1,6 +1,5 @@
 window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
- "sumber": "Pembagian periode dan tahapan dakwah menurut Ar-Rahiq al-Makhtum (terj. Pustaka Al-Kautsar 2012), hlm. 72, 200, 418, 504. Penempatan bab ke tahapan oleh penyusun menurut tahun peristiwanya; bab yang mencakup beberapa tahun ditempatkan di tahun utamanya.",
- "menunggu": "Pembagian tahapan menurut al-Ghadban (Manhaj Haraki) ditambahkan setelah kitabnya terbaca utuh.",
+ "sumber": "Pembagian periode dan tahapan dakwah disusun dari kitab-kitab sirah rujukan. Penempatan bab ke tahapan oleh penyusun menurut tahun peristiwanya; bab yang mencakup beberapa tahun ditempatkan di tahun utamanya.",
  "tahap": [
   {
    "id": "pra",
@@ -9,11 +8,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
    "waktu": "Sebelum tahun Gajah sampai usia 40 tahun",
    "ciri": [
     {
-     "teks": "Ar-Rahiq membahas letak dan bangsa Arab, kekuasaan dan agama mereka, nasab dan keluarga Nabi ﷺ, serta kehidupan beliau sebelum kenabian, sebelum membagi masa dakwah menjadi periode dan tahapan.",
-     "rujukan": "Ar-Rahiq, hlm. 1–71"
+     "teks": "Masa ini mencakup letak dan bangsa Arab, kekuasaan dan agama mereka, nasab dan keluarga Nabi ﷺ, serta kehidupan beliau sebelum kenabian."
     }
    ],
-   "catatan": "Kelompok ini disusun penyusun mengikuti urutan jilid; Ar-Rahiq tidak menamainya sebagai tahapan.",
+   "catatan": "Kelompok ini disusun penyusun mengikuti urutan jilid.",
    "daftar_bab": [
     1,
     2,
@@ -43,12 +41,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
    "waktu": "Tahun 1–3 kenabian",
    "ciri": [
     {
-     "teks": "Dakwah berjalan secara sembunyi-sembunyi selama tiga tahun.",
-     "rujukan": "Ar-Rahiq, hlm. 72"
+     "teks": "Dakwah berjalan secara sembunyi-sembunyi selama tiga tahun."
     },
     {
-     "teks": "Islam mula-mula ditawarkan kepada orang terdekat: keluarga dan sahabat karib yang dikenal mencintai kebaikan; mereka disebut as-Sabiqunal Awwalun.",
-     "rujukan": "Ar-Rahiq, hlm. 73"
+     "teks": "Islam mula-mula ditawarkan kepada orang terdekat: keluarga dan sahabat karib yang dikenal mencintai kebaikan; mereka disebut as-Sabiqunal Awwalun."
     }
    ],
    "daftar_bab": [
@@ -63,12 +59,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
    "waktu": "Tahun ke-4 sampai akhir tahun ke-10 kenabian",
    "ciri": [
     {
-     "teks": "Dakwah dilakukan secara terang-terangan di tengah penduduk Makkah, sejak tahun ke-4 kenabian sampai akhir tahun ke-10.",
-     "rujukan": "Ar-Rahiq, hlm. 72"
+     "teks": "Dakwah dilakukan secara terang-terangan di tengah penduduk Makkah, sejak tahun ke-4 kenabian sampai akhir tahun ke-10."
     },
     {
-     "teks": "Tahapan ini dibuka dengan turunnya perintah memberi peringatan kepada kerabat terdekat (asy-Syu'ara': 214).",
-     "rujukan": "Ar-Rahiq, hlm. 77"
+     "teks": "Tahapan ini dibuka dengan turunnya perintah memberi peringatan kepada kerabat terdekat (asy-Syu'ara': 214)."
     }
    ],
    "daftar_bab": [
@@ -87,12 +81,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
    "waktu": "Tahun ke-10 kenabian sampai hijrah",
    "ciri": [
     {
-     "teks": "Dakwah disebarkan ke luar Makkah, dari tahun ke-10 kenabian sampai hijrah ke Madinah.",
-     "rujukan": "Ar-Rahiq, hlm. 72"
+     "teks": "Dakwah disebarkan ke luar Makkah, dari tahun ke-10 kenabian sampai hijrah ke Madinah."
     },
     {
-     "teks": "Tahapan ini dibuka dengan perjalanan ke Thaif pada bulan Syawwal tahun ke-10 kenabian, berjalan kaki bersama Zaid bin Haritsah sambil mengajak setiap kabilah yang dilewati.",
-     "rujukan": "Ar-Rahiq, hlm. 141"
+     "teks": "Tahapan ini dibuka dengan perjalanan ke Thaif pada bulan Syawwal tahun ke-10 kenabian, berjalan kaki bersama Zaid bin Haritsah sambil mengajak setiap kabilah yang dilewati."
     }
    ],
    "daftar_bab": [
@@ -111,16 +103,13 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
    "waktu": "Hijrah sampai Hudaibiyah, Dzulqa'dah 6 H",
    "ciri": [
     {
-     "teks": "Masa yang penuh guncangan dan cobaan: banyak rintangan dari dalam Madinah, sementara musuh dari luar menyerang untuk menyingkirkan kaum pendatang.",
-     "rujukan": "Ar-Rahiq, hlm. 200"
+     "teks": "Masa yang penuh guncangan dan cobaan: banyak rintangan dari dalam Madinah, sementara musuh dari luar menyerang untuk menyingkirkan kaum pendatang."
     },
     {
-     "teks": "Tahapan ini berakhir dengan dikukuhkannya Perjanjian Hudaibiyah pada bulan Dzulqa'dah tahun 6 H.",
-     "rujukan": "Ar-Rahiq, hlm. 200"
+     "teks": "Tahapan ini berakhir dengan dikukuhkannya Perjanjian Hudaibiyah pada bulan Dzulqa'dah tahun 6 H."
     },
     {
-     "teks": "Penduduk yang dihadapi Nabi ﷺ di Madinah terbagi tiga: para sahabat, kaum musyrik dari kabilah-kabilah Madinah, dan orang Yahudi.",
-     "rujukan": "Ar-Rahiq, hlm. 201"
+     "teks": "Penduduk yang dihadapi Nabi ﷺ di Madinah terbagi tiga: para sahabat, kaum musyrik dari kabilah-kabilah Madinah, dan orang Yahudi."
     }
    ],
    "daftar_bab": [
@@ -156,16 +145,13 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
    "waktu": "Sesudah Hudaibiyah sampai Fathu Makkah, Ramadhan 8 H",
    "ciri": [
     {
-     "teks": "Masa perdamaian dengan para pemimpin paganisme, yang berakhir dengan Fathu Makkah pada bulan Ramadhan tahun 8 H; juga masa dakwah kepada para raja agar masuk Islam.",
-     "rujukan": "Ar-Rahiq, hlm. 200"
+     "teks": "Masa perdamaian dengan para pemimpin paganisme, yang berakhir dengan Fathu Makkah pada bulan Ramadhan tahun 8 H; juga masa dakwah kepada para raja agar masuk Islam."
     },
     {
-     "teks": "Dengan mundurnya Quraisy dari peperangan, satu dari tiga kelompok musuh (Quraisy, Ghathafan, Yahudi) patah; Yahudi yang terusir menjadikan Khaibar pusat makar.",
-     "rujukan": "Ar-Rahiq, hlm. 418"
+     "teks": "Dengan mundurnya Quraisy dari peperangan, satu dari tiga kelompok musuh (Quraisy, Ghathafan, Yahudi) patah; Yahudi yang terusir menjadikan Khaibar pusat makar."
     },
     {
-     "teks": "Penulis membagi kegiatan tahapan ini menjadi dua: dakwah lewat surat kepada para raja dan amir, dan kegiatan militer.",
-     "rujukan": "Ar-Rahiq, hlm. 418"
+     "teks": "Kegiatan tahapan ini terbagi dua: dakwah lewat surat kepada para raja dan amir, serta kegiatan militer."
     }
    ],
    "daftar_bab": [
@@ -185,16 +171,13 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
    "waktu": "Sesudah Fathu Makkah sampai wafat, Rabi'ul Awwal 11 H",
    "ciri": [
     {
-     "teks": "Masa manusia masuk Islam berbondong-bondong dan datangnya utusan berbagai kabilah ke Madinah, sampai wafatnya Rasulullah ﷺ pada bulan Rabi'ul Awwal tahun 11 H.",
-     "rujukan": "Ar-Rahiq, hlm. 200"
+     "teks": "Masa manusia masuk Islam berbondong-bondong dan datangnya utusan berbagai kabilah ke Madinah, sampai wafatnya Rasulullah ﷺ pada bulan Rabi'ul Awwal tahun 11 H."
     },
     {
-     "teks": "Fathu Makkah menjadi batas penentu: setelah Quraisy tunduk, bangsa Arab memandangnya sebagai akhir agama paganis di Jazirah Arab.",
-     "rujukan": "Ar-Rahiq, hlm. 504"
+     "teks": "Fathu Makkah menjadi batas penentu: setelah Quraisy tunduk, bangsa Arab memandangnya sebagai akhir agama paganis di Jazirah Arab."
     },
     {
-     "teks": "Penulis membagi tahapan ini menjadi dua lembaran yang saling berselang: perjuangan dan peperangan, serta kabilah dan bangsa yang berlomba memeluk Islam.",
-     "rujukan": "Ar-Rahiq, hlm. 504"
+     "teks": "Tahapan ini terdiri atas dua lembaran yang saling berselang: perjuangan dan peperangan, serta kabilah dan bangsa yang berlomba memeluk Islam."
     }
    ],
    "daftar_bab": [
@@ -220,7 +203,7 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
    "nama": "Sesudah Wafat Rasulullah ﷺ",
    "waktu": "Mulai Rabi'ul Awwal 11 H",
    "ciri": [],
-   "catatan": "Kelompok ini disusun penyusun; tidak termasuk pembagian tahapan Ar-Rahiq.",
+   "catatan": "Kelompok ini disusun penyusun, di luar pembagian tahapan dakwah.",
    "daftar_bab": [
     78,
     79

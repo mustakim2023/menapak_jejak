@@ -4729,9 +4729,15 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["menu"]=[
  },
  {
   "id": "simulasi",
-  "nama": "Simulasi Peperangan",
+  "nama": "Simulasi",
   "berkas": "simulasi_perang.json",
   "anak": [
+   {
+    "id": "hijrah",
+    "nama": "Hijrah: dari Habasyah sampai Masjid Nabawi",
+    "bab": 26,
+    "jumlah_kejadian": 32
+   },
    {
     "id": "badar",
     "nama": "Perang Badar",

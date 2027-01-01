@@ -1,5 +1,5 @@
 window.SIRAH=window.SIRAH||{};window.SIRAH["peta_v8"]={
- "versi": "8.0",
+ "versi": "8.1",
  "jilid": [
   {
    "id": "jilid-1",
@@ -283,8 +283,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["peta_v8"]={
      ],
      "lama": "Bab 25",
      "catatan": "",
-     "simulasi": [],
-     "ada_simulasi": false
+     "simulasi": [
+      "hijrah"
+     ],
+     "ada_simulasi": true
     },
     {
      "bab": 25,
@@ -371,8 +373,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["peta_v8"]={
      ],
      "lama": "Bab 33",
      "catatan": "",
-     "simulasi": [],
-     "ada_simulasi": false
+     "simulasi": [
+      "hijrah"
+     ],
+     "ada_simulasi": true
     },
     {
      "bab": 33,
@@ -382,8 +386,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["peta_v8"]={
      ],
      "lama": "Bab 34",
      "catatan": "",
-     "simulasi": [],
-     "ada_simulasi": false
+     "simulasi": [
+      "hijrah"
+     ],
+     "ada_simulasi": true
     }
    ],
    "pengantar": "Jilid ini menuturkan periode Makkah sejak wahyu pertama sampai hijrah ke Madinah: dakwah secara sembunyi-sembunyi lalu terang-terangan, penindasan terhadap kaum Muslimin, hijrah ke Habasyah, islamnya Hamzah dan 'Umar, pemboikotan di Syi'b Abi Thalib, tahun kesedihan, perjalanan ke Thaif, Isra' dan Mi'raj, terbelahnya bulan, Baiat 'Aqabah, makar Quraisy di Darun Nadwah, dan perjalanan hijrah beserta tempat-tempat singgahnya."
@@ -401,8 +407,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["peta_v8"]={
      ],
      "lama": "Bab 35",
      "catatan": "",
-     "simulasi": [],
-     "ada_simulasi": false
+     "simulasi": [
+      "hijrah"
+     ],
+     "ada_simulasi": true
     },
     {
      "bab": 35,
@@ -412,8 +420,10 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["peta_v8"]={
      ],
      "lama": "Bab 36",
      "catatan": "",
-     "simulasi": [],
-     "ada_simulasi": false
+     "simulasi": [
+      "hijrah"
+     ],
+     "ada_simulasi": true
     },
     {
      "bab": 36,
@@ -1012,7 +1022,7 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["peta_v8"]={
      ]
     }
    ],
-   "pengantar": "Jilid ini menuturkan tahun-tahun terakhir kehidupan Nabi ﷺ: peristiwa lain tahun 10 H, tanda-tanda perpisahan, Haji Wada' hari demi hari, pasukan Usamah, sakit terakhir, hari wafat, pemakaman, serta warisan dan keluarga yang beliau tinggalkan. Dua bab terakhir mengikuti masa sesudah beliau: Saqifah sampai Perang Riddah, lalu lintasan masa Khulafa' ar-Rasyidin menurut al-Buthy."
+   "pengantar": "Jilid ini menuturkan tahun-tahun terakhir kehidupan Nabi ﷺ: peristiwa lain tahun 10 H, tanda-tanda perpisahan, Haji Wada' hari demi hari, pasukan Usamah, sakit terakhir, hari wafat, pemakaman, serta warisan dan keluarga yang beliau tinggalkan. Dua bab terakhir mengikuti masa sesudah beliau: Saqifah sampai Perang Riddah, lalu lintasan masa Khulafa' ar-Rasyidin."
   },
   {
    "id": "jilid-8",
@@ -1601,6 +1611,13 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["peta_v8"]={
   ],
   "tabuk": [
    67
+  ],
+  "hijrah": [
+   24,
+   32,
+   33,
+   34,
+   35
   ]
  },
  "judul_lama": {

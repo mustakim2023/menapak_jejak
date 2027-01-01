@@ -57,6 +57,11 @@ window.SimHidup = (() => {
     thaif: { skala: 12, jumlah: { TW: 6000 }, sedang: ['M', 'T'], hud: [] },
     tabuk: { skala: 30, jumlah: { M: 30000, KH: 420 },
       hud: [{ pihak: 'muslim', nama: 'Muslimin', angka: '30.000', nilai: 30000 }] },
+    hijrah: { skala: 1, jumlah: { RM: [[1, 16], [4, 101]], PG: 11, RB: 4, JM: 100, PD: 1, AU: 1 }, sedang: ['MS', 'AN', 'BN', 'DN', 'PC', 'PK', 'QK'],
+      hud: [{ pihak: 'muslim', nama: 'Muhajirin Habasyah', angka: [[1, '10–16 orang'], [4, '83 laki-laki, 18–19 perempuan']], nilai: [[1, 16], [4, 101]], peta: ['hb'] },
+        { pihak: 'kafir', nama: 'Pengepung', angka: '11 pemuka', nilai: 11, peta: ['mk'], dari: 13, sampai: 14 },
+        { pihak: 'muslim', nama: 'Rombongan hijrah', angka: '4 orang', nilai: 4, peta: ['jl'] },
+        { pihak: 'muslim', nama: 'Jemaah Jumat', angka: '100 orang', nilai: 100, peta: ['qb'], dari: 27, sampai: 27 }] },
     'salasil-usamah': { skala: 3, jumlah: { A: 300, AB: 200, P: 3000 },
       hud: [{ pihak: 'muslim', nama: "Pasukan 'Amr", angka: [[1, '300'], [3, '500']], nilai: [[1, 300], [3, 500]], peta: ['sl'] },
         { pihak: 'muslim', nama: 'Pasukan Usamah', angka: '3.000', nilai: 3000, peta: ['us'] }] }
@@ -154,7 +159,7 @@ window.SimHidup = (() => {
       <div class="sh-bingkai" data-bingkai="tegak">
         <canvas class="sh-kanvas" aria-label="Simulasi bergerak ${esc(p.nama)}"></canvas>
         <div class="sh-atas">
-          <div class="sh-baris1"><span class="sh-rek"><i></i><b class="sh-jam">00:00</b></span><span class="sh-jenis">Denah pertempuran</span></div>
+          <div class="sh-baris1"><span class="sh-rek"><i></i><b class="sh-jam">00:00</b></span><span class="sh-jenis">${p.id === 'hijrah' ? 'Denah perjalanan' : 'Denah pertempuran'}</span></div>
           <div class="sh-baris2"><h2 class="sh-judul">${esc(p.nama)}</h2><span class="sh-waktu">${esc(p.waktu || '')}</span></div>
           <div class="sh-pihak"></div>
           <div class="sh-cat"></div>

@@ -17,3 +17,19 @@
 #menu-apung a:hover,#menu-apung a:focus-visible{background:#ffffff1f}
 #menu-apung svg{width:18px;height:18px}
 body:not([data-halaman=khusus]) #menu-apung{display:none}
+/* v8.1: kotak Saran dan Masukan */
+.dlg-saran{position:fixed;inset:0;z-index:999;display:flex;align-items:center;justify-content:center;padding:16px}
+.dlg-saran[hidden]{display:none}
+.dlg-latar{position:absolute;inset:0;background:rgba(10,53,41,.55)}
+.dlg-kotak{position:relative;max-width:480px;width:100%;background:#fdf6e3;color:#241a0c;border:2px solid #c9a24a;border-radius:14px;padding:22px 24px;box-shadow:0 12px 40px rgba(0,0,0,.3);font-family:'Source Sans 3',system-ui,sans-serif}
+.dlg-kotak h2{margin:0 0 10px;font:700 26px/1.2 'El Messiri',serif;color:#0c4a39}
+.dlg-kotak p{margin:0 0 12px;text-align:justify}
+.dlg-alamat{list-style:none;margin:0 0 14px;padding:0}
+.dlg-alamat li{display:flex;flex-direction:column;padding:10px 0;border-top:1px solid #e4d4a8}
+.dlg-alamat span{font-size:14px;color:#6b5a3a}
+.dlg-alamat a{font:700 20px/1.4 'El Messiri',serif;color:#0c4a39;word-break:break-all}
+.dlg-aksi{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.dlg-info{margin:8px 0 0;font-size:14px;color:#0c4a39;min-height:1em}
+/* v8.1: petikan tambahan kitab klasik */
+.pgy{padding:10px 0;border-top:1px solid #e4d4a8}
+.pgy .lbl-k{font-weight:600}
