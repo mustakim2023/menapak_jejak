@@ -33,8 +33,7 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
     16,
     17,
     18,
-    19,
-    20
+    19
    ]
   },
   {
@@ -53,8 +52,8 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
     }
    ],
    "daftar_bab": [
-    21,
-    22
+    20,
+    21
    ]
   },
   {
@@ -73,12 +72,12 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
     }
    ],
    "daftar_bab": [
+    22,
     23,
     24,
     25,
     26,
-    27,
-    28
+    27
    ]
   },
   {
@@ -97,12 +96,12 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
     }
    ],
    "daftar_bab": [
+    28,
     29,
     30,
     31,
     32,
-    33,
-    34
+    33
    ]
   },
   {
@@ -125,6 +124,7 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
     }
    ],
    "daftar_bab": [
+    34,
     35,
     36,
     37,
@@ -134,18 +134,19 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
     41,
     42,
     43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
     54,
     55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    69,
-    70
+    56
    ]
   },
   {
@@ -168,13 +169,13 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
     }
    ],
    "daftar_bab": [
-    44,
-    45,
-    49,
-    50,
-    64,
-    71,
-    65
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
    ]
   },
   {
@@ -197,19 +198,20 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
     }
    ],
    "daftar_bab": [
+    64,
+    65,
     66,
     67,
     68,
-    46,
-    47,
-    51,
+    69,
+    70,
+    71,
     72,
     73,
     74,
     75,
     76,
-    77,
-    78
+    77
    ]
   },
   {
@@ -220,6 +222,7 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
    "ciri": [],
    "catatan": "Kelompok ini disusun penyusun; tidak termasuk pembagian tahapan Ar-Rahiq.",
    "daftar_bab": [
+    78,
     79
    ]
   },
@@ -231,9 +234,6 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
    "ciri": [],
    "catatan": "Bab-bab tematik ini membahas satu hal sepanjang hidup Rasulullah ﷺ, jadi tidak ditempatkan di satu tahapan.",
    "daftar_bab": [
-    48,
-    52,
-    53,
     80,
     81,
     82,
@@ -243,8 +243,13 @@ window.SIRAH=window.SIRAH||{};window.SIRAH["jalur"]={
     86,
     87,
     88,
-    89
+    89,
+    90,
+    91,
+    92,
+    93
    ]
   }
- ]
+ ],
+ "v8": true
 };

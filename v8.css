@@ -1,0 +1,19 @@
+/* v8.0: halaman jilid, tab kosong, daftar istilah, kartu perang, menu apung di halaman khusus */
+.pengantar-j{font-size:18px;line-height:1.7;margin:10px 0 18px}
+.kepala-bab + .lapis-bar, .lebar > .angka{margin:14px 0}
+.lapis-bar a.kosong-l:not([aria-selected=true]),.pintu-l a.kosong-l{opacity:.55;border-style:dashed}
+.pintu-l a.kosong-l small{font-style:italic}
+.sumber-l{margin:22px 0 6px;padding-top:10px;border-top:1px dashed var(--garis)}
+.istilah-l{display:grid;gap:10px;margin:16px 0}
+.istilah-l .kartu{padding:12px 16px;border-radius:12px;border:1px solid var(--garis);background:var(--kartu)}
+.istilah-l dt{font:700 19px/1.35 Literata,Georgia,serif;color:var(--hijau)}
+.istilah-l dt .ar{font-family:Amiri,'Noto Naskh Arabic',serif;font-size:22px;font-weight:400;color:var(--ink);margin-inline-start:8px}
+.istilah-l dd{margin:4px 0 0}
+.kartu-p > a:first-child{display:grid;gap:4px;text-decoration:none;color:inherit}
+.kartu-p .sim-l{position:absolute;right:12px;top:12px;text-decoration:none}
+#menu-apung{position:fixed;z-index:30;left:max(10px,env(safe-area-inset-left));top:calc(max(10px,env(safe-area-inset-top)) + 52px);display:grid;gap:4px;min-width:220px;max-width:calc(100vw - 20px);padding:10px;border-radius:16px;background:#062e23f2;border:1.5px solid #f2cc66;box-shadow:0 6px 20px #0006}
+#menu-apung[hidden]{display:none}
+#menu-apung a{display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;color:#fdeebc;text-decoration:none;font:600 16px/1.2 'Source Sans 3',system-ui,sans-serif}
+#menu-apung a:hover,#menu-apung a:focus-visible{background:#ffffff1f}
+#menu-apung svg{width:18px;height:18px}
+body:not([data-halaman=khusus]) #menu-apung{display:none}

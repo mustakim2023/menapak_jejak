@@ -1,9 +1,9 @@
 قُطُوفٌ مِنْ كُتُبِ السِّيرَةِ النَّبَوِيَّةِ
-Memetik Hikmah dari Kitab-Kitab Sirah, versi 6.1 (27 Desember 2026)
+Memetik Hikmah dari Kitab-Kitab Sirah, versi 8.0 (1 Januari 2027)
 Disusun oleh مُسْتَقِيمٌ الْبَرْبَاسِيُّ
 
 Cara membuka di laptop:
-1. Pastikan folder ini utuh: index.html, app.js, halaman.js, halaman.css, satu-layar.css, tambahan.css, v6.css, folder data, dan folder gambar.
+1. Pastikan folder ini utuh: index.html, app.js, halaman.js, sim_hidup.js, halaman.css, satu-layar.css, tambahan.css, v6.css, sim_hidup.css, v8.css, folder data, dan folder gambar.
 2. Klik dua kali index.html (buka dengan Chrome atau Edge).
 
 Isi versi ini:
@@ -28,3 +28,12 @@ Font dimuat dari internet. Tanpa internet, huruf tetap tampil dengan font bawaan
 - Baru di 7.1: 16 simulasi kini bergerak. Titik pasukan (perkiraan jumlah dari kitab), panji, panah gerakan, papan angka, dan keterangan per kejadian; pilihan Ringkas atau Lengkap, bingkai Tegak (HP) atau Lebar. Tokoh ditandai titik, panji, dan nama, tanpa gambar sosok. Denah per kejadian yang lama tetap bisa dibuka dari tombol "Lihat denah per kejadian".
 - Baru di 7.2: halaman Perbandingan Sumber tinggal Daftar Pustaka, Perbedaan Riwayat, dan Kutipan Arab. Pencarian kini mencocokkan kata utuh (hasil selalu memuat kata yang dicari dan kata itu disorot), menyamakan ejaan transliterasi (tanda 'ain, sy/sh, th, dh, dz, kh, q/k, huruf ganda, h di akhir kata), mengenali 'Udwah → 'Udwatud/'Udwatul, menerima teks Arab dengan atau tanpa harakat dan awalan al-/bi-/wa-, mengurutkan yang paling cocok dulu, dan bila tidak ada yang persis sama menampilkan ejaan yang mirip dengan keterangan.
 - Baru di 7.3: daftar "Kitab Rujukan Tambahan" tidak lagi tampil di halaman Jelajah. Isi rujukan kitab tambahan di dalam bab tetap ada.
+- Baru di 8.0: susunan baru 93 bab menurut Kerangka v8 yang disetujui 1 Januari 2027. Masa Madinah (Jilid 4–7) disusun per tahun Hijriah; bab Badar, Uhud, Fathu Makkah, serta Saqifah sampai Khulafa' masing-masing dibagi dua; kisah ifk menyatu dengan al-Muraisi'; Hudaibiyah dan 'Amul Wufud dilengkapi dari bab lama yang digabung; bab istri dan putra-putri Nabi ﷺ pindah ke Jilid 8; Metodologi Mengkaji Sirah kini Bab 3.
+- Sub bab baru "Mengenal Keindahan Fisik Nabi ﷺ" di Bab 9 (Nasab), dari asy-Syama'il al-Muhammadiyyah karya at-Tirmidzi (tahqiq al-Jalimi), dengan teks Arab berharakat dari kitabnya, terjemahan, dan rujukan sesudah kutipan. Tanpa gambar sosok.
+- Halaman jilid kini memuat nama jilid, pengantar, jumlah bab dan simulasi, masa, serta tombol jilid sebelum dan sesudah. Rantai baca bersambung: Pembukaan, Bab 1 sampai 93, Penutup, Daftar Pustaka.
+- Halaman baru Penutup dan Daftar Istilah (33 istilah; maknanya diambil dari kalimat naskah, dengan tautan ke babnya).
+- Tombol Menu di halaman awal, Pembukaan, dan Daftar Pustaka membuka menu yang sama dengan menu atas, termasuk Cari. Halaman awal tetap pas satu layar.
+- Simulasi, Rute, dan Garis Waktu kini satu tempat di Peristiwa dan Peta; alamat lama tetap terbuka. Semua 16 kartu peperangan diberi tombol Simulasi.
+- Tab lapisan: "Data dari Kitab" menjadi "Kutipan dan Data", "Kata Kitab-kitab" menjadi "Riwayat per Kitab"; tab yang belum berisi disamarkan.
+- Manhaj Haraki (al-Ghadban) masuk saringan Pelajaran dan daftar baca kitab dari awal.
+- Nomor bab lama di berkas data dipetakan otomatis ke nomor v8 (data/peta_v8.js); berkas data kompilasi tidak diubah.
