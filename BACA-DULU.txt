@@ -1,5 +1,5 @@
 قُطُوفٌ مِنْ كُتُبِ السِّيرَةِ النَّبَوِيَّةِ
-Memetik Hikmah dari Kitab-Kitab Sirah, versi 8.1 (1 Januari 2027)
+Memetik Hikmah dari Kitab-Kitab Sirah, versi 8.2 (2 Januari 2027)
 Disusun oleh مُسْتَقِيمٌ الْبَرْبَاسِيُّ
 
 Cara membuka di laptop:
@@ -37,6 +37,7 @@ Font dimuat dari internet. Tanpa internet, huruf tetap tampil dengan font bawaan
 - Tab lapisan: "Data dari Kitab" menjadi "Kutipan dan Data", "Kata Kitab-kitab" menjadi "Riwayat per Kitab"; tab yang belum berisi disamarkan.
 - Manhaj Haraki (al-Ghadban) masuk saringan Pelajaran dan daftar baca kitab dari awal.
 - Nomor bab lama di berkas data dipetakan otomatis ke nomor v8 (data/peta_v8.js); berkas data kompilasi tidak diubah.
+- Baru di 8.2: paragraf narasi yang berupa ulasan khusus satu kitab ditulis ulang menjadi uraian gabungan. Nama kitab tetap disebut sebagai rujukan kutipan, rujukan singkat dalam kurung, dan pembeda riwayat.
 - Baru di 8.1: tidak ada lagi bagian khusus per kitab ("Menurut Ar-Rahiq", "Menurut Fiqhus Sirah", "Berbeda Menurut", "Rujukan ..."). Isi ketiga kitab terjemahan dilebur menjadi Pokok Kisah, Pelajaran dan Fiqh, Perbedaan Riwayat Lainnya, dan daftar kitab yang dikutip di catatan kaki. Nama kitab disebut hanya pada kutipan langsung dan perbedaan riwayat. Judul bagian narasi yang menyebut satu kitab dibuat netral. Tab "Riwayat per Kitab" menjadi "Riwayat Kitab Klasik". Halaman baca kitab terjemahan dari awal ditiadakan; alamat lamanya membuka Daftar Pustaka.
 - Daftar Pustaka dilengkapi: tiga kitab sirah berbahasa Indonesia, Shahih al-Bukhari, tujuh kitab sirah klasik baru dari Katalog Shamela Lokal (Sirah Ibnu Ishaq, Musa bin 'Uqbah, Abu Nu'aim, Ibnu Hazm, Ibnu 'Abdil Barr, al-Kala'i, Ibnu Habib al-Halabi), dan kitab yang disebut di catatan kaki.
 - 125 petikan baru dari tujuh kitab itu di lapisan Kutipan dan Data Bab 24 dan 31 sampai 35.

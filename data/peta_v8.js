@@ -1,5 +1,5 @@
 window.SIRAH=window.SIRAH||{};window.SIRAH["peta_v8"]={
- "versi": "8.1",
+ "versi": "8.2",
  "jilid": [
   {
    "id": "jilid-1",

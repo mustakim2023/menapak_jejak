@@ -1,4 +1,4 @@
-/* Quthuf min Kutubis Sirah an-Nabawiyyah v8.1 (bahasan gabungan, simulasi hijrah): susunan 93 bab (kerangka v8), delapan lapisan bab, tujuh pintu masuk, pencarian semua isi, 16 simulasi, daftar istilah, dan penutup.
+/* Quthuf min Kutubis Sirah an-Nabawiyyah v8.2 (bahasan gabungan, narasi tanpa ulasan per kitab, simulasi hijrah): susunan 93 bab (kerangka v8), delapan lapisan bab, tujuh pintu masuk, pencarian semua isi, 16 simulasi, daftar istilah, dan penutup.
    Semua isi diambil dari berkas data/*.js (salinan apa adanya dari Kompilasi_Sirah_Lengkap.zip). */
 {
 const $ = i => document.getElementById(i);
@@ -47,7 +47,7 @@ const dimuat = {};
 const muat = nama => new Promise((ok, gagal) => {
   if (dimuat[nama]) return ok();
   const s = document.createElement('script');
-  s.src = 'data/' + nama + '.js?v=8.1';
+  s.src = 'data/' + nama + '.js?v=8.2';
   s.onload = () => { if (!SUDAH_V8.test(nama)) S[nama] = nomorBaru(S[nama]); dimuat[nama] = 1; ok(); };
   s.onerror = () => gagal(new Error('Berkas data/' + nama + '.js tidak terbaca'));
   document.head.appendChild(s);
